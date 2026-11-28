@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28T12:22:56.723Z",
+ "updated": "2026-11-28T17:46:14.109Z",
  "source": "NASA EONET",
  "events": [
   {
    "kind": "ice",
-   "date": "2026-11-20T00:00:00Z",
-   "title_sv": "Isberget A85",
-   "title_en": "Iceberg A85",
+   "date": "2026-11-26T00:00:00Z",
+   "title_sv": "Isberget A83",
+   "title_en": "Iceberg A83",
    "where_sv": "Södra ishavet, vid Antarktis",
    "where_en": "Southern Ocean, near Antarctica",
    "value_sv": "",
