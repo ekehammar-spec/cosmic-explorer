@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-11-29",
+  "title": "Spitzer Reveals Stellar Family Tree",
+  "title_sv": "Stjärnornas familjeträd i W5",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA11046/PIA11046~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA11046/PIA11046~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA11046/PIA11046~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA11046",
+  "credit": "NASA/JPL-Caltech/Harvard-Smithsonian CfA",
+  "taken": "2008",
+  "src": "library",
+  "id": "PIA11046",
+  "px": [
+    1695,
+    1920
+  ],
+  "w": 565,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgABwDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQQGB//EACQQAAIBAwQCAgMAAAAAAAAAAAECAwAEEQUSITETQWFxBiJC/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgMB/8QAGhEAAwEBAQEAAAAAAAAAAAAAAAECEQMhMv/aAAwDAQACEQMRAD8A51BEZpkjAP7EDitAfxzfDvUFPa5PdRaLGFZmPbDv4p291CRbWGBZMhRgg/zz1Rde4i3KFX0Zq60yWAg4O09ZqMwuPVPLMDDIqsQ27OCOPuiruUCc8d80kC5Uvwv0d1Zjg56BXrin7u008QoIpMNjJYrxn7z1WRsLpLdju4zwTWkiksruwklWdMoMsjOFyfjPfrqpVqZnO0m0wrUfBb2x8UrPKTgMOABQrMXbLHJq7U54ZGVIRwvvOagqiDun/9k=",
+  "quiz": [
+    {
+      "q": "Vad är en nebulosa för något?",
+      "options": [
+        "Ett moln av gas och stoft",
+        "En döende planet i solsystemet",
+        "En tät samling av svarta hål"
+      ],
+      "correct": 0,
+      "fact": "Nebulosor är enorma moln av gas och rymdstoft där nya stjärnor föds när materialet dras samman av tyngdkraften."
+    },
+    {
+      "q": "Varför fångas denna bild i infrarött ljus?",
+      "options": [
+        "Infrarött ljus avslöjar dolda stjärnor bakom stoft",
+        "Det är det enda ljus som rymden sänder ut",
+        "Människoögat kan bara se infrarött ljus i rymden"
+      ],
+      "correct": 0,
+      "fact": "Infrarött ljus har längre våglängder som kan tränga igenom tätt kosmiskt stoft, vilket gör att vi ser stjärnor som annars är osynliga."
+    },
+    {
+      "q": "Hur bildas de ihåliga håligheterna i molnet?",
+      "options": [
+        "Genom kollisioner med andra gasmoln",
+        "Genom strålning från nyfödda massiva stjärnor",
+        "Genom utplåning från närliggande svarta hål"
+      ],
+      "correct": 1,
+      "fact": "Kraftig strålning och stjärnvindar från de äldsta och mest massiva stjärnorna blåser bort omgivande gas och skapar stora håligheter."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att rymden är som ett stort bageri där det bakas stjärnor av deg. I detta lysande gasmoln kan man se flera generationer av stjärnor växa upp tillsammans. De äldsta stjärnorna lyser i mitten och har blåst upp stora bubblor i gasen. Det är precis som när man blåser såpbubblor i ett moln av mjöl.",
+    "nyborjare": "Det här infraröda porträttet som togs år 2008 av NASAs rymdteleskop Spitzer visar stjärnornas storslagna familjeträd i ett moln kallat W5. I bildens mitt syns äldre stjärnor som lyser likt blå prickar inuti stora håligheter. Den starka strålningen från dessa äldre stjärnor har gröpt ur tomrummen i gasen och triggat igång födseln av helt nya stjärnor i molnens kanter. På så sätt skapas stjärnor i flera generationer efter varandra i ett ständigt pågående kosmiskt kretslopp.",
+    "entusiast": "Spitzer Space Telescope fångade detta stjärnbildande område kända som W5 i infrarött ljus år 2008, vilket gör det möjligt att blicka djupt in genom de ogenomträngliga stoftmolnen. Bilden illustrerar klassisk sekventiell stjärnbildning där massiva stjärnor i de centrala håligheterna driver på processen. Den fotoevaporation och de stjärnvindar som genereras av dessa tidiga populationer komprimerar omgivande gas och damm. Det leder till att nya generationer av stjärnor tänds i gränserna mot tomrummen, en mekanism som upprätthåller stjärnproduktionen i gigantiska molekylmoln."
+  },
+  "terms": [
+    {
+      "term": "nebulosa",
+      "explanation": "Ett gigantiskt moln av gas och rymdstoft som ofta utgör födelseplatsen för nya stjärnor."
+    },
+    {
+      "term": "rymdteleskop",
+      "explanation": "Ett avancerat astronomiskt instrument som placerats i omloppsbana kring jorden för att observera universum utan atmosfärens störningar."
+    },
+    {
+      "term": "infrarött",
+      "explanation": "En typ av ljus med längre våglängder än det synliga ljuset som gör det möjligt att se genom kosmiskt stoft."
+    },
+    {
+      "term": "stjärnvindar",
+      "explanation": "Ett konstant flöde av laddade partiklar som slungas ut från en stjärnas yta ut i rymden."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine space is like a big bakery where stars are baked like dough. In this glowing gas cloud, you can see several generations of stars growing up together. The oldest stars shine in the middle and have blown big bubbles in the gas, just like blowing soap bubbles in a cloud of flour.",
+      "nyborjare": "This infrared portrait taken in 2008 by NASA's Spitzer Space Telescope reveals the grand family tree of stars in a cloud called W5. In the center of the image, older stars shine like blue dots inside large cavities. The strong radiation from these older stars has carved out empty spaces in the gas and triggered the birth of brand new stars at the edges of the cloud, creating generations in a continuous cosmic cycle.",
+      "entusiast": "Captured in 2008 by the Spitzer Space Telescope, this star-forming region known as W5 is viewed in infrared light to peer deep through impenetrable dust clouds. The image illustrates classic sequential star formation where massive stars within the central cavities drive the process. Photoevaporation and stellar winds generated by these early populations compress surrounding gas and dust, triggering the ignition of new stellar generations at the boundaries of the voids."
+    },
+    "terms": [
+      {
+        "term": "nebula",
+        "explanation": "A giant cloud of gas and space dust that often serves as the birthplace for new stars."
+      },
+      {
+        "term": "space telescope",
+        "explanation": "An advanced astronomical instrument placed in orbit around Earth to observe the universe without atmospheric interference."
+      },
+      {
+        "term": "infrared",
+        "explanation": "A type of light with longer wavelengths than visible light, making it possible to see through cosmic dust."
+      },
+      {
+        "term": "stellar winds",
+        "explanation": "A constant stream of charged particles ejected from the surface of a star into space."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a nebula?",
+        "options": [
+          "A cloud of gas and dust",
+          "A dying planet in the solar system",
+          "A dense cluster of black holes"
+        ],
+        "correct": 0,
+        "fact": "Nebulae are massive clouds of gas and space dust where new stars are born when material contracts due to gravity."
+      },
+      {
+        "q": "Why is this image captured in infrared light?",
+        "options": [
+          "Infrared light reveals hidden stars behind dust",
+          "It is the only light space emits",
+          "The human eye can only see infrared in space"
+        ],
+        "correct": 0,
+        "fact": "Infrared light has longer wavelengths that can penetrate dense cosmic dust, allowing us to see stars that are otherwise invisible."
+      },
+      {
+        "q": "How are the hollow cavities formed in the cloud?",
+        "options": [
+          "Through collisions with other gas clouds",
+          "Through radiation from newborn massive stars",
+          "Through destruction by nearby black holes"
+        ],
+        "correct": 1,
+        "fact": "Powerful radiation and stellar winds from the oldest and most massive stars blow away surrounding gas, creating large cavities."
+      }
+    ]
+  }
+}

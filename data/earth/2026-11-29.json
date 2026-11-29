@@ -1,0 +1,73 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-11-29",
+  "title": "Marine Layer Clouds off the California Coast",
+  "title_sv": "Marina molnlager utanför Kaliforniens kust",
+  "place": "Kaliforniens kust, USA",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001627/GSFC_20171208_Archive_e001627~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001627/GSFC_20171208_Archive_e001627~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001627/GSFC_20171208_Archive_e001627~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001627",
+  "credit": "NASA Earth Observatory image by Jesse Allen and Robert Simmon, using VIIRS Day-Night Band data from the Suomi National Polar-orbiting Partnership",
+  "source": "NASA Earth Observatory image by Jesse Allen and Robert Simmon, using VIIRS Day-Night Band data from the Suomi National Polar-orbiting Partnership.",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e001627",
+  "archive": true,
+  "px": [
+    1920,
+    1715
+  ],
+  "w": 640,
+  "h": 571,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAcACADASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAwQFAQIG/8QAJBAAAgIBAwQCAwAAAAAAAAAAAQIAEQMEIUEFEhMxMmFRcZH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8Ahtp+7SAJb5ch3P4iGZCrtislQa/kvJjYIhIo3dRDqeG3XsAtjx7JgShiDtWwsw3htLuh9zHjojY/dcQ2NSSDZNH9wOiyg1EdUFOJi9bC48x7rviSepHvK4z8W9gcwFdKuTNj8g5JojaMInjBFe4bEipplVRQA2E1ABQNzZED/9k=",
+  "levels": {
+    "barn": "Bilden visar hur det ser ut från rymden på natten. Du ser ljus från städer som lyser upp mörkret. Det finns också stora moln som flyter runt längs kusten. En del moln ligger lågt nere vid marken och vattnet. Andra moln ligger högre upp. Månen skiner på de höga molnen så att de kastar skuggor på molnen där under.",
+    "nyborjare": "Den här nattsatellitbilden togs den 27 september 2012 och visar låga marina molnlager utanför Kaliforniens kust. Bilden fångades med ett särskilt band som kan upptäcka svagt ljus från bland annat stadsljus och reflekterat månljus. Ett oregelbundet molnområde syns sväva utanför kusten där månen fick höga moln att kasta tydliga skuggor på de lägre molnen. Låga moln kan vara farliga för flyg- och fartygstrafik, men de har tidigare varit svåra för satelliter att upptäcka. Vanliga väderinstrument som använder termiskt infrarött ljus kan bara visa höga moln eftersom de låga molnen har ungefär samma temperatur som marken.",
+    "entusiast": "Den 27 september 2012 fångade instrumentet Visible Infrared Imaging Radiometer Suite ombord på satelliten Suomi NPP en nattlig vy över låga marina molnlager längs Kaliforniens kust. Instrumentets dag-natt-band detekterar ljus i våglängder från grönt till nära infrarött och använder filtreringsteknik för att observera signaler som gasflammor, norrsken, bränder, stadsljus och reflekterat månljus. Under bildtagningen befann sig månen i tilltagande halvmånefas vilket gjorde att de höga molnen kastade distinkta skuggor på det marina molnlagret undertill. Låga moln utgör allvarliga risker för flyg- och sjötrafik men har historiskt varit svåra att upptäcka med satelliter. För att visa detta illustrerar forskare hur samma scen ser ut i termisk infraröd strålning, det band meteorologer vanligen använder för att övervaka moln på natten. I det bandet syns enbart höga moln eftersom de låga har samma temperatur som marken och därmed smälter samman termiskt. Suomi NPP är ett samarbete mellan NASA, National Oceanic and Atmospheric Administration och försvarsdepartementet."
+  },
+  "terms": [
+    {
+      "term": "Suomi NPP",
+      "explanation": "En satellit som är resultatet av ett samarbete mellan NASA, National Oceanic and Atmospheric Administration och försvarsdepartementet."
+    },
+    {
+      "term": "Visible Infrared Imaging Radiometer Suite",
+      "explanation": "Ett instrument ombord på Suomi NPP som fångade nattvyn med sitt dag-natt-band."
+    },
+    {
+      "term": "dag-natt-band",
+      "explanation": "En funktion hos instrumentet som detekterar ljus i våglängder från grönt till nära infrarött under natten."
+    },
+    {
+      "term": "termisk infraröd",
+      "explanation": "Ett våglängdsband som meteorologer vanligen använder för att övervaka moln på natten genom temperaturmätningar."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This picture shows what the Earth looks like from space at night. You can see lights glowing from cities in the dark. There are also large clouds floating along the coast. Some clouds are low near the ground and water while others are higher up. The Moon is shining on the high clouds so they cast shadows on the clouds below.",
+      "nyborjare": "This nighttime satellite image was acquired on September 27, 2012, and shows low-lying marine layer clouds along the coast of California. The image was captured using a special band that can detect faint light from city lights and reflected moonlight. An irregularly shaped patch of high clouds hovers off the coast where the Moon caused high clouds to cast distinct shadows on the marine layer clouds below. Low clouds pose serious hazards for air and ship traffic, but satellites have historically had difficulty detecting them. Standard weather instruments using thermal infrared light can only show high clouds because low clouds share roughly the same temperature as the ground.",
+      "entusiast": "On September 27, 2012, the Visible Infrared Imaging Radiometer Suite aboard the Suomi NPP satellite captured a nighttime view of low-lying marine layer clouds along the coast of California. The instrument's day-night band detects light in wavelengths from green to near-infrared and uses filtering techniques to observe signals such as gas flares, auroras, wildfires, city lights, and reflected moonlight. During the capture, the Moon was in its waxing gibbous phase, causing high clouds to cast distinct shadows on the marine layer clouds below. Low clouds pose serious hazards for air and ship traffic but have traditionally been difficult for satellites to detect. To illustrate this, the second image shows the scene in thermal infrared, the band meteorologists generally use to monitor clouds at night, where only high clouds are visible because low clouds are roughly the same temperature as the ground. Suomi NPP is the result of a partnership between NASA, the National Oceanic and Atmospheric Administration, and the Department of Defense."
+    },
+    "terms": [
+      {
+        "term": "Suomi NPP",
+        "explanation": "A satellite resulting from a partnership between NASA, the National Oceanic and Atmospheric Administration, and the Department of Defense."
+      },
+      {
+        "term": "Visible Infrared Imaging Radiometer Suite",
+        "explanation": "An instrument aboard the Suomi NPP satellite that captured the nighttime view using its day-night band."
+      },
+      {
+        "term": "day-night band",
+        "explanation": "A sensor band that detects light in a range of wavelengths from green to near-infrared."
+      },
+      {
+        "term": "thermal infrared",
+        "explanation": "The band meteorologists generally use to monitor clouds at night based on temperature."
+      }
+    ],
+    "place": "California Coast, USA"
+  }
+}
