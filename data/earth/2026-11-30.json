@@ -1,0 +1,73 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-11-30",
+  "title": "Barra da Tijuca, Rio de Janeiro, from Space",
+  "title_sv": "Barra da Tijuca i Rio de Janeiro från rymden",
+  "place": "Rio de Janeiro, Brasilien",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000252/GSFC_20171208_Archive_e000252~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000252/GSFC_20171208_Archive_e000252~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000252/GSFC_20171208_Archive_e000252~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000252",
+  "credit": "Landsat 8/NASA Earth Observatory",
+  "source": "Image credit: Landsat 8/NASA Earth Observatory",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000252",
+  "archive": true,
+  "px": [
+    1116,
+    744
+  ],
+  "w": 640,
+  "h": 426,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAVACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgUD/8QAJxAAAQQBBAAFBQAAAAAAAAAAAQACAxEEBRIhMQZBYXGBExQiUcH/xAAYAQADAQEAAAAAAAAAAAAAAAABAgQAA//EABwRAQEAAgIDAAAAAAAAAAAAAAEAAxECUSExQf/aAAwDAQACEQMRAD8AT1bU4/qFsQcJGG76BP8AUhjazkPeWyyvpx5ANLtHHFNms27QWCtrjVny9/2nZINOwJWySPYJRyNn5H5TB81cVfe598B+0Jhme1z2g243Xn8LOxPEW54hnIYB3IFEmq4knDsqUG+9l2PYcLHyWYkctteZY+CAyxZ9Sekxj5dRcnVTJyHB7gwBo9O0nuJu0IV4AeKaCqkknlCEbX//2Q==",
+  "levels": {
+    "barn": "Tänk dig att titta på en stor stad uppifrån molnen. I den här bilden från rymden ser vi Rio de Janeiro där det hölls stora tävlingar i sport för några år sedan, nämligen de olympiska spelen år 2016. Satelliten tog bilden i september året innan spelen skulle börja. Staden ser ut som ett spännande pussel med gröna skogar, stora byggnader och glittrande vatten. Det är som att kika på en jättestor karta som visar hur allt låg redo för alla som skulle tävla och springa.",
+    "nyborjare": "Den här satellitbilden visar Rio de Janeiro i Brasilien och området kring stadens olympiska park. Bilden togs i september 2015 inför de olympiska sommarspelen 2016 av en satellit som hjälper oss att studera vår planet. Från rymden kan forskare se hur städer förändras och hur landskapet ser ut. Det är en bild som fångar en särskild stund i historien då staden förberedde sig för att ta emot idrottare från hela världen, som till exempel gymnaster, cyklister och simhoppare som tävlade om guldmedaljer.",
+    "entusiast": "Bilden är tagen av satelliten Landsat 8 som skickats upp i omloppsbana kring jorden för att observera vår planet. Området som syns är Barra da Tijuca i Rio de Janeiro i Brasilien där den olympiska parken låg inför sommarspelen 2016. Satelliten använder en sensor som kallas Operational Land Imager, förkortat OLI, för att samla in detaljerad information om jordytan. Instrumentet registrerar ljus i olika våglängder vilket gör att forskare kan följa hur marken används och hur stadsmiljöer utvecklas över tid. Den här typen av observationer är en del av det vetenskapliga arbete som bedrivs vid NASA Goddard Space Flight Center, där man forskar inom bland annat jordvetenskap för att bättre förstå vår föränderliga värld."
+  },
+  "terms": [
+    {
+      "term": "Landsat 8",
+      "explanation": "En rymdsatellit som tar bilder av jorden och hjälper forskare att studera vår planet."
+    },
+    {
+      "term": "Operational Land Imager",
+      "explanation": "En sensor placerad på satelliten Landsat 8 som används för att fotografera jordytan."
+    },
+    {
+      "term": "NASA Goddard Space Flight Center",
+      "explanation": "En rymdmyndighet som bidrar till forskning inom bland annat jordvetenskap och rymdutforskning."
+    },
+    {
+      "term": "Rio de Janeiro",
+      "explanation": "En stad i Brasilien som var värd för de olympiska sommarspelen 2016."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine looking down at a big city from high up in the clouds. In this picture from space, we see Rio de Janeiro where big sports competitions were held a few years ago, namely the Olympic Games in the year 2016. The satellite took the photo in September the year before the games started. The city looks like an exciting puzzle with green forests, large buildings and glittering water. It is like peeking at a giant map showing how everything was ready for everyone competing.",
+      "nyborjare": "This satellite image shows Rio de Janeiro in Brazil and the area around the city's Olympic Park. The picture was taken in September 2015 ahead of the 2016 Summer Olympic Games by a satellite that helps us study our planet. From space, scientists can see how cities change and what the landscape looks like. It is an image capturing a specific moment in history when the city was preparing to welcome athletes from all over the world, such as gymnasts, cyclists, and divers competing for gold medals.",
+      "entusiast": "The image was captured by the Landsat 8 satellite, which orbits Earth to observe our planet. The area shown is Barra da Tijuca in Rio de Janeiro, Brazil, where the Olympic Park was located ahead of the 2016 Summer Games. The satellite uses a sensor known as the Operational Land Imager, abbreviated as OLI, to gather detailed information about the Earth's surface. This instrument records light in various wavelengths, enabling researchers to monitor land use and urban development over time. Such observations are part of the scientific work conducted at the NASA Goddard Space Flight Center, which engages in endeavors including Earth science to better understand our changing world."
+    },
+    "terms": [
+      {
+        "term": "Landsat 8",
+        "explanation": "A satellite that captures images of the Earth and helps scientists study our planet."
+      },
+      {
+        "term": "Operational Land Imager",
+        "explanation": "A sensor on the Landsat 8 satellite used to photograph the Earth surface."
+      },
+      {
+        "term": "NASA Goddard Space Flight Center",
+        "explanation": "A space center enabling scientific missions through endeavors such as Earth Science."
+      },
+      {
+        "term": "Rio de Janeiro",
+        "explanation": "A city in Brazil that hosted the 2016 Summer Olympic Games."
+      }
+    ],
+    "place": "Rio de Janeiro, Brazil"
+  }
+}

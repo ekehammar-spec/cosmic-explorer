@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-11-30",
+  "title": "Saturn: Before the Plunge",
+  "title_sv": "Saturnus norra halvklot",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA21892/PIA21892~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA21892/PIA21892~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA21892/PIA21892~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA21892",
+  "credit": "NASA/JPL-Caltech/Space Science Institute",
+  "taken": "2017",
+  "src": "library",
+  "id": "PIA21892",
+  "px": [
+    1009,
+    1012
+  ],
+  "w": 638,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgACADASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAQUAAgQGB//EACkQAAIBAwMBBwUAAAAAAAAAAAECAwAEEQUGIVESEyIxYZGhI0FxgbH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A55UqyI0jqiKWdjgKBkk1tdpFZbdQS3AS41HGeeVhPQdT6+1Au07auqX6CXultoT5SXDdjP4Hmfamq7JhUfW1mFW6JCSPkilt7uW6uHJDNz1NLn1S6Y57w0GZaXEVjE91H4ph4IvQ45P6H9pXLI8zl3YkmgHJRV+y5+aFBXFCrGhQf//Z",
+  "quiz": [
+    {
+      "q": "Vad består Saturnus huvudsakligen av?",
+      "options": [
+        "Fast sten och metall",
+        "Väte och helium",
+        "Koldioxid och kväve"
+      ],
+      "correct": 1,
+      "fact": "Saturnus är en gasjätte som mestadels bygger upp av väte och helium, precis som solsystemets andra jätteplaneter."
+    },
+    {
+      "q": "Vad är det som gör Saturnus så känd i rymden?",
+      "options": [
+        "Dess enorma issystem i omloppsbanan",
+        "Att den har en fast yta att landa på",
+        "Att den kretsar närmast solen av alla planeter"
+      ],
+      "correct": 0,
+      "fact": "Planetens vida och ljusa ringsystem består av otaliga bitar av is och stendamm som kretsar kring jätten."
+    },
+    {
+      "q": "Hur stor är Saturnus jämfört med jorden?",
+      "options": [
+        "Den är ungefär lika stor som jorden",
+        "Den är drygt nio gånger större än jorden i diameter",
+        "Den är mindre än jorden men mycket tyngre"
+      ],
+      "correct": 1,
+      "fact": "Saturnus är en enorm planet vars diameter är mer än nio gånger större än vår egen planet."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig en stor och mysig godisboll som flyger runt i rymden med ett jättelikt skärp gjort av gnistrande is runt midjan. Den här fina bilden togs år 2017 av rymdsonden Cassini när den tittade rakt ner på planetens nordpol. Det ser nästan ut som en virvlande skiva i en färgstark kakelugn. Saturnus är så stor att tusentals jordklot skulle få plats inuti den.",
+    "nyborjare": "År 2017 sände rymdsonden Cassini denna fantastiska bild av Saturnus norra halvklot innan rymdfarkosten avslutade sitt uppdrag. Bilden togs med en vidvinkelkamera som använde rött ljus för att fånga detaljer i molnen. Saturnus är en gasjätte i vårt solsystem, vilket betyder att den saknar en fast yta. I stället möts man av ett djupt hav av flytande väte och helium under de stormiga molnen. Runt planeten kretsar ett vidsträckt ringsystem som gör den till en av himlens vackraste synobjekt.",
+    "entusiast": "Denna historiska bild av Saturnus norra halvklot togs den 13 september 2017 av rymdsonden Cassini från ett avstånd av 1,1 miljoner kilometer. Observationen utfördes i synligt rött ljus med rymdsondens vidvinkelkamera och ger en bildupplösning på 64 kilometer per pixel. Bilden är tagen under Cassinis så kallade Grand Finale-fas, strax innan farkosten styrdes in i planetens atmosfär för en kontrollerad förstörelse. Saturnus är den näst största planeten i solsystemet och uppvisar dynamiska vädersystem, inklusive den berömda sexkantiga stormen vid nordpolen som studerats noggrant under uppdragets gång."
+  },
+  "terms": [
+    {
+      "term": "gasjätte",
+      "explanation": "En stor planet som till största delen består av gaser i stället för fast sten."
+    },
+    {
+      "term": "rymdfarkost",
+      "explanation": "Ett obemannat eller bemannat fordon som skickas ut i rymden för forskning."
+    },
+    {
+      "term": "atmosfär",
+      "explanation": "Det lager av gaser som omger en himlakropp och hålls kvar av gravitationen."
+    },
+    {
+      "term": "nordpol",
+      "explanation": "Den nordligaste punkten på en roterande planets eller himlakropps yta."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a giant gas ball floating in space wearing a glittering hula hoop made of ice. This lovely picture was taken in 2017 by a robotic spacecraft named Cassini as it looked down at the planet's north pole. It looks a bit like a swirling colorful marble floating in the dark void. Saturn is so huge that thousands of Earths could fit inside it.",
+      "nyborjare": "In 2017, the Cassini spacecraft sent back this stunning view of Saturn's northern hemisphere just before ending its historic mission. The image was captured in visible red light using a wide-angle camera to reveal intricate cloud patterns. Saturn is a gas giant, meaning it lacks a solid surface and instead features deep layers of fluid hydrogen and helium beneath swirling storms. Encircling the planet is a brilliant ring system that makes it unique.",
+      "entusiast": "This historic image of Saturn's northern hemisphere was captured on September 13, 2017, by NASA's Cassini spacecraft from a distance of 1.1 million kilometers. The view was recorded in visible red light using the spacecraft wide-angle camera, achieving an image scale of 64 kilometers per pixel. This observation took place during Cassini's dramatic Grand Finale phase, shortly before the spacecraft plunged into the planet's atmosphere. Saturn remains a primary target for planetary science due to its complex internal structure, magnificent rings, and fascinating polar weather patterns."
+    },
+    "terms": [
+      {
+        "term": "gas giant",
+        "explanation": "A massive planet composed mostly of gases rather than solid rock."
+      },
+      {
+        "term": "spacecraft",
+        "explanation": "A vehicle designed for travel or operation outside Earth's atmosphere for exploration."
+      },
+      {
+        "term": "atmosphere",
+        "explanation": "The envelope of gases surrounding a planet or other celestial body."
+      },
+      {
+        "term": "north pole",
+        "explanation": "The point in the northern hemisphere where a planet's axis of rotation meets its surface."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is Saturn mainly composed of?",
+        "options": [
+          "Solid rock and metal",
+          "Hydrogen and helium",
+          "Carbon dioxide and nitrogen"
+        ],
+        "correct": 1,
+        "fact": "Saturn is a gas giant primarily made up of hydrogen and helium, much like other giant planets in our solar system."
+      },
+      {
+        "q": "What makes Saturn famous across the solar system?",
+        "options": [
+          "Its extensive ring system made of ice",
+          "Having a solid rocky surface to walk on",
+          "Orbiting closer to the sun than any other planet"
+        ],
+        "correct": 0,
+        "fact": "The planet is renowned for its magnificent ring system composed of countless pieces of ice and rocky debris."
+      },
+      {
+        "q": "How large is Saturn compared to Earth?",
+        "options": [
+          "Roughly the same size as Earth",
+          "More than nine times wider than Earth",
+          "Smaller than Earth but much heavier"
+        ],
+        "correct": 1,
+        "fact": "Saturn is a colossal planet with a diameter more than nine times that of our home planet."
+      }
+    ]
+  }
+}

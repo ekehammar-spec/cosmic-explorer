@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "Barra da Tijuca i Rio de Janeiro från rymden",
+  "title_en": "Barra da Tijuca, Rio de Janeiro, from Space",
+  "place": "Rio de Janeiro, Brasilien",
+  "place_en": "Rio de Janeiro, Brazil",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000252/GSFC_20171208_Archive_e000252~small.jpg",
+  "archive": true
+ },
+ {
   "date": "2026-11-29",
   "title": "Marina molnlager utanför Kaliforniens kust",
   "title_en": "Marine Layer Clouds off the California Coast",
