@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-01",
+  "title": "Nor’easter Churns Atlantic Waters",
+  "title_sv": "En kraftig höststorm rör om i Atlantens vatten",
+  "place": "USA:s ostkust",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+  "credit": "NASA Earth Observatory / Lauren Dauphin",
+  "source": "NASA Earth Observatory images by Lauren Dauphin, using MODIS data from NASA EOSDIS LANCE and GIBS/Worldview .",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+  "w": 480,
+  "h": 400,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAbACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQb/xAAlEAACAQQABQUBAAAAAAAAAAABAhEAAyExEhNBUWEEIiMyM0L/xAAVAQEBAAAAAAAAAAAAAAAAAAADAv/EABgRAQEBAQEAAAAAAAAAAAAAAAABAhEx/9oADAMBAAIRAxEAPwDiyxgDpuga3M1jDxNMq8JAJg+aJRWcrbCnJYdc4qYWdU9wLzCYlYxBqvpbQeSx4UXbdqfPgmoRbw290SXcsAAsZNF4D4jGTuoN+gos56u1W5yysrxRO6Z7tpLSWwxJOW9uAPFQY/Vf57VW/bRUUgZLEU0nEP/Z",
+  "levels": {
+    "barn": "Titta på bilden och se hur vattnet nära land har virvlar i brunt och grönt. Det beror på att en stor storm har rört om i havet med hårda vindar och vågor. Vinden har dragit upp sand och lera från botten och floder har fört med sig jord ut i vattnet. Det gör att havsvattnet ändrar färg och ser lite annorlunda ut än vanligt.",
+    "nyborjare": "Sammandraget visar USA:s ostkust med delstaten North Carolina, Virginia och Maryland. Bilden till vänster är tagen innan en kraftig höststorm drog fram och bilden till höger är tagen efter stormen. Efter ovädret syns stora virvlar i nyanser av brunt, grönt och turkost i bukter och kustområden. Färgerna kommer sannolikt från sediment, det vill säga partiklar som har rörts upp från havsbotten av vind och vågor. Även floder som svällt av kraftigt regn har fört med sig sediment och organiskt material ut i kustområdena.",
+    "entusiast": "Satellitbilderna har tagits av instrumentet MODIS ombord på NASA:s Terra-satellit. MODIS observerar jorden i flera olika spektralband och samlar in data som hjälper forskare att studera förändringar i miljön. Bilden till vänster visar kusten under lugnare förhållanden den 18 november 2026, medan bilden till höger är fångad den 28 november, strax efter att en kraftig höststorm dragit in över USA:s ostkust från Florida till New England. Stormen orsakade svåra översvämningar, kraftiga vindar och höga vattenstånd, där vattennivån i Annapolis nådde den tionde högsta nivån någonsin. De kraftiga vindarna och vågorna virvlade upp sediment från havsbotten, samtidigt som floder fyllda av regnvatten transporterade ut sediment och löst organiskt material i kustvattnen. Genom att analysera dessa observationer från MODIS kan forskare följa hur extrema väderhändelser snabbt förändrar vattenkvaliteten och sedimenttransporten i kustområden."
+  },
+  "terms": [
+    {
+      "term": "MODIS",
+      "explanation": "Ett instrument på NASA:s Terra-satellit som tar bilder av jordens yta."
+    },
+    {
+      "term": "Terra",
+      "explanation": "En av NASA:s forskningssatelliter i omloppsbana runt jorden."
+    },
+    {
+      "term": "Cape Hatteras Lighthouse",
+      "explanation": "En fyr i North Carolina där starka vindar uppmättes under stormen."
+    },
+    {
+      "term": "Outer Banks",
+      "explanation": "En rad öar utanför North Carolinas kust som drabbades av översvämningar."
+    },
+    {
+      "term": "Chesapeake Bay",
+      "explanation": "En stor vik längs den amerikanska ostkusten som drabbades av måttliga till svåra översvämningar."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at the picture and see how the water near the coast has brown and green swirls. This happens because a big storm has stirred up the sea with strong winds and waves. The wind pulls up sand and mud from the bottom and rivers carry soil out into the water. This makes the seawater change color and look a bit different than usual.",
+      "nyborjare": "The images show the U.S. East Coast including North Carolina, Virginia, and Maryland. The left image was taken before a powerful nor'easter storm swept through, and the right image was captured after the storm. Following the severe weather, large swirls in shades of brown, green, and turquoise appear in sounds, bays, and nearshore waters. These colors likely come from sediment churned up from the seafloor by wind and waves, along with swollen rivers carrying sediment and dissolved organic material into coastal waters.",
+      "entusiast": "The satellite images were captured by the MODIS instrument aboard NASA's Terra satellite. MODIS observes Earth across multiple spectral bands, collecting data that helps researchers study environmental changes. The left image shows the coast under calmer conditions on November 18, 2026, while the right image was captured on November 28, shortly after a strong nor'easter swept across the U.S. East Coast from Florida to New England. The storm caused damaging winds, heavy rain, pounding surf, and coastal flooding, with water levels in Annapolis reaching the tenth-highest crest on record. The intense winds and waves whipped up sediment from the seafloor while swollen rivers transported sediment and dissolved organic material into coastal waters. By analyzing these MODIS observations, researchers can track how extreme weather events rapidly alter water quality and sediment transport in coastal environments."
+    },
+    "terms": [
+      {
+        "term": "MODIS",
+        "explanation": "An instrument on NASA's Terra satellite that captures images of Earth's surface."
+      },
+      {
+        "term": "Terra",
+        "explanation": "One of NASA's Earth-observing research satellites."
+      },
+      {
+        "term": "Cape Hatteras Lighthouse",
+        "explanation": "A lighthouse in North Carolina where strong winds were recorded during the storm."
+      },
+      {
+        "term": "Outer Banks",
+        "explanation": "A string of barrier islands off the coast of North Carolina affected by overwash and flooding."
+      },
+      {
+        "term": "Chesapeake Bay",
+        "explanation": "A large bay along the U.S. East Coast that experienced moderate to major flooding."
+      }
+    ],
+    "place": "U.S. East Coast"
+  }
+}

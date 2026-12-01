@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-01",
+  "title": "Hubble Studies Galaxy Similar to Milky Way",
+  "title_sv": "NGC 4394",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+  "link": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+  "credit": "NASA",
+  "taken": "",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+  "px": [
+    1600,
+    1653
+  ],
+  "w": 480,
+  "h": 496,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgAB8DASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABgUEAQL/xAAjEAACAgIBBAIDAAAAAAAAAAABAgMEABEhBTFBUSIjMmFx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAXEQEBAQEAAAAAAAAAAAAAAAABEQAC/9oADAMBAAIRAxEAPwAJXgMjAAZUSoFHI2f1nitqKIaHybzlmjWaRlVQDI3j1izJdNNUa/ErmaapobA/uM7tJaldUmXcjYatkISnn3jnq4k2OqQ4XnkYm6VNFF9hOmXnt3wVXnKEc5RjuEAENrWRKTUZkXVOoyWHLyHt2w3LIXcsTnZLZfl22PWZJZx4ygGi3f/Z",
+  "quiz": [
+    {
+      "q": "Vad är en stavgalax för något?",
+      "options": [
+        "En galax med en central stav av stjärnor",
+        "En galax som håller på att dras sönder",
+        "En galax helt utan spiralarmar"
+      ],
+      "correct": 0,
+      "fact": "En stavgalax har en utdragen stavformad struktur av stjärnor som sträcker sig genom dess mitt."
+    },
+    {
+      "q": "Vilken roll spelar galaxens centrum?",
+      "options": [
+        "Det innehåller oftast ett supermassivt svart hål",
+        "Det är där de flesta nya planeter föds",
+        "Det skapar galaxens magnetfält helt på egen hand"
+      ],
+      "correct": 0,
+      "fact": "I mitten av de flesta stora galaxer finns ett supermassivt svart hål som påverkar omgivande stjärnor."
+    },
+    {
+      "q": "Hur bildas spiralarmarna i en galax?",
+      "options": [
+        "Genom densitetsvågor som pressar samman gas och stoft",
+        "Genom att galaxen snurrar så fort att materien kastas ut",
+        "Genom kollisioner med massiva svarta hål"
+      ],
+      "correct": 0,
+      "fact": "Spiralarmar är vågor av förtätad materia som får gas att kollapsa till nya stjärnor när materien passerar."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig en jättestor snurra ute i rymden som lyser av miljarder gnistrande stjärnor. Den här galaxen ser ut som en lysande karusell med armar som vrider sig runt ett ljust mittenparti. Mitt i galaxen finns en rak linje av stjärnor som ser ut som en liten stav. Det är ett gigantiskt stjärnsystem som svävar långt borta i mörkret.",
+    "nyborjare": "Denna vackra bild visar galaxen NGC 4394, belägen i stjärnbilden Berenikes hår. Galaxen är en så kallad stavgalax, vilket kännetecknas av att en central stav av stjärnor skär igenom dess kärna. Ut från staven löper svepande spiralarmar fyllda av gas, stoft och nyfödda stjärnor. Sådana strukturer är vanliga i universum och hjälper astronomer att förstå hur galaxer utvecklas över tid.",
+    "entusiast": "Hubble-teleskopet har fångat galaxen NGC 4394, en linsformad stavgalax klassificerad som SB(r)b i Hubble-sekvensen. Den utmärkande staven fungerar som en dynamisk tratt som leder gas in mot de centrala delarna, vilket kan driva på stjärnbildning eller mata ett aktivt galaxcentrum. Dess närvaro i Coma Berenices placerar den i ett område rikt på galaxer, vilket ger värdefulla insikter om hur galaktisk växelverkan och miljö påverkar stjärnpopulationer och morfologisk utveckling."
+  },
+  "terms": [
+    {
+      "term": "galax",
+      "explanation": "Ett enormt system av miljarder stjärnor, gas och stoft som hålls samman av gravitation."
+    },
+    {
+      "term": "stavgalax",
+      "explanation": "En typ av spiralgalax som har en central, stavliknande struktur byggd av stjärnor."
+    },
+    {
+      "term": "spiralarm",
+      "explanation": "Ett böjt band av stjärnor och gas som sträcker sig ut från centrum i en galax."
+    },
+    {
+      "term": "stjärnbild",
+      "explanation": "Ett utvalt område på stjärnhimlen som rymmer ett igenkännbart mönster av stjärnor."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a giant spinning pinwheel out in space shining with billions of sparkling stars. This galaxy looks like a glowing carousel with arms twisting around a bright center. Right through the middle runs a straight line of stars looking like a tiny bar. It is a gigantic star system floating far away in the dark.",
+      "nyborjare": "This beautiful image displays the galaxy NGC 4394, located in the constellation Coma Berenices. The galaxy is classified as a barred spiral, characterized by a central bar of stars cutting through its core. Sweeping spiral arms filled with gas, dust, and newborn stars extend from the bar. Such structures are common in the universe and help astronomers understand how galaxies evolve.",
+      "entusiast": "The Hubble Space Telescope has captured NGC 4394, a barred spiral galaxy classified as SB(r)b in the Hubble sequence. The prominent bar acts as a dynamical funnel channeling gas toward the central regions, potentially fueling star formation or feeding an active galactic nucleus. Located in the Coma Berenices constellation, it resides in a region rich in galactic structures, offering valuable insights into how environment and morphology interact."
+    },
+    "terms": [
+      {
+        "term": "galaxy",
+        "explanation": "A massive system of billions of stars, gas, and dust held together by gravity."
+      },
+      {
+        "term": "barred spiral galaxy",
+        "explanation": "A type of spiral galaxy featuring a central bar-shaped structure made of stars."
+      },
+      {
+        "term": "spiral arm",
+        "explanation": "A curved region of stars and gas extending outward from the center of a galaxy."
+      },
+      {
+        "term": "constellation",
+        "explanation": "A recognized area of the celestial sphere enclosing a distinct pattern of stars."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a barred spiral galaxy?",
+        "options": [
+          "A galaxy featuring a central bar structure of stars",
+          "A galaxy that is currently being torn apart",
+          "A galaxy completely lacking any spiral arms"
+        ],
+        "correct": 0,
+        "fact": "A barred spiral galaxy features a bright bar-shaped structure of stars stretching across its center."
+      },
+      {
+        "q": "What typically resides at a galaxy center?",
+        "options": [
+          "A supermassive black hole",
+          "A cluster of newly formed planets",
+          "The main magnetic field generator"
+        ],
+        "correct": 0,
+        "fact": "Most large galaxies harbor a supermassive black hole at their very core."
+      },
+      {
+        "q": "How do spiral arms form in galaxies?",
+        "options": [
+          "Through density waves compressing gas and dust",
+          "By centrifugal force throwing matter outward",
+          "Through collisions with massive black holes"
+        ],
+        "correct": 0,
+        "fact": "Spiral arms are density waves that trigger gas compression and subsequent star formation."
+      }
+    ]
+  }
+}
