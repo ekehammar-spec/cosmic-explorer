@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:57:58.658Z",
+ "updated": "2026-12-02T21:29:48.274Z",
  "source": "NASA EONET",
  "events": [
   {
@@ -14,19 +14,19 @@
   },
   {
    "kind": "fire",
-   "date": "2026-11-21T23:15:00Z",
-   "title_sv": "Skogsbrand i Highland, Virginia",
-   "title_en": "Wildfire in Highland, Virginia",
-   "where_sv": "",
-   "where_en": "",
-   "value_sv": "360 hektar",
-   "value_en": "360 hectares"
-  },
-  {
-   "kind": "fire",
    "date": "2026-11-25T10:43:00Z",
    "title_sv": "Skogsbrand i Cleburne, Alabama",
    "title_en": "Wildfire in Cleburne, Alabama",
+   "where_sv": "",
+   "where_en": "",
+   "value_sv": "230 hektar",
+   "value_en": "230 hectares"
+  },
+  {
+   "kind": "fire",
+   "date": "2026-11-24T10:44:00Z",
+   "title_sv": "Skogsbrand i Lafayette, Mississippi",
+   "title_en": "Wildfire in Lafayette, Mississippi",
    "where_sv": "",
    "where_en": "",
    "value_sv": "230 hektar",
