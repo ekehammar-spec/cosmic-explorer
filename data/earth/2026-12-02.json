@@ -1,0 +1,68 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-02",
+  "title": "Shades of Autumn and Winter in Japan",
+  "title_sv": "Hösten och vinterns nyanser i Japan",
+  "place": "Japanska alperna, Japan",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+  "credit": "NASA Earth Observatory",
+  "source": "NASA Earth Observatory image by Lauren Dauphin, using Landsat data from the U.S. Geological Survey .",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+  "w": 480,
+  "h": 400,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAbACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQIDAAQG/8QAJBAAAgICAAUFAQAAAAAAAAAAAQIDEQASBCEiMUEFE1FhccH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAERAv/aAAwDAQACEQMRAD8A85xbiSWogFR2JpRQ+uWaZTB7EgdmEq31UOV1kFZZeJFkJZCr8DKeoSiTi2UHpjOq9vH5meK1pOCYSEmgnM7ZxkHxlpJZZWFszAmgB5/BiuKoKen584QUiswJIJBPnAD8ZRwAFI7kYeGVWYhhYr+40apDGWjLxsUdDsCTWGUv7I2TTY86FY0fT6lqANd9a+sDkhZowToj0oJ7d8d5OV//2Q==",
+  "levels": {
+    "barn": "Titta på den vackra bilden från rymden. Den visar Japan där höst och vinter möts. På vissa ställen lyser skogarna i fina färger med rött och gult. Högt upp på de stora bergen har det kommit vit snö. Berget Fuji syns också med sin snöklädda topp. Snön kom lite senare än vanligt i år. När kalla vindar blåser in från havet bildas det snö på de höga topparna. Nere i dalarna är det fortfarande höst.",
+    "nyborjare": "Satellitbilden visar de japanska alperna i slutet av november 2026. Ett väderomslag förde med sig tidigt snöfall till de högre bergsregionerna medan skogarna på lägre höjd fortfarande visade upp färgglada höstlöv. Det berömda berget Fuji syns med en vit snötopp vars ankomst var ovanligt sen i år. OLI som står för Operational Land Imager är ett instrument ombord på satelliten Landsat 9 som tog bilden den 23 november. När fuktig luft från Japanska havet pressas uppåt av bergen kondenserar vattenångan och faller som snö i områden som Minami-alperna väster om Tokyo.",
+    "entusiast": "Satellitbilden över de japanska alperna fångades den 23 november 2026 av instrumentet OLI, vilket står för Operational Land Imager, ombord på jordobservationssatelliten Landsat 9. Bilden togs under en lugn period mellan stormar. Det tidiga snöfallet 2026 i bergsregionerna orsakades av att en fukt- och kall luftmassa från Japanska havet rörde sig mot sydost från den 19 november och tvingades uppåt av den bergiga terrängen. Detta orsakade kondensation av vattenånga som föll som snö på toppar överstigande 3 000 meter i Minami-alperna, belägna cirka 150 kilometer väster om Tokyo. Nedanför de snötäckta topparna pågick fortfarande höstlövsäsongen momijigari med intensivt röda och gula färger i skogarna. Den japanska meteorologiska korporationen rapporterade att höstfärgerna i vissa regioner nådde sitt klimax senare än normalt. Även det konformade berget Fuji uppvisade en snötopp som dröjde till den 30 oktober, vilket är omkring fyra veckor senare än vanligt, i en sen trend där det senaste snörekordet sattes 2024. Data från undersökningen samlades in av United States Geological Survey."
+  },
+  "terms": [
+    {
+      "term": "Landsat 9",
+      "explanation": "En jordobservationssatellit som samlar in data om planetens yta med hjälp av avancerade instrument."
+    },
+    {
+      "term": "Operational Land Imager",
+      "explanation": "Det instrument ombord på Landsat 9 som fångade bilden i november 2026."
+    },
+    {
+      "term": "Minami-alperna",
+      "explanation": "En bergskedja med några av Japans högsta toppar belägen cirka 150 kilometer väster om Tokyo."
+    },
+    {
+      "term": "momijigari",
+      "explanation": "Den japanska säsongen för röd lövjakt då människor söker upp färgstarka höstskogar."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at this lovely picture from space showing Japan where autumn meets winter. In some places forests glow in pretty red and yellow colors. High up on the big mountains white snow has arrived. Mount Fuji is also visible with its snow-covered peak. The snow came a little later than usual this year. When cold winds blow in from the sea snow forms on the high peaks while valleys remain in autumn.",
+      "nyborjare": "The satellite image shows the Japanese Alps in late November 2026. A weather shift brought early-season snowfall to higher mountainous regions while lower forests still displayed colorful fall foliage. The iconic Mount Fuji is visible with a white snowcap whose arrival was unusually late this year. OLI which stands for Operational Land Imager is an instrument aboard the Landsat 9 satellite that captured the image on November 23. When moist air from the Sea of Japan is forced upward by mountains water vapor condenses and falls as snow in areas like the Minami Alps west of Tokyo.",
+      "entusiast": "The satellite image over the Japanese Alps was captured on November 23, 2026, by the OLI instrument, meaning Operational Land Imager, aboard the Landsat 9 Earth-observing satellite. The image was taken during a calm period between storms. The early snowfall in mountainous regions was triggered by a cold and moist air mass from the Sea of Japan moving southeastward from November 19, which was forced upward by the mountainous terrain. This caused water vapor condensation falling as snow on peaks exceeding 3000 meters in the Minami Alps, located about 150 kilometers west of Tokyo. Below the snow-covered peaks, the autumn foliage season known as momijigari was still ongoing with brilliant red and yellow colors in the forests. The Japan Meteorological Corporation reported that autumn colors in some regions peaked later than normal. Additionally, the cone-shaped Mount Fuji exhibited a snowcap that was delayed until October 30, which is about four weeks later than usual, following a late trend where the latest snowcap record occurred in 2024. Data was gathered using Landsat data from the United States Geological Survey."
+    },
+    "terms": [
+      {
+        "term": "Landsat 9",
+        "explanation": "An Earth-observing satellite that collects data about the planet's surface using advanced instruments."
+      },
+      {
+        "term": "Operational Land Imager",
+        "explanation": "The instrument aboard Landsat 9 that captured the image in November 2026."
+      },
+      {
+        "term": "Minami Alps",
+        "explanation": "A mountain range containing some of Japan's tallest peaks located about 150 kilometers west of Tokyo."
+      },
+      {
+        "term": "momijigari",
+        "explanation": "The Japanese season of red leaf hunting when people seek out colorful autumn foliage."
+      }
+    ],
+    "place": "Japanese Alps, Japan"
+  }
+}

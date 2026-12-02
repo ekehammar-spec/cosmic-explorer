@@ -1,0 +1,143 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-02",
+  "title": "Planetary Nebula NGC 7293 also Known as the Helix Nebula",
+  "title_sv": "Helixnebulosan NGC 7293",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA07902/PIA07902~medium.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA07902/PIA07902~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA07902/PIA07902~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA07902",
+  "credit": "NASA/JPL-Caltech/SSC",
+  "taken": "2005",
+  "src": "library",
+  "id": "PIA07902",
+  "px": [
+    1280,
+    983
+  ],
+  "w": 640,
+  "h": 491,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAYACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwYH/8QAJBAAAQQBAwMFAAAAAAAAAAAAAQACAxEEBSExBhJhEyJRcZH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREBAQADAQAAAAAAAAAAAAAAAQACAxEx/9oADAMBAAIRAxEAPwDncMRkdwSPgJzgaPJl0zHjLnngNFlKY3ljraaPC1vTmt42AHev3e9oBc0b0t9QPtGSyjUtHyMDbIYPHBSeSIVbPxajqTWYtRnjELe2KMEC+Xfazchqk9mJGK1Y3U2uoeAhCw7yuC/yoONkoQmqxf/Z",
+  "quiz": [
+    {
+      "q": "Vad är en planetarisk nebulosa?",
+      "options": [
+        "En födelseplats för nya planeter.",
+        "Ett gasmoln från en döende stjärna.",
+        "Ett moln av planeter i omlopp."
+      ],
+      "correct": 1,
+      "fact": "En planetarisk nebulosa har inget med planeter att göra utan är det yttre gaslager som en döende stjärna stöter ifrån sig."
+    },
+    {
+      "q": "Vad händer med stjärnans kärna när nebulosan bildas?",
+      "options": [
+        "Den blir till en vit dvärg.",
+        "Den exploderar till ett svart hål.",
+        "Den slocknar och försvinner helt."
+      ],
+      "correct": 0,
+      "fact": "Stjärnans innersta del blir en extremt het, liten och tät vit dvärg som lyser svagt under miljarder år."
+    },
+    {
+      "q": "Hur liknar denna stjärna vår egen sol?",
+      "options": [
+        "Den har samma ålder som solen.",
+        "Den har en liknande massa och livscykel.",
+        "Den kretsar kring samma galaktiska centrum."
+      ],
+      "correct": 1,
+      "fact": "Objektet ger oss en föraning om hur vår egen sol kommer att bete sig när dess bränsle tar slut."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig en stor bubbla i rymden som lyser i vackra färger. Det är gas som en döende stjärna har blåst i väg åt alla håll. I mitten finns en liten glödande rest kvar av stjärnan. Det liknar en jättelik blomma som sakta öppnar sig i mörkret.",
+    "nyborjare": "Denna bild visar Helixnebulosan, som är en planetarisk nebulosa. Trots namnet har den ingenting med planeter att göra. När stjärnor som liknar vår sol börjar få slut på bränsle i sina inre delar stöter de i stället bort sina yttre gaslager ut i rymden. Kvar i mitten blir en vit dvärg, som är en extremt kompakt och het stjärnrest. Forskare använder ultraviolett ljus för att studera processen eftersom det avslöjar den heta gasen och den döende stjärnan på ett tydligt sätt.",
+    "entusiast": "Bilden är fångad i ultraviolett ljus av rymdteleskopet Galaxy Evolution Explorer och visar planetariska nebulosan NGC 7293, populärt känd som Helixnebulosan. Detta objekt är ett av de närmaste exemplen på den stellära evolutionens slutfas för stjärnor med låg till medelstor massa. När stjärnan förbrukar sitt bränsle expanderar de yttre lagren och kastas ut i den interstellära rymden. Den kvarvarande kärnan utvecklas till en vit dvärg med hög temperatur men liten radie, vars intensiva ultravioletta strålning joniserar den omgivande gasen och får den att lysa. Sådana observationer ger avgörande kunskap om stjärnors slutskeden och hur grundämnen sprids i universum."
+  },
+  "terms": [
+    {
+      "term": "nebulosa",
+      "explanation": "Ett enormt moln av gas och stoft som svävar ute i rymden mellan stjärnorna."
+    },
+    {
+      "term": "vit dvärg",
+      "explanation": "Den extremt täta och tätt packade rest som blir kvar när en medelstor stjärna dör."
+    },
+    {
+      "term": "ultraviolett ljus",
+      "explanation": "Osynlig strålning med högre energi än det synliga ljuset som våra ögon kan uppfatta."
+    },
+    {
+      "term": "interstellära",
+      "explanation": "Det tomrum och de ämnen som befinner sig i utrymmet mellan stjärnorna i en galax."
+    },
+    {
+      "term": "joniserar",
+      "explanation": "Processen då strålning slår bort elektroner från atomer så att gasen börjar lysa."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a giant bubble in space glowing in bright colors. This is gas that a dying star has blown away in all directions. In the very middle, a small glowing piece of the star remains. It looks like a giant flower slowly opening up in the dark.",
+      "nyborjare": "This image shows the Helix Nebula, which is a planetary nebula. Despite its name, it has nothing to do with planets. When stars similar to our Sun run out of fuel in their cores, they expel their outer gas layers into space. What remains in the center is a white dwarf, which is an extremely compact and hot stellar remnant. Scientists use ultraviolet light to study this process because it clearly reveals the hot gas and the dying star.",
+      "entusiast": "Captured in ultraviolet light by the Galaxy Evolution Explorer space telescope, this image shows the planetary nebula NGC 7293, commonly known as the Helix Nebula. This object is one of the closest examples of the final evolutionary phase for low to intermediate mass stars. As the star exhausts its fuel, the outer layers expand and are ejected into interstellar space. The remaining core evolves into a white dwarf with high temperature and small radius, whose intense ultraviolet radiation ionizes the surrounding gas and makes it glow. Such observations provide crucial insight into stellar endpoints and the chemical enrichment of the universe."
+    },
+    "terms": [
+      {
+        "term": "nebula",
+        "explanation": "A giant cloud of gas and dust drifting out in space between the stars."
+      },
+      {
+        "term": "white dwarf",
+        "explanation": "The extremely dense and compact remnant left behind when a medium-sized star dies."
+      },
+      {
+        "term": "ultraviolet",
+        "explanation": "Invisible radiation carrying higher energy than the visible light our eyes can perceive."
+      },
+      {
+        "term": "interstellar",
+        "explanation": "The vast space and material found between the various stars within a galaxy."
+      },
+      {
+        "term": "ionizes",
+        "explanation": "The process where radiation strips electrons from atoms, causing the gas to emit light."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a planetary nebula?",
+        "options": [
+          "A nursery where new planets form.",
+          "A cloud of gas from a dying star.",
+          "A large cluster of orbiting planets."
+        ],
+        "correct": 1,
+        "fact": "A planetary nebula has nothing to do with planets but is the outer gas layer expelled by a dying star."
+      },
+      {
+        "q": "What happens to the star core as the nebula forms?",
+        "options": [
+          "It evolves into a white dwarf.",
+          "It explodes into a black hole.",
+          "It fades out and vanishes completely."
+        ],
+        "correct": 0,
+        "fact": "The innermost part of the star becomes an extremely hot, small, and dense white dwarf shining dimly."
+      },
+      {
+        "q": "In what way is this star similar to our Sun?",
+        "options": [
+          "It shares the exact age of the Sun.",
+          "It has a similar mass and life cycle.",
+          "It orbits around the same galactic center."
+        ],
+        "correct": 1,
+        "fact": "The object gives us a preview of how our own Sun will behave when its fuel runs out."
+      }
+    ]
+  }
+}
