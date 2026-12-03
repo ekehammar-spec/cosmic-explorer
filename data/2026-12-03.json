@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-03",
+  "title": "Approach Above Africa",
+  "title_sv": "Progress 97 närmar sig rymdstationen",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
+  "link": "https://www.nasa.gov/image-detail/iss075e0279522/",
+  "credit": "NASA",
+  "taken": "2024",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/iss075e0279522/",
+  "px": [
+    1600,
+    1200
+  ],
+  "w": 480,
+  "h": 360,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAYACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgL/xAAjEAACAQQCAgIDAAAAAAAAAAABAhEAAwQhBTESYRNBUXGB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwIE/8QAHBEAAgICAwAAAAAAAAAAAAAAAAECEgMRITFB/9oADAMBAAIRAxEAPwCoPkUaIPo0nds3LiuhVQrCCBqadd1Xuf4KXu3gAQIM9HyG6zrZudfTOcWjcVylzFuXGCXDE/Xo1p/ihduxj8xUHmMc3LYvBYdBJIM6/fo0/wAdlvk44dCC4ADLPVW02HGSXBQXDCkxccA/U6rlsJTBDMSOgehRRR2Y9InRxpBVlBUiDWbxgvF8z43pKKdb7Booq4vYOSKXR//Z",
+  "quiz": [
+    {
+      "q": "Vad är den huvudsakliga uppgiften för en lastfarkost?",
+      "options": [
+        "Att leverera nödvändigheter och förnödenheter till rymdstationen",
+        "Att transportera utnötta solpaneler tillbaka till jorden",
+        "Att bogsera stationen till en högre omloppsbana"
+      ],
+      "correct": 0,
+      "fact": "Lastfarkoster som Progress används regelbundet för att förse besättningen på den internationella rymdstationen med mat, syre, vatten och vetenskaplig utrustning."
+    },
+    {
+      "q": "Hur rör sig en rymdfarkost för att docka med rymdstationen?",
+      "options": [
+        "Den bromsar kraftigt tills den står helt stilla",
+        "Den flyger i samma höga hastighet i omloppsbana",
+        "Den faller rakt ner mot jorden under kontrollerade former"
+      ],
+      "correct": 1,
+      "fact": "För att docka måste farkosten och rymdstationen hålla samma enorma hastighet på cirka 28 000 kilometer i timmen i sin omloppsbana runt jorden."
+    },
+    {
+      "q": "Varför färdas rymdstationen i en låg omloppsbana runt jorden?",
+      "options": [
+        "För att undvika solens starka och skadliga strålning",
+        "För att göra det enklare att skicka upp besättningar och last",
+        "För att jordens dragningskraft är noll på den höjden"
+      ],
+      "correct": 1,
+      "fact": "En lägre omloppsbana gör att raketer inte behöver lika mycket bränsle för att nå fram, vilket sparar enorma mängder energi vid uppskjutningen."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att en stor leksaksbil ska parkera, men att den gör det högt uppe i luften och kör jättefort. Det är precis så det ser ut när en rymdfarkost närmar sig rymdstationen. Den kommer farande som en snabb pil i ett mörkt rum och ska möta ett jättestort hus som svävar i rymden. Rymdfarkosten har med sig paket med god mat och roliga saker till astronauterna som bor där uppe.",
+    "nyborjare": "Den här bilden från den 26 november 2024 visar hur den ryska lastfarkosten Progress 97 närmar sig den internationella rymdstationen för dockning. Rymdstationen fungerar som ett avancerat laboratorium som kretsar runt jorden på ungefär 400 kilometers höjd. För att dockningen ska lyckas måste farkosten och stationen flyga i exakt samma hastighet, vilket är omkring 28 000 kilometer i timmen. Lastfarkoster är helt avgörande för att astronauterna ska få nya förråd av mat, vatten och vetenskaplig utrustning.",
+    "entusiast": "Bilden tagen den 26 november 2024 illustrerar den ryska obemannade lastfarkosten Progress 97 under dess slutgiltiga anflygning mot den internationella rymdstationen. I omloppsbanan på cirka 400 kilometers höjd färdas både stationen och farkosten med en hastighet av omkring 7,66 kilometer per sekund i förhållande till marken. Dockningsprocessen kräver extrem precision, autonoma eller fjärrstyrda system samt perfekt synkronisering av banmekaniken. Progress-programmet har under decennier varit en av hörnstenarna för den permanent bemannade närvaron i låg omloppsbana, och levererar kontinuerligt drivmedel, syre, experiment och förnödenheter till ISS."
+  },
+  "terms": [
+    {
+      "term": "omloppsbana",
+      "explanation": "Den krökta bana som en himlakropp eller en farkost följer runt en annan kropp på grund av gravitationen."
+    },
+    {
+      "term": "dockning",
+      "explanation": "När två separata rymdfarkoster eller en farkost och en rymdstation kopplas ihop till en enda enhet i rymden."
+    },
+    {
+      "term": "lastfarkost",
+      "explanation": "Ett obemannat rymdskepp vars främsta uppgift är att transportera utrustning och förnödenheter till rymdstationer."
+    },
+    {
+      "term": "laboratorium",
+      "explanation": "En specialbyggd miljö eller rymdmodul fylld med avancerad vetenskaplig utrustning för att utföra experiment."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a big toy car trying to park, but doing it high up in the air while driving super fast. That is exactly what it looks like when a spacecraft approaches the space station. It comes flying like a fast arrow in a dark room to meet a huge house floating in space. The spacecraft carries packages with good food and fun things for the astronauts living up there.",
+      "nyborjare": "This image from November 26, 2024, shows the Russian cargo spacecraft Progress 97 approaching the International Space Station for docking. The space station acts as an advanced laboratory orbiting Earth at an altitude of about 400 kilometers. For the docking to succeed, the spacecraft and the station must fly at the exact same speed, which is around 28,000 kilometers per hour. Cargo spacecraft are absolutely crucial for providing astronauts with fresh supplies of food, water, and scientific equipment.",
+      "entusiast": "The image captured on November 26, 2024, illustrates the Russian uncrewed cargo spacecraft Progress 97 during its final approach toward the International Space Station. In orbit at an altitude of approximately 400 kilometers, both the station and the vehicle travel at a velocity of about 7.66 kilometers per second relative to the ground. The docking process requires extreme precision, automated or remote-controlled navigation systems, and perfect synchronization of orbital mechanics. The Progress program has for decades been a cornerstone for the permanently crewed presence in low Earth orbit, continuously delivering propellant, oxygen, experiments, and supplies to the ISS."
+    },
+    "terms": [
+      {
+        "term": "orbit",
+        "explanation": "The curved path that a celestial body or spacecraft follows around another body due to gravity."
+      },
+      {
+        "term": "docking",
+        "explanation": "When two separate spacecraft or a spacecraft and a space station connect together into a single unit in space."
+      },
+      {
+        "term": "spacecraft",
+        "explanation": "A vehicle designed for travel or operation outside Earth's atmosphere, used for exploration or transport."
+      },
+      {
+        "term": "laboratory",
+        "explanation": "A specially constructed environment or space module filled with advanced scientific equipment to conduct experiments."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the primary purpose of a cargo spacecraft?",
+        "options": [
+          "To deliver necessary supplies and provisions to the space station",
+          "To transport worn-out solar panels back to the surface of Earth",
+          "To tow the station into a much higher orbit around Earth"
+        ],
+        "correct": 0,
+        "fact": "Cargo spacecraft like Progress are regularly used to supply the crew on the International Space Station with food, oxygen, water, and scientific equipment."
+      },
+      {
+        "q": "How does a spacecraft move to dock with the space station?",
+        "options": [
+          "It brakes heavily until it stands completely still in space",
+          "It flies at the exact same high speed in orbital motion",
+          "It falls straight down toward Earth under controlled conditions"
+        ],
+        "correct": 1,
+        "fact": "To dock, the spacecraft and the space station must maintain the same enormous speed of about 28,000 kilometers per hour in their orbit around Earth."
+      },
+      {
+        "q": "Why does the space station travel in a low Earth orbit?",
+        "options": [
+          "To avoid the intense and harmful radiation from the Sun",
+          "To make it easier to send up crews and cargo supplies",
+          "To ensure that Earth's gravitational pull is zero at that altitude"
+        ],
+        "correct": 1,
+        "fact": "A lower orbit means rockets do not need as much fuel to reach their destination, which saves enormous amounts of energy during launch."
+      }
+    ]
+  }
+}
