@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-04",
+  "title": "Major Storm Soaks Southern California",
+  "title_sv": "Kraftig storm dränker södra Kalifornien",
+  "place": "Södra Kalifornien, USA",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+  "credit": "NASA Earth Observatory/Lauren Dauphin",
+  "source": "NASA Earth Observatory animation by Lauren Dauphin, using GEOS data from the Global Modeling and Assimilation Office at NASA GSFC.",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+  "w": 480,
+  "h": 320,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAVACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBBAYC/8QAJRAAAgICAQMDBQAAAAAAAAAAAQIDEQAEIQUSYRNRgRQiMUHw/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAZEQEBAAMBAAAAAAAAAAAAAAAAAQIhMUH/2gAMAwEAAhEDEQA/ANBua6yQgOf3z4rLWlpI2qC0SdjLSqw5rONqmUc/bYseMZ6sobXUGgQCMeBPP0+SGUS6sUTH3Fij8Ys6r0tupGLZKxpMD20aIb3zVkoQ7E0h81mb39mTTCs9hFk7gQt0PI+cTV0l4ZSgKLA5rKg25IgSOVB5X8XeGGMVqNfebdMCFAve9Xd0P4ZT67L9dsGHt9MUeV8GsMMt6j//2Q==",
+  "levels": {
+    "barn": "Bilden visar jorden sedd från rymden där ett brett och slingrande band med fukt rör sig över havet. De ljusa fälten visar var det finns ovanligt mycket osynlig vattenånga i luften. När ångan stiger och kyls ner bildas mörka moln och kraftigt regn.\n\nEtt sådant fuktigt stråk kallas för en atmosfärisk flod. Den här stormen drog in över södra Kalifornien och släppte enorma mängder regn på mycket kort tid. Vattnet fick floder och vägar att svämma över, så att skolor fick stänga för att människor skulle vara trygga.",
+    "nyborjare": "Visualiseringen visar mängden vattenånga i atmosfären över Stilla havet och västra Nordamerika, beräknad med hjälp av datormodeller och satellitdata. Ljusa band markerar luftmassor fyllda med fukt som rör sig in mot kusten.\n\nDet långa fuktstråket kallas en atmosfärisk flod, vilket är en smal korridor i atmosfären som transporterar enorma volymer vattenånga. Samtidigt böjde jetströmmen av söderut och styrde ett djupt lågtryck mot södra Kalifornien. När lågtrycket sög åt sig fukten och passerade över ovanligt varmt havsvatten förstärktes ovädret kraftigt. Skyfallen gav mellan 2,5 och 5 centimeter regn i timmen och orsakade svåra översvämningar, jordskred och rekordstora regnmängder även i torra områden som Mojaveöknen och Death Valley.",
+    "entusiast": "Visualiseringen är framtagen med NASAs modelleringssystem GEOS (Goddard Earth Observing System) vid Goddard Space Flight Center. Modellen assimilerar satellitobservationer med fysikaliska atmosfärmodeller för att beräkna den totala mängden fällbar vattenånga, vilket motsvarar den vattenmängd som bildas om en hel vertikal luftpelare kondenseras till vätska. I animationen framträder en markant atmosfärisk flod som ett fuktrikt band över Stilla havet mot Kalifornien.\n\nOvädret utvecklades när polarjetströmmen vek söderut och styrde ett lågtryckssystem mot kusten. Lågtrycket intensifierades kraftigt genom växelverkan med restfukt från den atmosfäriska floden samt rekordhöga ytvattentemperaturer. Enligt National Weather Service sjönk lufttrycket vid havsnivån till nära eller under historiska bottennoteringar för tidig december. Den instabila och fuktmättade luften genererade extrem nederbördsintensitet på 2,5 till över 5 centimeter i timmen.\n\nStormen ledde till omfattande översvämningar och jordskred från Santa Barbara till norra Baja California. Flera mätstationer noterade historiska regnmängder: Thousand Oaks uppmätte stormens högsta total på 26,34 centimeter, medan Long Beach och Lancaster satte nya dygnsrekord med 10,3 respektive 11,9 centimeter. I vanligtvis torra Death Valley föll nära 80 procent av den normala årsnederbörden under ett och samma dygn."
+  },
+  "terms": [
+    {
+      "term": "atmosfärisk flod",
+      "explanation": "Ett långsträckt och smalt band i atmosfären som transporterar stora mängder vattenånga över oceanerna."
+    },
+    {
+      "term": "fällbar vattenånga",
+      "explanation": "Mängden flytande vatten som skulle erhållas om all vattenånga i en vertikal luftpelare kondenserades."
+    },
+    {
+      "term": "GEOS",
+      "explanation": "Ett datormodelleringssystem från NASA som kombinerar satellitmätningar och fysikaliska ekvationer för att analysera atmosfären."
+    },
+    {
+      "term": "jetström",
+      "explanation": "En kraftig och snabb vind på hög höjd som styr lågtryck och vädersystem runt jorden."
+    },
+    {
+      "term": "National Weather Service",
+      "explanation": "USA:s nationella vädertjänst som ansvarar för meteorologiska observationer, prognoser och officiella varningar."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This view of Earth shows a winding, bright band of moisture moving across the ocean. The brightest patches highlight where invisible water vapor is densely gathered in the air. When that vapor cools down, it turns into clouds and heavy rain.\n\nA long moisture stream like this is called an atmospheric river. This storm traveled directly into Southern California and poured out tremendous amounts of rain in just a few hours. Water overflowed roads and rivers, and schools had to close to keep everyone safe.",
+      "nyborjare": "This visualization shows the amount of water vapor in the atmosphere across the Pacific Ocean and western North America, combining satellite observations with atmospheric models. Bright swirling bands reveal air masses loaded with moisture heading toward land.\n\nThe elongated plume is known as an atmospheric river, a narrow conveyor belt that transports enormous quantities of water vapor. Behind it, the jet stream dipped south and guided a Pacific low-pressure system straight toward Southern California. Interacting with the moisture plume and unusually warm ocean surfaces, the storm intensified rapidly. It unleashed rain rates of 2.5 to 5 centimeters per hour, triggering flash floods, mudslides, and record rainfall across coastal cities as well as desert valleys.",
+      "entusiast": "This visualization was produced using NASA’s Goddard Earth Observing System (GEOS) at the Global Modeling and Assimilation Office. GEOS combines satellite observations with atmospheric physics models to estimate total precipitable water vapor—the depth of liquid water if an entire vertical column of air condensed. In the animation, a well-defined atmospheric river appears as an intense moisture plume flowing across the Pacific into California.\n\nThe storm deepened as the jet stream dipped south, steering a Pacific cyclone toward Southern California. Approaching the coast, the system intensified through interaction with remnant moisture from the atmospheric river and record-warm sea surface temperatures. The National Weather Service reported sea-level pressures near or below early December records, driving intense instability. This resulted in extraordinary rainfall rates exceeding 2.5 to 5 centimeters per hour.\n\nFlooding and debris flows impacted regions from Santa Barbara down to northern Baja California. Thousand Oaks recorded the storm's maximum total at 26.34 centimeters. Long Beach and Lancaster set all-time daily records with 10.3 and 11.9 centimeters, while Death Valley received nearly 80 percent of its annual average precipitation during the event."
+    },
+    "terms": [
+      {
+        "term": "atmospheric river",
+        "explanation": "A long and narrow atmospheric corridor that transports dense concentrations of water vapor across oceans."
+      },
+      {
+        "term": "precipitable water vapor",
+        "explanation": "The total depth of liquid water that would result if all vapor in an atmospheric column condensed."
+      },
+      {
+        "term": "GEOS",
+        "explanation": "A NASA earth-system model that assimilates satellite observations to simulate atmospheric dynamics."
+      },
+      {
+        "term": "jet stream",
+        "explanation": "A fast-flowing, narrow current of air in the upper atmosphere that steers cyclonic storm systems."
+      },
+      {
+        "term": "National Weather Service",
+        "explanation": "The federal agency responsible for weather forecasts, severe storm warnings, and climate monitoring in the United States."
+      }
+    ],
+    "place": "Southern California, USA"
+  }
+}

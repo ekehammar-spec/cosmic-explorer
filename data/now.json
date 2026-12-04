@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-04T04:49:01.673Z",
+ "updated": "2026-12-04T18:28:20.533Z",
  "source": "NASA EONET",
  "events": [
+  {
+   "kind": "storm",
+   "date": "2026-12-04T06:00:00Z",
+   "title_sv": "Tropiska cyklonen Bertrand",
+   "title_en": "Tropical Cyclone Bertrand",
+   "where_sv": "Södra Indiska oceanen",
+   "where_en": "Southern Indian Ocean",
+   "value_sv": "vindar på 155 km/h",
+   "value_en": "winds of 155 km/h"
+  },
+  {
+   "kind": "storm",
+   "date": "2026-12-04T12:00:00Z",
+   "title_sv": "Tropiska stormen Xavier",
+   "title_en": "Tropical Storm Xavier",
+   "where_sv": "Södra Stilla havet",
+   "where_en": "Southern Pacific",
+   "value_sv": "vindar på 75 km/h",
+   "value_en": "winds of 75 km/h"
+  },
   {
    "kind": "ice",
    "date": "2026-11-26T00:00:00Z",
@@ -17,16 +37,6 @@
    "date": "2026-11-25T10:43:00Z",
    "title_sv": "Skogsbrand i Cleburne, Alabama",
    "title_en": "Wildfire in Cleburne, Alabama",
-   "where_sv": "",
-   "where_en": "",
-   "value_sv": "230 hektar",
-   "value_en": "230 hectares"
-  },
-  {
-   "kind": "fire",
-   "date": "2026-11-24T10:44:00Z",
-   "title_sv": "Skogsbrand i Lafayette, Mississippi",
-   "title_en": "Wildfire in Lafayette, Mississippi",
    "where_sv": "",
    "where_en": "",
    "value_sv": "230 hektar",
