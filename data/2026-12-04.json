@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-04",
+  "title": "Hubble Spots Sea of Stars",
+  "title_sv": "Stjärnornas hav sett av Hubble",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
+  "link": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
+  "credit": "NASA",
+  "taken": "",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
+  "px": [
+    1600,
+    1115
+  ],
+  "w": 480,
+  "h": 334,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAWACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAIhABAAICAgEEAwAAAAAAAAAAAQARAiESMQMiIzJRQbHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AObmcck6f1KPLKt6O2pOdubYL9XqI8jlg0OmaC2WRdDdvRu4w0iGk3qYz5WZWf2ah5Z6OOrQYQ0x+I9obvcy+RvIWEI1QvxuHqayEPwx2OXuAd/bCEC//9k=",
+  "quiz": [
+    {
+      "q": "Varför ser stjärnor i rymdteleskopbilder ut i regnbågens färger?",
+      "options": [
+        "Olika stjärnor har olika yttemperatur",
+        "Atmosfären bryter ljuset likt ett prisma",
+        "Stjärnor utsänder enbart en färg åt gången"
+      ],
+      "correct": 0,
+      "fact": "En stjärnas yttemperatur avgör dess färg där kalla stjärnor lyser röda och varma stjärnor lyser blåa."
+    },
+    {
+      "q": "Vad är den huvudsakliga uppgiften för Hubbleteleskopet?",
+      "options": [
+        "Att landa på främmande planeter",
+        "Att observera universum ovanför atmosfären",
+        "Att mäta jordens magnetfält direkt"
+      ],
+      "correct": 1,
+      "fact": "Genom att sväva ovanför jordens atmosfär kan Hubble ta skarpa bilder utan störningar från luften."
+    },
+    {
+      "q": "Vad innebär begreppet rymdteleskop?",
+      "options": [
+        "Ett teleskop placerat i omloppsbana i rymden",
+        "Ett instrument enbart för att studera solen",
+        "En kikare som används av astronauter på månen"
+      ],
+      "correct": 0,
+      "fact": "Ett rymdteleskop kretsar kring jorden och slipper därmed jordens atmosfäriska dis och ljusföroreningar."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig en stor kista fylld med gnistrande diamanter i alla regnbågsfärger. Precis så ser det ut när rymdteleskopet tittar på en plats full av stjärnor. Vissa stjärnor är röda och andra är blå, precis som glödlampor som lyser på olika sätt. Det är som ett jättestort fyrverkeri som aldrig tar slut långt ut i den mörka rymden.",
+    "nyborjare": "En bild från rymdteleskopet Hubble visar en tät samling stjärnor som glöder i regnbågens alla färger. Området sjuder av stjärnor i olika åldrar och storlekar. Genom att studera sådana här områden får forskare en bättre förståelse för hur stjärnor föds och utvecklas över tid. Bildmaterialet fungerar också som ett viktigt jämförelsematerial för framtida observationer med nyare instrument i omloppsbana.",
+    "entusiast": "Detta färgsprakande stjärnfält fångat av rymdteleskopet Hubble visar en extremt tät region fylld av stjärnor i olika utvecklingsstadier. Bilden fungerar som en kalibreringskälla och referenspunkt för att förbereda och tolka kommande data från Nancy Grace Roman Space Telescope. Genom att analysera det varierande ljusspektrat från stjärnorna kan astronomer noggrant kartlägga populationer, åldersfördelning och kemisk sammansättning i trånga stjärnmiljöer där gravitationen formar storskaliga strukturer."
+  },
+  "terms": [
+    {
+      "term": "rymdteleskop",
+      "explanation": "Ett avancerat optiskt instrument som placerats i omloppsbana runt jorden för att observera himlakroppar."
+    },
+    {
+      "term": "stjärna",
+      "explanation": "Ett enormt klot av glödgande plasma som producerar egen energi genom fusion."
+    },
+    {
+      "term": "spektrum",
+      "explanation": "En uppdelning av ljus i olika våglängder som avslöjar fysikaliska egenskaper hos ljuskällan."
+    },
+    {
+      "term": "observation",
+      "explanation": "Vetenskaplig mätning eller insamling av data från kosmiska objekt."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a huge chest filled with sparkling diamonds in all the colors of the rainbow. That is what it looks like when the space telescope looks at a place full of stars. Some stars are red and others are blue, just like light bulbs glowing in different ways. It is like a giant firework display that never ends far out in the dark space.",
+      "nyborjare": "An image from the Hubble Space Telescope reveals a dense collection of stars glowing in all colors of the rainbow. The region teems with stars of various ages and sizes. By studying such areas, researchers gain a better understanding of how stars are born and evolve over time. The imagery also serves as important comparison material for future observations with newer instruments in orbit.",
+      "entusiast": "This vibrant star field captured by the Hubble Space Telescope showcases an extremely dense region filled with stars at various evolutionary stages. The image acts as a calibration source and reference point to prepare and interpret upcoming data from the Nancy Grace Roman Space Telescope. By analyzing the varying light spectrum from the stars, astronomers can accurately map populations, age distribution, and chemical composition in crowded stellar environments where gravity shapes large-scale structures."
+    },
+    "terms": [
+      {
+        "term": "space telescope",
+        "explanation": "An advanced optical instrument placed into orbit around Earth to observe celestial bodies."
+      },
+      {
+        "term": "star",
+        "explanation": "A massive sphere of glowing plasma that produces its own energy through fusion."
+      },
+      {
+        "term": "spectrum",
+        "explanation": "A breakdown of light into different wavelengths revealing physical properties of the light source."
+      },
+      {
+        "term": "observation",
+        "explanation": "Scientific measurement or collection of data from cosmic objects."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why do stars in space telescope images appear in rainbow colors?",
+        "options": [
+          "Different stars have varying surface temperatures",
+          "The atmosphere refracts light like a prism",
+          "Stars emit strictly one color at a time"
+        ],
+        "correct": 0,
+        "fact": "A star's surface temperature determines its color where cool stars glow red and hot stars glow blue."
+      },
+      {
+        "q": "What is the primary mission of the Hubble Space Telescope?",
+        "options": [
+          "To land directly on distant planets",
+          "To observe the universe above the atmosphere",
+          "To measure Earth's magnetic field precisely"
+        ],
+        "correct": 1,
+        "fact": "By orbiting above Earth's atmosphere, Hubble captures sharp images without atmospheric interference."
+      },
+      {
+        "q": "What defines a space telescope?",
+        "options": [
+          "An instrument placed in orbit in space",
+          "A device exclusively built to study the sun",
+          "Binoculars used by astronauts on the moon"
+        ],
+        "correct": 0,
+        "fact": "A space telescope orbits Earth and thus avoids atmospheric haze and light pollution."
+      }
+    ]
+  }
+}
