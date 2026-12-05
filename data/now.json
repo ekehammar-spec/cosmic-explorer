@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T07:41:49.366Z",
+ "updated": "2026-12-05T12:38:13.150Z",
  "source": "NASA EONET",
  "events": [
   {
    "kind": "storm",
-   "date": "2026-12-04T18:00:00Z",
+   "date": "2026-12-05T06:00:00Z",
    "title_sv": "Tropiska cyklonen Bertrand",
    "title_en": "Tropical Cyclone Bertrand",
    "where_sv": "Södra Indiska oceanen",
    "where_en": "Southern Indian Ocean",
-   "value_sv": "vindar på 150 km/h",
-   "value_en": "winds of 150 km/h"
+   "value_sv": "vindar på 140 km/h",
+   "value_en": "winds of 140 km/h"
   },
   {
    "kind": "storm",
@@ -31,16 +31,6 @@
    "where_en": "Southern Ocean, near Antarctica",
    "value_sv": "",
    "value_en": ""
-  },
-  {
-   "kind": "fire",
-   "date": "2026-11-25T10:43:00Z",
-   "title_sv": "Skogsbrand i Cleburne, Alabama",
-   "title_en": "Wildfire in Cleburne, Alabama",
-   "where_sv": "",
-   "where_en": "",
-   "value_sv": "230 hektar",
-   "value_en": "230 hectares"
   }
  ]
 }
