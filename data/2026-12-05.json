@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-05",
+  "title": "MESSENGER's First Day",
+  "title_sv": "MESSENGER:s första dygn",
+  "media_type": "image",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+  "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+  "credit": "NASA / JHU APL / CIW",
+  "taken": "2011",
+  "src": "apod",
+  "id": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+  "w": 480,
+  "h": 294,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAATACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCBAYD/8QAIxAAAgEEAgIDAQEAAAAAAAAAAQIDAAQRIQUSIjEGQWFRgf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAFBAiH/2gAMAwEAAhEDEQA/AFfA8TFZQRXE0Cy3Eg7eQz1/gH7Tm+soL2B1eJWUHQKjX+1XtJ0uuPt5YzoqD70K7mRpJlOcZ1n1QRskt7SBrdLVYuuMMFGz+0n+R8JG6SXMKBWA7eK4/cGmj3BVpCrjz1j3mqdzfiHjZmlfG+oQnZqzkt8Zz45czR3whWQiNtlfrNaLn5ntuPaSFuj6HYDdFFQV+Eke5s1aY92x7NZ3l5Xa9eMt4KdD6oopq4//2Q==",
+  "quiz": [
+    {
+      "q": "Hur långt är ett soldygn på planeten Merkurius?",
+      "options": [
+        "Ungefär 24 timmar",
+        "Ungefär 176 jorddygn",
+        "Ungefär 365 jorddygn"
+      ],
+      "correct": 1,
+      "fact": "På grund av Merkurius långsamma rotation och bana runt solen tar det 176 jorddygn mellan två middagar."
+    },
+    {
+      "q": "Vilken sorts himlakropp liknar Merkurius yta mest till utseendet?",
+      "options": [
+        "Mars röda sandöknar",
+        "Jupiters stormiga gasskikt",
+        "Jordens kraterströdda måne"
+      ],
+      "correct": 2,
+      "fact": "Merkurius saknar en tät atmosfär som skyddar mot rymdstenar, vilket gör ytan lika full av kratrar som månen."
+    },
+    {
+      "q": "Vad är anmärkningsvärt med Merkurius inre uppbyggnad?",
+      "options": [
+        "Den har en enorm metallkärna",
+        "Den består mestadels av vattenis",
+        "Den har ett flytande yttre skal"
+      ],
+      "correct": 0,
+      "fact": "Merkurius har en ovanligt stor järnkärna som utgör omkring 85 procent av planetens radie."
+    }
+  ],
+  "levels": {
+    "barn": "Merkurius är den planet som ligger allra närmast solen. Ytan är grå och full av gropar som kallas kratrar. De bildades när stora rymdstenar kraschade där för länge sedan, precis som på vår måne!\n\nPå Merkurius snurrar allting väldigt långsamt. Ett enda soldygn där är lika långt som nästan ett halvt år på jorden. Det betyder att dagen är superhet och natten iskall. Rymdsonden MESSENGER åkte dit för att fotografera hela den steniga världen.",
+    "nyborjare": "År 2011 lade sig NASA:s rymdsond MESSENGER i en kretsbana runt Merkurius. Bilden visar planetens kraterrika yta i två versioner, en i svartvitt och en med förstärkta färger för att framhäva olika bergarter.\n\nEtt soldygn på Merkurius är hela 176 jorddygn långt. Det beror på en märklig kombination av planetens långsamma rotation kring sin egen axel och dess snabba bana runt solen. Eftersom Merkurius i princip saknar en skyddande atmosfär bränns ytan av solen på dagen och kyls ner till extrem kyla på natten. Den lilla stenplaneten har dessutom en enorm järnkärna som skiljer den från de andra stenplaneterna. MESSENGER avslutade sitt uppdrag 2015 genom att krascha mot ytan.",
+    "entusiast": "I april 2011 inledde rymdsonden MESSENGER sin kartläggning av Merkurius under sitt allra första merkuriussoldygn i omloppsbana. Dessa mosaiker, centrerade kring 75 grader östlig longitud, visar både monokroma högupplösta data och färgvariationer som speglar mineralogiska skillnader i planetens skorpa.\n\nMerkurius har en 3:2 spinn-banresonans, vilket innebär att planeten roterar tre gånger runt sin egen axel på två varv runt solen. Denna dynamik gör att ett soldygn, från middag till middag, varar i cirka 176 jorddygn. Den extrema närheten till solen och avsaknaden av en tät atmosfär skapar temperaturskillnader mellan cirka 430 grader Celsius på dagen och minus 180 grader på natten.\n\nUnder sitt fyra år långa uppdrag avslöjade sonden att Merkurius rymmer en oväntat stor metallisk järnkärna och spår av vattenis i permanent skuggade kratrar vid polerna. När bränslet tog slut i april 2015 styrdes farkosten medvetet mot ytan och kraschade."
+  },
+  "terms": [
+    {
+      "term": "soldygn",
+      "explanation": "Tiden det tar för solen att återgå till samma position på himlen, mätt från middag till middag."
+    },
+    {
+      "term": "MESSENGER",
+      "explanation": "En rymdsond från NASA som utforskade och kartlade planeten Merkurius i detalj mellan 2011 och 2015."
+    },
+    {
+      "term": "kretsbana",
+      "explanation": "Den krökta väg som en himlakropp eller rymdfarkost rör sig i runt ett annat objekt i rymden."
+    },
+    {
+      "term": "järnkärna",
+      "explanation": "Det täta metalliska centrumet i en planet som ofta bidrar till att skapa ett magnetfält."
+    },
+    {
+      "term": "spinn-banresonans",
+      "explanation": "Ett gravitationsförhållande där en himlakropps rotationstid förhåller sig till dess omloppstid som ett enkelt bråktal."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Mercury is the closest planet to the Sun. Its surface is grey and full of holes called craters. These were made when giant space rocks crashed there long ago, just like on our Moon!\n\nEverything spins very slowly on Mercury. A single solar day there lasts almost half a year on Earth. That means daytime is boiling hot and nighttime is freezing cold. A robotic spacecraft called MESSENGER traveled there to photograph this entire rocky world.",
+      "nyborjare": "In 2011, NASA's MESSENGER spacecraft entered orbit around Mercury. This image shows the cratered surface in two versions: monochrome on the left and enhanced color on the right to reveal different surface minerals.\n\nA solar day on Mercury lasts about 176 Earth days. This results from a unique combination of its slow axial rotation and its rapid orbit around the Sun. Because Mercury lacks a substantial atmosphere, daytime temperatures soar under direct sunlight, while nighttime plunges into extreme freezing cold. The small rocky world also contains an oversized iron core that sets it apart from other terrestrial planets. MESSENGER concluded its mission in 2015 by intentionally impacting the surface.",
+      "entusiast": "In April 2011, the MESSENGER spacecraft began mapping Mercury during its very first solar day in orbit. These mosaics, centered along the 75-degree East longitude meridian, combine high-resolution monochrome imaging with enhanced color data that highlight composition and geological boundaries across the crust.\n\nMercury is locked in a 3:2 spin-orbit resonance, completing three rotations on its axis for every two orbits around the Sun. This celestial mechanics creates a solar day lasting roughly 176 Earth days. Lacking a dense atmosphere, temperatures swing dramatically from 430 degrees Celsius during daytime to minus 180 degrees at night.\n\nOver four years in orbit, the mission revealed that Mercury hosts an unexpectedly large metallic iron core and deposits of water ice inside permanently shadowed polar craters. MESSENGER ended its exploration on April 30, 2015, with a planned impact into the surface."
+    },
+    "terms": [
+      {
+        "term": "solar day",
+        "explanation": "The time it takes for the Sun to return to the same position in the sky from noon to noon."
+      },
+      {
+        "term": "MESSENGER",
+        "explanation": "A NASA robotic spacecraft that orbited and mapped the planet Mercury between 2011 and 2015."
+      },
+      {
+        "term": "iron core",
+        "explanation": "The dense metallic center of a terrestrial planet that often generates a global magnetic field."
+      },
+      {
+        "term": "spin-orbit resonance",
+        "explanation": "A gravitational relationship where a body's rotation period relates to its orbital period as a simple ratio."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How long is a solar day on the planet Mercury?",
+        "options": [
+          "About 24 hours",
+          "About 176 Earth days",
+          "About 365 Earth days"
+        ],
+        "correct": 1,
+        "fact": "Because of Mercury's slow spin and fast orbit around the Sun, one noon-to-noon cycle takes 176 Earth days."
+      },
+      {
+        "q": "Which celestial body does Mercury's surface most closely resemble?",
+        "options": [
+          "The red deserts of Mars",
+          "Jupiter's stormy atmosphere",
+          "Earth's cratered Moon"
+        ],
+        "correct": 2,
+        "fact": "Mercury lacks a thick protective atmosphere, leaving its surface heavily scarred by impact craters just like our Moon."
+      },
+      {
+        "q": "What is unusual about Mercury's internal structure?",
+        "options": [
+          "It has an enormous metal core",
+          "It is mostly composed of water ice",
+          "It has a liquid outer shell"
+        ],
+        "correct": 0,
+        "fact": "Mercury features an extraordinarily large iron core that takes up about 85 percent of the planet's radius."
+      }
+    ]
+  }
+}
