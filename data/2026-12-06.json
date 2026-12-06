@@ -1,0 +1,143 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-06",
+  "title": "Star Formation in the DR21 Region A",
+  "title_sv": "Stjärnbildning i DR21-regionen",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA05735/PIA05735~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA05735/PIA05735~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA05735/PIA05735~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA05735",
+  "credit": "NASA/JPL-Caltech",
+  "taken": "2004",
+  "src": "library",
+  "id": "PIA05735",
+  "px": [
+    1920,
+    1363
+  ],
+  "w": 640,
+  "h": 454,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAWACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQf/xAAjEAACAgEDBAMBAAAAAAAAAAABAgMRABIhUQQiMUEUI3Gx/8QAGAEAAgMAAAAAAAAAAAAAAAAAAAIBAwT/xAAaEQADAQADAAAAAAAAAAAAAAAAAQIxAxEh/9oADAMBAAIRAxEAPwDn/RdO08yBVLMxpV5OaDwLDMyOq1dEgDM+Kfdd9BHsZap+te7UP5mjitSh0k0LljjDHT4/MjmV6u7X88ZaN2IJ254xHVy9xo6ifZFEjnKafoV1qGQzp8UIEA5NecSsgMr2DZ94YYoViCSQAoDZAN1jJpF0sQtbehhhkMJxn//Z",
+  "quiz": [
+    {
+      "q": "Varför syns inte nyfödda stjärnor i DR21 i vanligt synligt ljus?",
+      "options": [
+        "De döljs bakom tjocka moln av rymdstoft",
+        "De har inte tänts och saknar värme",
+        "Ljusets hastighet bromsas helt av gasen"
+      ],
+      "correct": 0,
+      "fact": "Kosmiskt stoft blockerar och sprider synligt ljus extremt effektivt, medan infrarött ljus kan tränga rakt igenom slöjan."
+    },
+    {
+      "q": "Vilken typ av ljus tränger lättast igenom tät rymdgas och stoft?",
+      "options": [
+        "Ultraviolett ljus med hög energi",
+        "Infrarött ljus med längre våglängd",
+        "Synligt blått ljus med kort våglängd"
+      ],
+      "correct": 1,
+      "fact": "Ljus med längre våglängder sprids betydligt mindre av små stoftkorn och kan därför passera genom täta moln."
+    },
+    {
+      "q": "Vad består de glödande organiska molekylerna i sådana stjärnbildningsområden främst av?",
+      "options": [
+        "Kisel och rent järn",
+        "Flytande kväve och helium",
+        "Kol och väte"
+      ],
+      "correct": 2,
+      "fact": "Polycykliska aromatiska kolväten är kolföreningar som lyser i infrarött när de träffas av strålning från unga stjärnor."
+    }
+  ],
+  "levels": {
+    "barn": "Här ser vi en jättelik barnkammare för stjärnor långt ute i rymden. Runt omkring stjärnorna finns tjocka moln av rymdstoft. Molnen fungerar ungefär som en tjock yllefilt som gömmer allt där bakom. För våra vanliga ögon ser det alldeles mörkt ut. Men med en speciell värmekamera kan ett rymdteleskop kika rakt igenom filten. Då upptäcker vi att det glöder av massor av nyfödda stjärnor som just har börjat lysa och värma upp rymden.",
+    "nyborjare": "I stjärnbilden Svanen, ungefär 10 000 ljusår bort, ligger stjärnfabriken DR21. För vanliga optiska teleskop är området nästan helt svart eftersom ogenomträngliga stoftmoln stänger inne ljuset. År 2004 riktade NASA sitt rymdteleskop Spitzer mot denna kosmiska slöja och avslöjade en fantastisk aktivitet.\n\nSpitzer fångade upp infrarött ljus, vilket i praktiken är värmestrålning. Infrarött ljus har längre våglängd än synligt ljus och passerar obehindrat genom rymdstoftet. Bilden visade en nyfödd jättestjärna som lyser hundratusen gånger starkare än vår sol. Från stjärnan väller heta gasströmmar ut som plöjer genom de omgivande molnen och sätter igång födelsen av ännu fler stjärnor.",
+    "entusiast": "Den massiva stjärnbildningsregionen DR21 i stjärnbilden Svanen döljs av en enorm mängd interstellärt stoft som dämpar optiskt ljus med en faktor på över 10^37. År 2004 presenterade rymdteleskopet Spitzer denna mosaik som kombinerar optiska data, närinfraröda mätningar från 2MASS samt mellaninfraröda observationer från kameran IRAC vid våglängderna 3,6, 4,5, 5,8 och 8 mikrometer.\n\nGenom att observera i det infraröda spektret lyckades forskarna identifiera en av Vintergatans mest massiva protostjärnor, med en luminositet motsvarande 100 000 solar. Bilden blottlägger också kraftfulla bipolära utflöden av het gas som bryter igenom det gigantiska molekylmolnet. De intrikata röda filamenten som sträcker sig över vyn utgörs av polycykliska aromatiska kolväten. Dessa organiska molekyler exciteras av ultraviolett strålning från de unga stjärnorna och fluorescerar vid 8 mikrometer. Mönstret formas i ett dynamiskt samspel mellan strålningstryck, gravitation och interstellära magnetfält."
+  },
+  "terms": [
+    {
+      "term": "ljusår",
+      "explanation": "Den sträcka som en ljusstråle färdas genom rymdens vakuum under ett helt jordår."
+    },
+    {
+      "term": "infrarött ljus",
+      "explanation": "Elektromagnetisk strålning med längre våglängd än synligt rött ljus, ofta uppfattad som värme."
+    },
+    {
+      "term": "protostjärnor",
+      "explanation": "Tidiga utvecklingsstadier av stjärnor som drar ihop sig ur ett gasmoln innan kärnfusion startar."
+    },
+    {
+      "term": "molekylmolnet",
+      "explanation": "Ett tätt och kallt interstellärt gasmoln där vätgas kan bilda molekyler och stjärnor uppstår."
+    },
+    {
+      "term": "interstellärt stoft",
+      "explanation": "Mikroskopiska fasta partiklar av kol, kisel och is som svävar i rymden mellan stjärnorna."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This is a giant nursery for baby stars far away in space. Thick blankets of cosmic dust wrap around the stars like cozy wool coats. To our eyes, the whole area looks completely dark and empty. But space telescopes carry special infrared heat-cameras that see right through the dust blankets. Behind the dust, bright baby stars shine and warm up the cold space around them.",
+      "nyborjare": "Located about 10,000 light-years away in the constellation Cygnus, DR21 is a massive stellar factory. In visible light, thick cosmic dust clouds make the region appear totally black. In 2004, NASA pointed the Spitzer Space Telescope at this region to peer through the obscuring dust.\n\nSpitzer detected infrared light, which corresponds to heat radiation. Because infrared light has a longer wavelength than visible light, it travels easily through interstellar dust. The resulting view revealed a massive newly formed star shining 100,000 times brighter than our Sun. Powerful outflows of hot gas burst from the newborn star, carving channels into the surrounding gas and triggering further star birth.",
+      "entusiast": "The massive star-forming region DR21 in Cygnus is obscured by vast amounts of interstellar dust that attenuate visible light by a factor exceeding 10^37. In 2004, the Spitzer Space Telescope captured this composite mosaic, blending optical survey data, near-infrared measurements from 2MASS, and mid-infrared channels from IRAC at 3.6, 4.5, 5.8, and 8 microns.\n\nInfrared observations enabled astronomers to uncover one of the Milky Way's most massive protostars, boasting a luminosity 100,000 times that of the Sun. Spitzer also resolved energetic bipolar outflows carving through the giant molecular cloud. The sweeping red filaments across the field trace polycyclic aromatic hydrocarbons, organic ring molecules excited by stellar radiation to fluoresce at 8 microns. Their complex morphology is sculpted by a balance of radiation pressure, magnetic fields, and turbulence."
+    },
+    "terms": [
+      {
+        "term": "light-years",
+        "explanation": "The distance that a beam of light travels through empty space in one year."
+      },
+      {
+        "term": "infrared light",
+        "explanation": "Electromagnetic radiation with wavelengths longer than visible light, commonly sensed as radiant heat."
+      },
+      {
+        "term": "protostars",
+        "explanation": "Early evolutionary phases of collapsing gas and dust clouds before sustained nuclear fusion begins."
+      },
+      {
+        "term": "molecular cloud",
+        "explanation": "A dense, cold region of interstellar gas where molecules form and new stars are born."
+      },
+      {
+        "term": "interstellar dust",
+        "explanation": "Microscopic solid grains composed of carbon, silicates, and ice scattered across space between stars."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why are newborn stars in DR21 invisible in normal optical light?",
+        "options": [
+          "They are hidden behind thick cosmic dust clouds",
+          "They have not ignited and lack heat",
+          "Their light speed is completely stopped by gas"
+        ],
+        "correct": 0,
+        "fact": "Interstellar dust scatters and absorbs visible light very efficiently, whereas infrared radiation can pass through the veil."
+      },
+      {
+        "q": "Which type of light passes most easily through dense cosmic dust?",
+        "options": [
+          "High-energy ultraviolet light",
+          "Infrared light with longer wavelengths",
+          "Short-wavelength visible blue light"
+        ],
+        "correct": 1,
+        "fact": "Longer wavelengths experience much less scattering by tiny dust grains, allowing infrared rays to penetrate deep clouds."
+      },
+      {
+        "q": "What are the glowing organic molecules in these star-forming regions made of?",
+        "options": [
+          "Silicon and pure iron",
+          "Liquid nitrogen and helium",
+          "Carbon and hydrogen"
+        ],
+        "correct": 2,
+        "fact": "Polycyclic aromatic hydrocarbons are organic ring molecules made of carbon and hydrogen that glow under stellar radiation."
+      }
+    ]
+  }
+}
