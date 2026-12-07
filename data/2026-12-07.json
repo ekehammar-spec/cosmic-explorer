@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-07",
+  "title": "Triton High Resolution View of Northern Hemisphere",
+  "title_sv": "Tritons norra halvklot",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA00061/PIA00061~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA00061/PIA00061~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA00061/PIA00061~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA00061",
+  "credit": "NASA/JPL",
+  "taken": "1996",
+  "src": "library",
+  "id": "PIA00061",
+  "px": [
+    1000,
+    1000
+  ],
+  "w": 640,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQUGAwL/xAAuEAABAgQEBAMJAAAAAAAAAAABAgMABBEhBQYSMRMiQVFhcdEjRIGRk7HB4fD/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8Am8qZcRiwdmJwuJlUcqdBoVK86bD8wydylh4WQl2YAraqh6Q7wZxLOAyTTYCBwgbdaip+ZguuEKoAak7129YCdVlaRSRV+Yv0qPSMJvLslLtLXxXzRJI5k9ie0UK1mpCb3p4DzhdiigJZ6pqQ2oCxon+7wDXDhpwuTHdlH2jtzxIptEm1m5bbDbQkkkIQEg8Q9BTtBObSfch9T9QFKtQF7il97wqxGhlXtBOnhqOm+1DCw5pqkgyY5k6T7Svx2jCYx5D7LyDLEFwG+rv12gP/2Q==",
+  "quiz": [
+    {
+      "q": "Vilken planet kretsar Triton kring?",
+      "options": [
+        "Saturnus",
+        "Neptunus",
+        "Uranus"
+      ],
+      "correct": 1,
+      "fact": "Triton är Neptunus största måne och upptäcktes bara några veckor efter att planeten själv hittades."
+    },
+    {
+      "q": "Vad orsakar de mörka ränderna på Tritons yta?",
+      "options": [
+        "Vulkaniska utbrott av flytande kväve",
+        "Stora skogar av utomjordingar",
+        "Flytande vatten som rinner"
+      ],
+      "correct": 0,
+      "fact": "Triton har aktiva gejsrar som sprutar ut kvävegas och mörkt stoft högt upp i atmosfären."
+    },
+    {
+      "q": "Hur fick rymdsonden Voyager 2 bilden till jorden?",
+      "options": [
+        "Den sände bilden direkt via laser",
+        "Den sparades på bandspelare och skickades",
+        "Den framkallades i sondens mörkrum"
+      ],
+      "correct": 1,
+      "fact": "År 1989 lagrades datan på en inbyggd bandspelare innan den sändes iväg över miljontals kilometer."
+    }
+  ],
+  "levels": {
+    "barn": "Här ser du en bild av månen Triton som snurrar runt den stora planeten Neptunus. Bilden togs av rymdsonden Voyager 2 redan år 1989. Ytan ser lite knölig ut, ungefär som ett gigantiskt päron som har legat framme lite för länge. Det är en mycket kall värld långt bort i solsystemet.",
+    "nyborjare": "Denna detaljerade bild av månen Triton togs av rymdsonden Voyager 2 under dess förbiflygning år 1989. Triton är Neptunus största måne och skiljer sig från många andra månar genom sin kalla och aktiva yta. Då bilden togs sparades all data på en bandspelare ombord innan den sändes långa avstånd tillbaka till jorden. Den kalla ytan består till stor del av fruset kväve och is som skapar spännande mönster.",
+    "entusiast": "Triton är den största månen i omlopp kring gasjätten Neptunus. Denna högupplösta bild fångades av rymdsonden Voyager 2 under dess historiska förbiflygning den 25 augusti 1989. Eftersom teknologin var begränsad på den tiden lagrades den digitala informationen tillfälligt på en analog bandspelare innan den reläades till jorden. Tritons yta präglas av få nedslagskratrar, vilket tyder på att den är geologiskt ung och aktiv med kryovulkanism där kvävegejsrar bryter igenom ytan."
+  },
+  "terms": [
+    {
+      "term": "måne",
+      "explanation": "En naturlig kropp som rör sig i en bana runt en planet."
+    },
+    {
+      "term": "rymdsond",
+      "explanation": "En obemannad farkost som skickas ut i rymden för att undersöka himlakroppar."
+    },
+    {
+      "term": "kväve",
+      "explanation": "Ett vanligt grundämne som i fast eller flytande form förekommer på mycket kalla platser."
+    },
+    {
+      "term": "omlopp",
+      "explanation": "Den bana som en himlakropp följer runt en annan i rymden."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Here you can see an image of the moon Triton orbiting the giant planet Neptune. The picture was captured by the Voyager 2 spacecraft way back in 1989. The surface looks bumpy, much like a giant fruit that has been sitting on a table for too long. It is a very cold world far out in space.",
+      "nyborjare": "This detailed view of the moon Triton was captured by the Voyager 2 spacecraft during its flyby in 1989. Triton is the largest moon of Neptune and stands out with its extremely cold and active surface. When the picture was taken, all data was stored on a tape recorder onboard before being relayed across vast distances back to Earth. The icy surface consists largely of frozen nitrogen creating fascinating patterns.",
+      "entusiast": "Triton is the largest moon orbiting the ice giant Neptune. This high resolution image was acquired by the Voyager 2 spacecraft during its historic flyby on August 25, 1989. Due to the technology of that era, the digital data was temporarily stored on an onboard tape recorder before being transmitted to Earth. Tritons surface displays very few impact craters, indicating a young and geologically active world shaped by cryovolcanism."
+    },
+    "terms": [
+      {
+        "term": "moon",
+        "explanation": "A natural body that travels in an orbit around a planet."
+      },
+      {
+        "term": "spacecraft",
+        "explanation": "An unmanned vehicle sent into outer space to study celestial objects."
+      },
+      {
+        "term": "nitrogen",
+        "explanation": "A common chemical element that exists as ice or gas in extremely cold environments."
+      },
+      {
+        "term": "orbit",
+        "explanation": "The curved path that a celestial object takes around another body in space."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which planet does Triton orbit?",
+        "options": [
+          "Saturn",
+          "Neptune",
+          "Uranus"
+        ],
+        "correct": 1,
+        "fact": "Triton is the largest moon of Neptune and was discovered shortly after the planet itself."
+      },
+      {
+        "q": "What causes the dark streaks on Triton surface?",
+        "options": [
+          "Volcanic eruptions of nitrogen gas",
+          "Large alien forests growing there",
+          "Liquid water flowing downhill"
+        ],
+        "correct": 0,
+        "fact": "Triton features active geysers that eject nitrogen gas and dark dust high into the atmosphere."
+      },
+      {
+        "q": "How did the Voyager 2 spacecraft send the image?",
+        "options": [
+          "By transmitting data using direct laser",
+          "It was stored on a tape recorder",
+          "It was printed and mailed back home"
+        ],
+        "correct": 1,
+        "fact": "In 1989 the data was stored on an onboard tape recorder before being relayed across millions of kilometers."
+      }
+    ]
+  }
+}
