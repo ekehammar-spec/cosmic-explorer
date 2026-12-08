@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-08",
+  "title": "Enceladus, Old and New",
+  "title_sv": "Enceladus gamla och nya landskap",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA18347/PIA18347~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA18347/PIA18347~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA18347/PIA18347~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA18347",
+  "credit": "NASA/JPL-Caltech/Space Science Institute",
+  "taken": "2015",
+  "src": "library",
+  "id": "PIA18347",
+  "px": [
+    1023,
+    928
+  ],
+  "w": 640,
+  "h": 580,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAdACADASIAAhEBAxEB/8QAGwAAAQQDAAAAAAAAAAAAAAAAAAECAwYEBQf/xAAoEAACAgEEAQALAAAAAAAAAAABAgAEAwUREjEhBhMUIkFRYXGB0fD/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A5tMyjpd7US3sdXLmC9lV8D7nqRUa4tXcGAtxGRwpb5D4mXG/6Q4qGEVKgGPDjHFUT+7+sCo3dOuUGAtV8mEnosPB/Mlq6gVHq7HvJ1y7I/cfb1qzaVkYjg3YPnea2A7FkbFkV0OzKdxEZi7FmO5MSEAhCED/2Q==",
+  "quiz": [
+    {
+      "q": "Vad är en ismåne som Enceladus främst uppbyggd av?",
+      "options": [
+        "Metangas och bergart",
+        "Vattenis och stenig kärna",
+        "Flytande vatten och kisel"
+      ],
+      "correct": 1,
+      "fact": "Ismånar som Enceladus består till största delen av vattenis som omger en stenig kärna."
+    },
+    {
+      "q": "Varför ser vissa områden på en måne mycket äldre ut?",
+      "options": [
+        "De har fler synliga nedslagskratrar",
+        "De saknar helt magnetfält",
+        "De ligger närmare planetens ekvator"
+      ],
+      "correct": 0,
+      "fact": "Ytor som har utsatts för bombardemang under miljarder år samlar på sig mängder av kratrar och framstår som äldre."
+    },
+    {
+      "q": "Vad orsakar geologisk aktivitet på vissa små ismånar?",
+      "options": [
+        "Kosmisk strålning utifrån",
+        "Solen värmer upp ytan",
+        "Tidvattenkrafter från jätteplaneten"
+      ],
+      "correct": 2,
+      "fact": "Gravitationen från moderplaneten skapar starka tidvattenkrafter som knådar månens inre och genererar värme."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig en fryst boll i rymden som är vit som socker. På denna isbolg finns det både platser med många prickar och släta ytor som ser helt nya ut. Det är som om månen har lappat sina kläder med nytt tyg.",
+    "nyborjare": "Saturnus måne Enceladus visar upp en slående kontrast mellan olika typer av landskap. Vissa områden är täckta av nedslagskratrar vilket betyder att de har funnits länge och träffats av asteroider. Andra ytor är yngre och släta eftersom geologisk aktivitet har suddat ut de gamla spåren. Rymdsonden Cassini tog denna bild när den flög förbi och tittade mot den sida av månen som är vänd bort från Saturnus.",
+    "entusiast": "Denna vy av Saturnus måne Enceladus fångar övergången mellan gammal kraterrik terräng och yngre släta ytor på den antisaturnianska hemisfären. Bilden togs av rymdsonden Cassini med norrut uppåt och roterad trettiofyra grader åt höger. Kontrasten belyser den aktiva tektoniken där kryovulkanism och tidvattenuppvärmning från gasjättens gravitation har format om delar av ytan under tidsåldrarna. Genom att studera dessa skillnader kan forskare förstå den inre dynamiken och förekomsten av undersökta hav på yttre solsystemets ismånar."
+  },
+  "terms": [
+    {
+      "term": "nedslagskrater",
+      "explanation": "En djup grop i marken som bildas när en meteorit slår ner i hög hastighet."
+    },
+    {
+      "term": "rymdsond",
+      "explanation": "En obemannad farkost som skickas ut i rymden för att utforska himlakroppar."
+    },
+    {
+      "term": "kryovulkanism",
+      "explanation": "Vulkanisk aktivitet där is och gaser istället för smält sten sprutar ut."
+    },
+    {
+      "term": "tidvattenkrafter",
+      "explanation": "Gravitationskrafter från en stor himlakropp som drar i och deformerar en näraliggande måne."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a frozen ball in space that looks as white as sugar. On this ice ball there are places with many dots and smooth areas that look brand new. It is as if the moon has patched its clothes with new fabric.",
+      "nyborjare": "Saturn's moon Enceladus displays a striking contrast between different types of terrain. Some regions are covered in impact craters, meaning they have existed for a long time and been hit by asteroids. Other surfaces are younger and smoother because geological activity has erased the old tracks. The Cassini spacecraft captured this image while flying past and looking toward the side of the moon facing away from Saturn.",
+      "entusiast": "This view of Saturn's moon Enceladus captures the transition between ancient cratered terrain and younger smoother regions on the anti-Saturn hemisphere. The image was taken by the Cassini spacecraft with north pointing up and rotated thirty-six degrees to the right. The contrast highlights active tectonics where cryovolcanism and tidal heating from the gas giant's gravity have reshaped parts of the surface over ages. By studying these differences, scientists can better understand the internal dynamics and presence of subsurface oceans on icy moons in the outer solar system."
+    },
+    "terms": [
+      {
+        "term": "impact crater",
+        "explanation": "A depression in the ground formed when a meteorite strikes at high speed."
+      },
+      {
+        "term": "spacecraft",
+        "explanation": "An uncrewed vehicle sent into space to explore celestial bodies."
+      },
+      {
+        "term": "cryovolcanism",
+        "explanation": "Volcanic activity where ice and gases erupt instead of molten rock."
+      },
+      {
+        "term": "tidal forces",
+        "explanation": "Gravitational forces from a large celestial body that pull on and deform a nearby moon."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is an icy moon like Enceladus primarily made of?",
+        "options": [
+          "Methane gas and rock",
+          "Water ice and a rocky core",
+          "Liquid water and silicon"
+        ],
+        "correct": 1,
+        "fact": "Icy moons like Enceladus are mostly composed of water ice surrounding a rocky core."
+      },
+      {
+        "q": "Why do certain areas on a moon look much older?",
+        "options": [
+          "They feature more visible impact craters",
+          "They completely lack a magnetic field",
+          "They are located closer to the equator"
+        ],
+        "correct": 0,
+        "fact": "Surfaces subjected to bombardment over billions of years accumulate numerous craters and appear older."
+      },
+      {
+        "q": "What causes geological activity on some small icy moons?",
+        "options": [
+          "Cosmic radiation from outside",
+          "The Sun heating up the surface",
+          "Tidal forces from the giant planet"
+        ],
+        "correct": 2,
+        "fact": "Gravity from the parent planet creates strong tidal forces that knead the moon's interior and generate heat."
+      }
+    ]
+  }
+}

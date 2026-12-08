@@ -1,26 +1,16 @@
 {
- "updated": "2026-12-07T23:13:07.300Z",
+ "updated": "2026-12-08T10:56:33.554Z",
  "source": "NASA EONET",
  "events": [
   {
    "kind": "storm",
-   "date": "2026-12-07T06:00:00Z",
+   "date": "2026-12-07T18:00:00Z",
    "title_sv": "Tropiska cyklonen Bertrand",
    "title_en": "Tropical Cyclone Bertrand",
    "where_sv": "Södra Indiska oceanen",
    "where_en": "Southern Indian Ocean",
-   "value_sv": "vindar på 205 km/h",
-   "value_en": "winds of 205 km/h"
-  },
-  {
-   "kind": "storm",
-   "date": "2026-12-05T00:00:00Z",
-   "title_sv": "Tropiska stormen Xavier",
-   "title_en": "Tropical Storm Xavier",
-   "where_sv": "Södra Stilla havet",
-   "where_en": "Southern Pacific",
-   "value_sv": "vindar på 65 km/h",
-   "value_en": "winds of 65 km/h"
+   "value_sv": "vindar på 220 km/h",
+   "value_en": "winds of 220 km/h"
   },
   {
    "kind": "ice",
