@@ -1,0 +1,143 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-09",
+  "title": "NEOWISE Wise to Comet Lovejoy",
+  "title_sv": "Kometen Lovejoy sedd av NEOWISE",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA19354/PIA19354~medium.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA19354/PIA19354~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA19354/PIA19354~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA19354",
+  "credit": "NASA/JPL-Caltech",
+  "taken": "2015",
+  "src": "library",
+  "id": "PIA19354",
+  "px": [
+    1280,
+    1280
+  ],
+  "w": 640,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAwUCBAYH/8QAIBAAAQQCAgMBAAAAAAAAAAAAAQACAwQFEUFREyExIv/EABcBAQEBAQAAAAAAAAAAAAAAAAIDAQT/xAAXEQEBAQEAAAAAAAAAAAAAAAABAAIR/9oADAMBAAIRAxEAPwDnrIyeEZkBPCZUKJmIAGynBxBij/TdFRdN0GAsq6A9KPhK0MlIDhVn12j7pI7Y8j4a82tI1/o67Ta/mxOS70CeliY5y3lENkkfUeJI0M3sZHZKXyXdqk+XaCXJg09Jf//Z",
+  "quiz": [
+    {
+      "q": "Vad består en kometkärna huvudsakligen av?",
+      "options": [
+        "Is, frusna gaser och stoft",
+        "Klippsten och flytande metaller",
+        "Tätpackad aska från stjärnor"
+      ],
+      "correct": 0,
+      "fact": "Kometer beskrivs ofta som smutsiga snöbollar eftersom de består av vattenis, frusen koldioxid och stenpartiklar."
+    },
+    {
+      "q": "Vad kallas det närmaste avståndet till solen?",
+      "options": [
+        "Aphelium",
+        "Perihelium",
+        "Zenit"
+      ],
+      "correct": 1,
+      "fact": "Perihelium är den punkt i en omloppsbana runt solen där ett objekt befinner sig allra närmast stjärnan."
+    },
+    {
+      "q": "Varför får kometer en svans nära solen?",
+      "options": [
+        "Solförbränning tänder eld på gaserna",
+        "Atmosfärisk friktion hettar upp ytan",
+        "Solvärmen förångar is som frigör stoft"
+      ],
+      "correct": 2,
+      "fact": "När solens värme förångar kometens is frigörs gas och stoftpartiklar som bildar en långlysande svans."
+    }
+  ],
+  "levels": {
+    "barn": "Titta på den lysande bollen som svävar i mörkret! Det är en komet, som man kan tänka sig som en gigantisk och smutsig snöboll ute i rymden. Den består av is, grus och stoft. När kometen åker nära solen smälter eller ångar isen bort och bildar ett luddigt moln runt den, precis som när du andas ut varm luft en kall vinterdag. Den här kometen kallas Lovejoy och den åker på en enorm resa som tar tusentals år.",
+    "nyborjare": "Den här bilden togs år 2015 av rymdteleskopet NEOWISE och visar kometen C/2014 Q2 Lovejoy. Kometer består till stor del av frusna gaser, vattenis och stoftkorn som färdas i långsträckta banor från solsystemets kalla utkanter. När kometen närmar sig solen värms den upp, varpå isen övergår direkt till gas genom en process som kallas sublimering. Den frigjorda gasen och stoftet bildar ett lysande hölje runt kärnan. Vid fototillfället passerade Lovejoy sitt perihelium, banans närmaste punkt till solen, på ett avstånd av cirka 193 miljoner kilometer. Kometen har en omloppstid på ungefär 14 000 år och återvänder därför inte under vår livstid.",
+    "entusiast": "Under januari 2015 fångade NASA:s rymdteleskop NEOWISE kometen C/2014 Q2 Lovejoy i infrarött ljus då den passerade sitt perihelium på cirka 193 miljoner kilometers avstånd från solen. Lovejoy är en långperiodisk komet med ursprung i det avlägsna Oorts kometmoln. Dess bana lutar brant mot ekliptikan och omloppstiden beräknas till ungefär 14 000 år. Rymdteleskopet NEOWISE kartlägger rymden i termiska infraröda våglängder, vilket gör instrumentet optimalt för att studera kometer och asteroider. Solvärmt stoft strålar starkt i dessa våglängder och gör det möjligt att tränga igenom kometens koma för att analysera stoftproduktion och kornstorlekar. Kometen upptäcktes i augusti 2014 av amatörastronomen Terry Lovejoy och nådde under vintern 2014 till 2015 en ljusstyrka som gjorde den synlig för blotta ögat."
+  },
+  "terms": [
+    {
+      "term": "komet",
+      "explanation": "En himlakropp av is, frusna gaser och stoft som kretsar kring solen i en utsträckt bana."
+    },
+    {
+      "term": "sublimering",
+      "explanation": "Ett fysikaliskt fenomen där ett ämne övergår direkt från fast form till gasform utan att smälta däremellan."
+    },
+    {
+      "term": "perihelium",
+      "explanation": "Den punkt i en omloppsbana där en himlakropp befinner sig allra närmast solen."
+    },
+    {
+      "term": "infrarött ljus",
+      "explanation": "Elektromagnetisk strålning med längre våglängder än synligt ljus som ofta uppfattas och mäts som värmestrålning."
+    },
+    {
+      "term": "Oorts kometmoln",
+      "explanation": "En enorm teoretisk svärm av isiga kroppar som omger hela vårt solsystem vid dess allra yttersta gräns."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at the glowing ball floating in the darkness of space! That is a comet, which is like a giant and dirty snowball. It is made of ice, rocky dirt, and dust. When the comet travels close to the Sun, its ice warms up and turns into steam. This creates a fuzzy glowing cloud around it, just like your warm breath on a frosty winter day. This comet is called Lovejoy and it is on an enormous journey that takes thousands of years.",
+      "nyborjare": "This image was captured in 2015 by the NEOWISE space telescope and shows comet C/2014 Q2 Lovejoy. Comets consist largely of frozen gases, water ice, and rocky dust grains travelling in elongated orbits from the cold outer edges of the solar system. When a comet nears the Sun, heat causes its ice to transition directly into gas through a process known as sublimation. The escaping gas and dust create a glowing envelope around the core. In this image, Lovejoy was passing through perihelion, the closest point to the Sun along its orbit, at roughly 193 million kilometers away. It takes Lovejoy about 14,000 years to complete one orbit around our star.",
+      "entusiast": "In January 2015, NASA's NEOWISE space telescope imaged comet C/2014 Q2 Lovejoy in infrared light as it reached perihelion at a distance of about 193 million kilometers from the Sun. Lovejoy is a long-period comet originating from the distant Oort cloud. Its orbit is steeply inclined relative to the ecliptic plane, with an estimated orbital period of roughly 14,000 years. The NEOWISE telescope surveys the sky at thermal infrared wavelengths, making it an ideal platform for studying comets and asteroids. Dust particles heated by sunlight radiate brightly in the infrared, allowing astronomers to peer through the inner coma to analyze dust production rates and grain size distributions. Discovered in August 2014 by amateur astronomer Terry Lovejoy, the comet became bright enough to be seen with the naked eye under dark skies in early 2015."
+    },
+    "terms": [
+      {
+        "term": "comet",
+        "explanation": "A small celestial body composed of ice, frozen gases, and dust that orbits the Sun."
+      },
+      {
+        "term": "sublimation",
+        "explanation": "A physical process in which a substance changes directly from a solid into a gas without melting."
+      },
+      {
+        "term": "perihelion",
+        "explanation": "The point in an astronomical orbit where a body is closest to the Sun."
+      },
+      {
+        "term": "infrared light",
+        "explanation": "Electromagnetic radiation with wavelengths longer than visible light, commonly detected as heat."
+      },
+      {
+        "term": "Oort cloud",
+        "explanation": "A vast spherical reservoir of icy bodies situated at the outermost boundaries of the solar system."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What does a comet nucleus mainly consist of?",
+        "options": [
+          "Ice, frozen gases, and dust",
+          "Solid rock and molten metals",
+          "Compressed ash from exploded stars"
+        ],
+        "correct": 0,
+        "fact": "Comets are often described as dirty snowballs because they are composed of water ice, frozen gases, and dust particles."
+      },
+      {
+        "q": "What is the closest point to the Sun called?",
+        "options": [
+          "Aphelion",
+          "Perihelion",
+          "Zenith"
+        ],
+        "correct": 1,
+        "fact": "Perihelion is the specific orbital point where an object comes closest to the Sun."
+      },
+      {
+        "q": "Why do comets produce a tail near the Sun?",
+        "options": [
+          "Solar combustion ignites their frozen gases",
+          "Atmospheric friction intensely heats their surfaces",
+          "Solar heat vaporizes ice releasing trapped dust"
+        ],
+        "correct": 2,
+        "fact": "Heat from the Sun vaporizes the comet ice into gas, which escapes and blows dust grains into a shining tail."
+      }
+    ]
+  }
+}

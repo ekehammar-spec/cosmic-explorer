@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-09",
+  "title": "Hunting for Hidden Fires in the Amazon",
+  "title_sv": "Jakten på dolda bränder i Amazonas",
+  "place": "Pará, Brasilien",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+  "credit": "NASA Earth Observatory / Lauren Dauphin",
+  "source": "NASA Earth Observatory images by Lauren Dauphin, using Landsat data from the U.S. Geological Survey . VIIRS and HLS candidate fire locations provided by Shane Coffield and Shi Jun Wee. Active fire data from FIRMS (Fire Information for Resource Management System) .",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+  "w": 480,
+  "h": 467,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAfACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAgEDBP/EACYQAAEDAwMCBwAAAAAAAAAAAAEAAhEDEiFBUWEiMRMyUnGBobH/xAAYAQACAwAAAAAAAAAAAAAAAAACAwEEBf/EAB0RAAEEAgMAAAAAAAAAAAAAAAABAhEhEjEyQVH/2gAMAwEAAhEDEQA/AOqtVp02dZDPTufhc93TcZA5wq5obVD7S5xETqEa3ly0xwFiI0pvdk6CMLnNEwDxlaNNuqIhrS0Z90bw2C4tBOMnVD3QpyXRu52EJxnvuqZnZSfxFy3oiLAQQSII5J7oiTE76j7WogjnRTw4cUCr4MwWD//Z",
+  "levels": {
+    "barn": "På satellitbilden syns Amazonas gröna regnskog och ljusare fält, täckta med färgade prickar i gult och rött. Prickarna visar var det brinner. I vanliga fall upptäcker satelliternas datorer bara stora, heta eldar automatiskt. Men här i Brasilien brinner också mindre eldar som kryper fram tyst nere på marken, under de tjocka trädtopparna. Forskare letar därför noggrant för hand i satellitbilderna för att hitta alla dessa gömda bränder och hjälpa brandmännen att skydda skogen.",
+    "nyborjare": "Satellitbilden visar regnskog och öppna jordbruksmarker i delstaten Pará i Brasilien, markerade med färgade prickar. Röda prickar visar kända värmehärdar som upptäckts automatiskt, medan gula prickar visar dolda kandidatbränder som forskare har spårat manuellt. Under ovanligt torra år, förstärkta av väderfenomenet El Niño, sprider sig kontrollerade betesbränder lätt in i den intilliggande regnskogen. Dessa bränder kryper ofta fram längs marken under det täta trädtaket. Trädkronorna och röken dämpar värmestrålningen så mycket att automatiska övervakningssystem, som NASA:s FIRMS, missar dem för att undvika falsklarm. Genom att granska satellitdata från instrumentet VIIRS för hand kan forskare hitta svagare värmesignaler och hjälpa lokala organisationer att bekämpa bränderna.",
+    "entusiast": "Bilden kombinerar optiska observationer från Landsat med värmedata från instrumentet VIIRS över regionen Santarém i delstaten Pará. De röda prickarna markerar aktiva bränder som identifierats av standardalgoritmer, medan gula och blå prickar visar kandidatbränder som upptäckts genom manuell granskning. Automatiska system som NASA:s FIRMS och Brasiliens BDQueimadas identifierar bränder genom avvikelser i ljusstyrketemperatur i mellaninfrarött ljus. Algoritmerna är dock konservativt kalibrerade för att undvika falsklarm. När torka och El Niño får eldar att sprida sig från betesmarker in i regnskogen uppstår lågintensiva bränder i undervegetationen. Det täta trädtaket samt rök och moln absorberar och försvagar den infraröda strålningen, vilket gör att yttemperaturerna hamnar under tröskelvärdet för automatisk klassificering som värmehärd. Genom att finkamma underliggande VIIRS-data och kombinera dem med högupplösta data från Landsat och Sentinel-2 har forskare lokaliserat tiotusentals dolda bränder. Det faktiska antalet bränder i området beräknas vara dubbelt så högt som de automatiserade larmen visar. Dessa data delas med brasilianska MapBiomas för att ge räddningsinsatser och markförvaltare ett mer komplett beslutsunderlag."
+  },
+  "terms": [
+    {
+      "term": "VIIRS",
+      "explanation": "Ett satellitinstrument som mäter synligt och infrarött ljus för att kartlägga jordens yta och upptäcka aktiva bränder."
+    },
+    {
+      "term": "FIRMS",
+      "explanation": "NASA:s webbaserade system som distribuerar satellitdata om aktiva bränder nästan i realtid till forskare och brandbekämpare."
+    },
+    {
+      "term": "Ljusstyrketemperatur",
+      "explanation": "Ett mått på den elektromagnetiska strålning, särskilt infrarött ljus, som en yta avger vid en viss våglängd."
+    },
+    {
+      "term": "Landsat",
+      "explanation": "Ett satellitprogram som drivs av NASA och USGS för att fotografera jordens landytor i hög optisk upplösning."
+    },
+    {
+      "term": "MapBiomas",
+      "explanation": "Ett brasilianskt samarbetsnätverk som övervakar markanvändning, avskogning och bränder med hjälp av satellitdata."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "The satellite view shows green rainforest and lighter farm fields marked with bright red and yellow dots. These dots pinpoint where fires are burning. Computer systems normally spot huge, hot fires from space without any help. But here in Brazil, many smaller fires burn quietly along the ground beneath the thick trees. Scientists are searching through satellite images by hand to find these hidden fires so that firefighters can protect the forest and animals.",
+      "nyborjare": "The satellite image displays a patchwork of tropical rainforest and pastures in the Pará region of Brazil, dotted with red and yellow markers. Red dots show fire hotspots automatically flagged by computer algorithms, while yellow dots reveal hidden candidate fires identified manually by scientists. During severe dry seasons intensified by El Niño, routine agricultural fires spread into the surrounding rainforest. These fires creep slowly across the forest floor beneath a dense canopy of trees. Because the tree crowns and thick smoke block much of the heat, automated alert networks like NASA's FIRMS fail to register them. By examining raw satellite observations from the VIIRS sensor, researchers can detect these weaker heat signals and alert local authorities.",
+      "entusiast": "This visualization overlays thermal data from the VIIRS sensor onto high-resolution optical imagery from Landsat over Pará, Brazil. Red markers indicate active fire hotspots detected by automated algorithms, while yellow and blue dots denote candidate fires uncovered through specialized analysis. Automated fire-monitoring systems like NASA's FIRMS and Brazil's BDQueimadas rely on brightness temperature anomalies in mid-infrared wavelengths to detect fires. However, their detection algorithms are calibrated conservatively to minimize false positives. In tropical rainforests, low-intensity understory fires burn beneath dense tree canopies, which scatter and weaken thermal radiation. Coupled with atmospheric smoke and cloud cover, these fires frequently register below standard detection thresholds. By manually scrutinizing VIIRS sensor data and leveraging the Harmonized Landsat Sentinel-2 dataset, researchers discovered that actual fire counts were nearly double the automated estimates. Landsat provides vital spatial context, revealing how pasture fires spill over into vulnerable rainforest interiors. These enriched observations are shared with Brazilian networks such as MapBiomas to enhance fire response and environmental monitoring."
+    },
+    "terms": [
+      {
+        "term": "VIIRS",
+        "explanation": "A satellite sensor measuring visible and infrared radiation to monitor global environmental conditions and detect active fires."
+      },
+      {
+        "term": "FIRMS",
+        "explanation": "NASA's Fire Information for Resource Management System, distributing near-real-time satellite fire data to managers and researchers globally."
+      },
+      {
+        "term": "Brightness temperature",
+        "explanation": "A measurement of the radiant heat emitted by a surface at a specific wavelength, such as mid-infrared."
+      },
+      {
+        "term": "Landsat",
+        "explanation": "A joint NASA and USGS Earth-observing satellite program providing high-resolution multispectral imagery of global land surfaces."
+      },
+      {
+        "term": "MapBiomas",
+        "explanation": "A Brazilian network of academic, non-governmental, and technology partners that monitors land cover, deforestation, and fire scars."
+      }
+    ],
+    "place": "Pará, Brazil"
+  }
+}
