@@ -1,0 +1,68 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-10",
+  "title": "A Wet Turnaround for the Four Corners",
+  "title_sv": "En blöt vändning för Four Corners",
+  "place": "Four Corners, USA",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+  "credit": "NASA Earth Observatory",
+  "source": "NASA Earth Observatory images by Michala Garrison, using GRACE-FO data from The National Drought Mitigation Center at the University of Nebraska-Lincoln.",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+  "w": 480,
+  "h": 478,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAfACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQYEB//EACoQAAIBAgUDAwQDAAAAAAAAAAECAwQRAAUGEiETMUEyYYEUIlFxJLHB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAIDBf/EABwRAAICAwEBAAAAAAAAAAAAAAECAAMEERIxcf/aAAwDAQACEQMRAD8AuM8rBQ5c1QSw2EEbQTc+AbeD2xPLqqdKepqoqXqQK1x1JCpHIFhxzbzzfG/W1ZJSZMvRZleWTp/ba5BBxIZXlGYTUjOXeyEOlO5I6lx49/F/fE2OjNCipDX08ZXXUrIP4cYkf0L1CR84V0/qCqzLMZqWsgip2RNwQX3XuO9/3iLgpxU1FQkEbrVoR0o37JzyL/n94q9Kymoq3KwR7oQUmkB9LE8KPyOMJ23QErdTUqEgTPr9Rvo2fcY7NuA7X8fPfE3UV07UdE8e9I4d0KyXsXHe3Bv7Y6Nm2SUebpapVwwFg6MQR/mC6bKIIp3p5JTURo3EZSw+ef6t4wzA7iU5Fa1gH0QKkoq6SsgzB3pVqCLrG327hzdiByT35wnoWdZqvNmRQoeRXCi3HqwhHl8ArJjPU1JqKpRGWWy7QDfapHYYQyvJqTKRJ9IrjqEFtzXvgVCDuTtyFdGX5P/Z",
+  "levels": {
+    "barn": "Kartan visar ett område i USA under två olika månader. De röda och orangea färgerna visar att marken var mycket torr och törstig. De blå färgerna visar i stället att det finns gott om vatten.\n\nPå den vänstra bilden, från september, var det svår torka. På den högra bilden, från december, har stora stormar dragit fram med massor av regn. Jorden sög upp vattnet som en svamp, och den torra röda marken blev snabbt blå och fuktig.",
+    "nyborjare": "Kartorna visar mängden grunt grundvatten i Four Corners-regionen i sydvästra USA under hösten 2026. Färgerna visar markens fuktighet jämfört med ett historiskt genomsnitt från 1948 till 2014. Röda och orangea områden är torrare än vanligt, medan blå nyanser visar mer vatten än normalt.\n\nI början av september rådde extrem torka i nästan en tredjedel av regionen. Bara tre månader senare, i december, var läget helt annorlunda. Flera ovanligt kraftiga regnoväder drog in, däribland resterna av en orkan och en så kallad atmosfärisk flod som förde med sig enorma mängder fukt. Regnvädren gynnades av väderfenomenet El Niño. Nederbörden trängde djupt ned i marken och gjorde att torkan nästan helt upphörde.",
+    "entusiast": "De två kartorna illustrerar fuktighetsprocentilen för grunt grundvatten i Arizona, Utah, Colorado och New Mexico mellan september och december 2026. Bilderna bygger på en ytmodell från NASA Goddard Space Flight Center som väver samman meteorologiska markdata med mätningar från satellitmissionerna GRACE och GRACE-FO. Genom att mäta subtila förändringar i jordens gravitationsfält kan satelliterna registrera hur stora vattenmassor rör sig under markytan.\n\nFärgskalan visar vattenmängden i de översta två metrarna av marken i förhållande till referensperioden 1948–2014. I september dominerade djupa röda toner, vilket motsvarar extrem eller exceptionell torka. Under senhösten förändrades bilden helt efter rekordstora regnmängder. Ovädren drevs på av det tropiska fenomenet El Niño och kulminerade i två massiva stormar i månadsskiftet oktober–november: resterna av orkanen Trudy samt en fuktrik atmosfärisk flod.\n\nModelleringen görs med systemet NLDAS i ett rutnät på ungefär 14 gånger 11 kilometer, vilket ger en god översikt där fysiska mätbrunnar saknas. Forskarna förbereder nu nästa generations modell, NLDAS-3, som ska öka upplösningen till en kvadratkilometer och möjliggöra mätningar på enskilda jordbruksfält."
+  },
+  "terms": [
+    {
+      "term": "grundvatten",
+      "explanation": "Vatten som har trängt ner genom marken och fyller hålrum i jord och berggrund."
+    },
+    {
+      "term": "atmosfärisk flod",
+      "explanation": "Ett långt och smalt band i atmosfären som transporterar stora mängder vattenånga."
+    },
+    {
+      "term": "El Niño",
+      "explanation": "Ett återkommande klimatfenomen i Stilla havet som medför ovanligt varmt ytvatten och påverkar globala vädermönster."
+    },
+    {
+      "term": "GRACE-FO",
+      "explanation": "En satellitmission som mäter små variationer i jordens gravitation för att kartlägga vattenresurser."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "The map shows a part of the United States at two different times. Red and orange colors show where the ground was very dry and needed rain. Blue colors show places where there was plenty of water.\n\nOn the left, in September, the land suffered from a severe drought. On the right, in December, big storms arrived with heavy rain. The ground soaked up the water like a giant sponge, turning the dry red land into a healthy blue.",
+      "nyborjare": "These maps show shallow groundwater wetness percentiles across the Four Corners region in the southwestern United States during late 2026. The colors reflect how the amount of moisture compares to a long-term record from 1948 to 2014. Red and orange areas indicate drier conditions than normal, while blue areas show above-average water levels.\n\nIn early September, nearly a third of the region faced extreme or exceptional drought. By early December, the situation changed dramatically. A series of intense autumn storms, including the remnants of a hurricane and an atmospheric river, brought record rainfall. Influenced by the Pacific climate pattern El Niño, the storms pushed water deep into the soil and reduced the severe drought to just a small fraction of the area.",
+      "entusiast": "The side-by-side maps track shallow groundwater wetness percentiles across Arizona, Utah, Colorado, and New Mexico between September and December 2026. The data assimilation system, developed at NASA’s Goddard Space Flight Center, combines historical meteorological records with gravimetric observations from the GRACE and GRACE-FO satellite missions. By measuring tiny perturbations in Earth's gravitational pull, these satellites monitor variations in total terrestrial water storage.\n\nThe color scale represents water stored in the upper two meters of soil relative to the 1948–2014 historical baseline. Early autumn was characterized by widespread red hues indicative of severe drought. Conditions reversed following record-breaking autumn precipitation influenced by El Niño. Two major storms in late October and early November—the remnants of Hurricane Trudy and an atmospheric river—saturated the regional hydrological system.\n\nThe current model runs on the NLDAS framework with a grid resolution of approximately 14 by 11 kilometers, providing continuous coverage where physical monitoring wells are scarce. Scientists are preparing an upgrade to NLDAS-3, which will increase the resolution tenfold to one-kilometer grid cells and allow localized drought tracking at the field scale."
+    },
+    "terms": [
+      {
+        "term": "groundwater",
+        "explanation": "Water held underground in the soil or in pores and crevices in rock."
+      },
+      {
+        "term": "atmospheric river",
+        "explanation": "A long, narrow corridor of concentrated moisture transport in the atmosphere."
+      },
+      {
+        "term": "El Niño",
+        "explanation": "A periodic climate pattern involving anomalous warming of surface waters in the tropical Pacific Ocean."
+      },
+      {
+        "term": "GRACE-FO",
+        "explanation": "A satellite mission that tracks changes in Earth's gravitational field to monitor mass movements of water."
+      }
+    ],
+    "place": "Four Corners, United States"
+  }
+}
