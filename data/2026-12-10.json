@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-10",
+  "title": "A Colorful View from the International Space Station",
+  "title_sv": "Färgstark vy från Internationella rymdstationen",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+  "link": "https://www.nasa.gov/image-detail/iss075e0292191/",
+  "credit": "NASA",
+  "taken": "",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/iss075e0292191/",
+  "px": [
+    1600,
+    1066
+  ],
+  "w": 480,
+  "h": 320,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAVACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAQb/xAAoEAACAQMDAwIHAAAAAAAAAAABAgMABBEFITESUXEiwSMyQWFjgaH/xAAXAQEBAQEAAAAAAAAAAAAAAAADAQIE/8QAHBEAAgMBAAMAAAAAAAAAAAAAAAECESEDEjEy/9oADAMBAAIRAxEAPwDmJNVM8QV4Hdhw+Bn996paJrS2l5FLKtw5RWCox9IwM5O+KUnVrZOp3iRPxjnxnmm9EuI52eGVCAVb4pxhSRtnxztQO1tHQlH1ZZs9fgvA7xIlnv6mkcA55+vtmldX1XSnASS9aX04cW6kgnOck8HtUi9nhszJE0AmLrgSngfcL75qYJ4X+eIeVOKz4yu2y3FrDNTZmuCWYs227HJ8U/pCi3tJLojrcggA8A9/7RRSdcwLlqsW1yRjeNjZSBt22qV1GiirHVofP4R//9k=",
+  "quiz": [
+    {
+      "q": "Varför lyser många fiskebåtar med starkt grönt ljus?",
+      "options": [
+        "För att locka bläckfiskar till ytan",
+        "För att varna passerande lastfartyg",
+        "För att signalera mot flygtrafiken"
+      ],
+      "correct": 0,
+      "fact": "Fiskare i Sydostasien använder starka gröna lampor för att locka upp plankton och bläckfisk mot vattenytan i mörkret."
+    },
+    {
+      "q": "På vilken höjd kretsar Internationella rymdstationen vanligtvis runt jorden?",
+      "options": [
+        "Cirka 100 kilometer",
+        "Cirka 400 kilometer",
+        "Cirka 36 000 kilometer"
+      ],
+      "correct": 1,
+      "fact": "Internationella rymdstationen rör sig i en låg omloppsbana på ungefär 400 kilometers höjd över havet."
+    },
+    {
+      "q": "Vad kallas det svaga naturliga ljusskenet vid jordens atmosfärskant?",
+      "options": [
+        "Zodiakalljus",
+        "Jonosfärisk blixt",
+        "Luftsken"
+      ],
+      "correct": 2,
+      "fact": "Luftsken uppstår när atomer och molekyler i den övre atmosfären avger ljus genom kemiska reaktioner efter solinstrålning."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att titta ner på jorden från ett rymdskepp mitt i natten! Den här bilden togs från Internationella rymdstationen när den svävade högt över Sydostasien. Nere på jorden lyser städerna upp i varma färger som glittrande julljus. Ute på havet syns massor av små gröna prickar. Det är fiskebåtar som tänder starka lampor för att locka upp bläckfiskar ur djupet. Från rymden ser hela jorden ut som ett lysande konstverk.",
+    "nyborjare": "Från Internationella rymdstationen (ISS) ser jorden helt annorlunda ut på natten. Den här långtidsexponeringen fångar Sydostasien i ett hav av färger. De gyllene och vita ljusklustren är tätbefolkade städer som lyser upp natthimlen. Samtidigt syns tusentals intensiva gröna ljuspunkter ute till havs, särskilt i Thailandviken. Dessa gröna ljus kommer från fiskebåtar som använder extremt kraftfulla lampor för att locka till sig plankton och småfisk. Det drar i sin tur till sig bläckfiskar mot ytan där de enkelt kan fångas. Genom att kamerans slutare hålls öppen under en längre tid samlas ljuset och visar hur mänsklig aktivitet förvandlar mörkret på vår planet till ett skimrande mönster sett från rymden.",
+    "entusiast": "Fotografier tagna med lång exponeringstid från Internationella rymdstationen (ISS) avslöjar fascinerande detaljer om mänsklig aktivitet och atmosfärens struktur. ISS rör sig i låg jordbana på cirka 400 kilometers höjd med en hastighet på närmare 28 000 kilometer i timmen, vilket gör nattfotografering tekniskt utmanande på grund av stationens rörelseoskärpa. Den här vyn över Sydostasien visar en slående kontrast i artificiell belysning. De gulorangea fälten på land representerar urban infrastruktur och gatubelysning, medan de intensiva gröna prickarna i havet härrör från kommersiellt bläckfiskfiske. Fiskeflottorna använder metallhalogen- eller LED-strålkastare med hög effekt på tiotals kilowatt per båt. Det gröna ljuset tränger djupt ner i havsvattnet och attraherar plankton, vilket skapar en näringskedja som lockar pelagiska bläckfiskar till ytan. I horisonten framträder dessutom atmosfäriskt luftsken, ett svagt fotokemiskt ljusfenomen som uppstår när molekyler och atomer som syre exciteras av solens ultravioletta strålning under dagen och avger fotoner när de återgår till sitt grundtillstånd under natten. Denna kombination av mänsklig teknologi och planetära processer gör nattliga observationer från omloppsbana till ett värdefullt verktyg för att studera ljusföroreningar och marina ekosystem."
+  },
+  "terms": [
+    {
+      "term": "långtidsexponering",
+      "explanation": "En fotograferingsteknik där kamerans slutare hålls öppen under längre tid för att samla in mer ljus."
+    },
+    {
+      "term": "låg jordbana",
+      "explanation": "En omloppsbana runt jorden på en höjd mellan ungefär 160 och 2 000 kilometer."
+    },
+    {
+      "term": "luftsken",
+      "explanation": "Ett svagt naturligt ljussken i atmosfären orsakat av kemiska reaktioner i gaser efter solbelysning."
+    },
+    {
+      "term": "rörelseoskärpa",
+      "explanation": "Oskärpa i en bild som uppstår när motivet eller kameran rör sig under tiden bilden tas."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine looking down at Earth from a spaceship in the middle of the night! This picture was taken from the International Space Station as it flew high above Southeast Asia. Down below, cities glow in warm colors like glittering holiday lights. Out at sea, you can see lots of bright green dots. Those are fishing boats using strong lamps to lure squid to the surface. From space, our planet looks like a glowing work of art.",
+      "nyborjare": "From the International Space Station, Earth looks remarkably vibrant at night. This long exposure photograph captures Southeast Asia in a sea of radiant colors. The golden and white light clusters mark densely populated cities shining upward into the night sky. At the same time, thousands of intensely bright green lights appear offshore in the surrounding seas. These green lights belong to commercial fishing boats. Fishermen use powerful lights to attract plankton and small fish, which in turn brings squid to the surface where they are easily caught. By keeping the camera shutter open for an extended time, the photograph collects enough light to show how human activity turns the planet's darkness into an intricate glowing tapestry.",
+      "entusiast": "Long exposure photography from the International Space Station provides fascinating insights into human activity and atmospheric structure. Operating in low Earth orbit at an altitude of approximately 400 kilometers and traveling at 28,000 kilometers per hour, astronauts must contend with significant motion blur during nocturnal captures. This vista over Southeast Asia displays a striking contrast in artificial illumination. Terrestrial golden hues correspond to urban infrastructure and municipal lighting, while the brilliant green pinpricks offshore stem from commercial squid fisheries. These fishing fleets deploy high-intensity metal-halide or LED lamps outputting tens of kilowatts per vessel. Green wavelengths penetrate seawater effectively, stimulating phototactic responses in plankton and attracting pelagic cephalopods. Near the limb of the planet, atmospheric airglow is frequently visible. This faint chemiluminescence occurs when daylight-excited oxygen and nitrogen atoms release photons as they relax to lower energy states overnight. Such orbital observations offer planetary scientists and ecologists a valuable tool to monitor light pollution and regional marine harvesting patterns."
+    },
+    "terms": [
+      {
+        "term": "long exposure",
+        "explanation": "A photography technique where the camera shutter stays open longer to gather more light in dim conditions."
+      },
+      {
+        "term": "low Earth orbit",
+        "explanation": "An orbit around Earth at an altitude between approximately 160 and 2,000 kilometers."
+      },
+      {
+        "term": "airglow",
+        "explanation": "A faint luminescence in the upper atmosphere caused by chemical reactions and excited atmospheric gases."
+      },
+      {
+        "term": "motion blur",
+        "explanation": "The apparent streaking of moving objects in a photograph caused by rapid movement during exposure."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why do many fishing boats emit bright green light?",
+        "options": [
+          "To attract squid to the surface",
+          "To warn passing cargo vessels",
+          "To signal to nearby aircraft"
+        ],
+        "correct": 0,
+        "fact": "Fishermen in Southeast Asia use green lights to draw plankton and squid toward their boats at night."
+      },
+      {
+        "q": "At what altitude does the International Space Station typically orbit?",
+        "options": [
+          "About 100 kilometers",
+          "About 400 kilometers",
+          "About 36,000 kilometers"
+        ],
+        "correct": 1,
+        "fact": "The International Space Station circles Earth in low Earth orbit at an altitude of roughly 400 kilometers."
+      },
+      {
+        "q": "What is the faint natural glow often seen at Earth's horizon?",
+        "options": [
+          "Zodiacal light",
+          "Ionospheric lightning",
+          "Airglow"
+        ],
+        "correct": 2,
+        "fact": "Airglow is produced when atoms and molecules in the upper atmosphere release light through photochemical reactions."
+      }
+    ]
+  }
+}
