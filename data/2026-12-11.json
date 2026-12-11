@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-11",
+  "title": "Hubble Takes Mars Portrait Near Close Approach",
+  "title_sv": "Mars fotograferad av Hubble nära opposition",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000332/GSFC_20171208_Archive_e000332~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000332/GSFC_20171208_Archive_e000332~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000332/GSFC_20171208_Archive_e000332~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000332",
+  "credit": "NASA/GSFC",
+  "taken": "2017",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000332",
+  "px": [
+    1920,
+    1920
+  ],
+  "w": 640,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABgcBBAUD/8QAJxAAAgIBAwMCBwAAAAAAAAAAAQIDBAAFETEGEiFxgRMiMkFCUpH/xAAVAQEBAAAAAAAAAAAAAAAAAAACAf/EABsRAAMAAwEBAAAAAAAAAAAAAAABAgMRMRIh/9oADAMBAAIRAxEAPwBbZqVNBu2YxJ2rEh4Mh2J9ucsdI0o7utp8dQ8cCmUqeGI4B9yMMXiezceeUMGJ44w3ahbZZl09IArmkWqgJYK6j8kOZ+NCzVDxsG+bF/rVI0b5TYBXUSKAeAcOPJ7Xwdx46dOnby0NUV5D2xyKY2b9d+D/AEDDEzSqzL3BHO3lh9sXWX6+sXYIViEvfEv0pIAwHpvxiqVS0wS3L2g1s6k8aEExnxypPjAbU7bXLZkY7hVCL6DIs6hPZGzsqqeVRQoOVckQo4KrddP/2Q==",
+  "quiz": [
+    {
+      "q": "Vad ger Mars dess karakteristiska roströda färg?",
+      "options": [
+        "Vulkanisk aska och svavel",
+        "Järnoxid i stoftet på ytan",
+        "Reflektioner från rödaktiga moln"
+      ],
+      "correct": 1,
+      "fact": "Ytan är täckt av stoft rikt på järnoxid, vilket i princip är vanlig rost."
+    },
+    {
+      "q": "Hur långt är ungefär ett dygn på planeten Mars?",
+      "options": [
+        "Cirka 12 timmar och 20 minuter",
+        "Cirka 24 timmar och 37 minuter",
+        "Cirka 48 timmar och 10 minuter"
+      ],
+      "correct": 1,
+      "fact": "Ett marsdygn kallas sol och är bara drygt en halvtimme längre än ett jorddygn."
+    },
+    {
+      "q": "Vad skapade den jättelika sänkan Hellas Planitia på Mars?",
+      "options": [
+        "Ett enormt nedslag av en asteroid",
+        "En kollapsad magmakammare under en vulkan",
+        "Uttorkningen av en forntida ocean"
+      ],
+      "correct": 0,
+      "fact": "Hellas Planitia är en enorm nedslagskrater som bildades för cirka 3,5 miljarder år sedan."
+    }
+  ],
+  "levels": {
+    "barn": "Här ser du vår grannplanet Mars! Den kallas ofta den röda planeten eftersom dess mark är full av rostigt järn, ungefär som en gammal cykel som stått ute i regnet.\n\nTittar du noga kan du se vita fläckar högst upp. Det är is vid nordpolen, precis som på jorden! Det svävar också tunna, vita moln över landskapet. På Mars tar ett dygn nästan lika lång tid som hos oss, bara en halvtimme längre.",
+    "nyborjare": "I maj 2016 fångade rymdteleskopet Hubble denna detaljerade bild av Mars när planeten passerade ovanligt nära jorden, på cirka 80 miljoner kilometers avstånd. Den karakteristiska roströda färgen kommer från finkornigt stoft rikt på järnoxid.\n\nBilden avslöjar att Mars är en aktiv och föränderlig värld med istäckta polarkalotter och slöjliknande moln i den tunna atmosfären. Det mörka området till höger kallas Syrtis Major Planitia och är en uråldrig sköldvulkan. Söder om vulkanen syns den ljusa sänkan Hellas Planitia, en gigantisk krater skapad av en asteroidkrock för 3,5 miljarder år sedan.",
+    "entusiast": "Denna vy av Mars togs av rymdteleskopet Hubble den 12 maj 2016, bara tio dagar före opposition då Mars och solen stod på motsatta sidor om jorden. Geometrin gav ett observationsavstånd på ungefär 80 miljoner kilometer, vilket lät rymdteleskopet urskilja ytstrukturer ned till 30–50 kilometers bredd.\n\nFlera geologiskt distinkta provinser dominerar skivan. Till höger reser sig Syrtis Major Planitia, en mörk sköldvulkan vars särdrag användes redan på 1600-talet av Christiaan Huygens för att fastställa planetens rotationsperiod. Den stora, ljusare ovalen söder därom är nedslagsbassängen Hellas Planitia, som mäter omkring 1 800 kilometer tvärsöver och är åtta kilometer djup.\n\nI bildens centrum breder höglandet Arabia Terra ut sig. Dess kraterrika och eroderade yta tyder på hög ålder. Uttorkade flodfåror vittnar om att flytande vatten en gång strömmade ned mot låglandet i norr. Hubble fångade även eftermiddagsmoln och ljusa polarkalotter av koldioxidis och vattenis."
+  },
+  "terms": [
+    {
+      "term": "rymdteleskop",
+      "explanation": "Ett teleskop i omloppsbana runt jorden som observerar rymden utan störningar från atmosfären."
+    },
+    {
+      "term": "opposition",
+      "explanation": "Ett läge då en planet står mittemot solen sett från jorden, vilket ger optimala observationsförhållanden."
+    },
+    {
+      "term": "sköldvulkan",
+      "explanation": "En bred vulkan med svagt lutande sidor, uppbyggd av lättflytande lava."
+    },
+    {
+      "term": "polarkalott",
+      "explanation": "Ett permanent istäcke kring en planets nord- eller sydpol."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This is our neighbor planet Mars! People often call it the Red Planet because the ground is covered in rusty dust, just like an old bicycle left out in the rain.\n\nIf you look closely at the top, you can spot a bright patch of ice. That is the northern polar cap, similar to the ice on Earth! Mars also has drifting clouds and chilly winds, and its days are almost as long as ours.",
+      "nyborjare": "In May 2016, the Hubble Space Telescope captured this clear portrait of Mars when it was relatively close to Earth, roughly 80 million kilometers away. The planet's rusty color comes from a fine layer of iron oxide dust covering its deserts.\n\nThe image shows a dynamic world with polar ice caps and delicate clouds floating in a thin atmosphere. The dark smudge on the far right is Syrtis Major Planitia, an ancient shield volcano. Just south of it lies Hellas Planitia, an enormous impact basin created by an asteroid strike about 3.5 billion years ago.",
+      "entusiast": "Captured by the Hubble Space Telescope on May 12, 2016, this portrait was taken ten days before opposition, when Mars and the Sun sat on opposite sides of Earth. At a distance of roughly 80 million kilometers, Hubble resolved surface features as small as 30 to 50 kilometers across.\n\nThe prominent dark marking on the right is Syrtis Major Planitia, a low-relief shield volcano used by Christiaan Huygens in the seventeenth century to calculate the Martian rotation rate. To the south sits Hellas Planitia, an impact basin approximately 1,800 kilometers across and eight kilometers deep.\n\nIn the center lies Arabia Terra, a densely cratered upland region cut by ancient dried river channels draining toward the northern lowlands. Hubble also captured dynamic atmospheric phenomena, including bright water-ice clouds and seasonal polar caps."
+    },
+    "terms": [
+      {
+        "term": "Hubble Space Telescope",
+        "explanation": "An orbiting observatory that views the cosmos free from the blurring effects of Earth's atmosphere."
+      },
+      {
+        "term": "opposition",
+        "explanation": "An alignment where an outer planet lies directly opposite the Sun as viewed from Earth."
+      },
+      {
+        "term": "shield volcano",
+        "explanation": "A broad, gently sloping volcano formed by the eruption of fluid, low-viscosity lava."
+      },
+      {
+        "term": "impact basin",
+        "explanation": "A massive, circular depression on a planetary body caused by a high-energy collision with an asteroid."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What gives Mars its characteristic reddish color?",
+        "options": [
+          "Volcanic ash and sulfur deposits",
+          "Iron oxide in the surface dust",
+          "Sunlight scattering off reddish clouds"
+        ],
+        "correct": 1,
+        "fact": "The Martian surface is covered in iron oxide, which is essentially the same chemical compound as rust."
+      },
+      {
+        "q": "Approximately how long is a single day on Mars?",
+        "options": [
+          "Around 12 hours and 20 minutes",
+          "Around 24 hours and 37 minutes",
+          "Around 48 hours and 10 minutes"
+        ],
+        "correct": 1,
+        "fact": "A Martian day, called a sol, is just about 37 minutes longer than a day on Earth."
+      },
+      {
+        "q": "What created the massive Hellas Planitia basin on Mars?",
+        "options": [
+          "A massive collision with an asteroid",
+          "A collapsed magma chamber beneath a volcano",
+          "The evaporation of an ancient ocean"
+        ],
+        "correct": 0,
+        "fact": "Hellas Planitia is an enormous impact basin formed roughly 3.5 billion years ago."
+      }
+    ]
+  }
+}
