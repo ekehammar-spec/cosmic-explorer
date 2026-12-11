@@ -1,26 +1,36 @@
 {
- "updated": "2026-12-11T02:56:53.357Z",
+ "updated": "2026-12-11T15:00:32.126Z",
  "source": "NASA EONET",
  "events": [
   {
    "kind": "storm",
-   "date": "2026-12-10T18:00:00Z",
+   "date": "2026-12-11T06:00:00Z",
    "title_sv": "Tropiska cyklonen Bertrand",
    "title_en": "Tropical Cyclone Bertrand",
    "where_sv": "Södra Indiska oceanen",
    "where_en": "Southern Indian Ocean",
-   "value_sv": "vindar på 195 km/h",
-   "value_en": "winds of 195 km/h"
+   "value_sv": "vindar på 220 km/h",
+   "value_en": "winds of 220 km/h"
   },
   {
    "kind": "storm",
-   "date": "2026-12-10T18:00:00Z",
-   "title_sv": "Tropiska stormen Kaani",
-   "title_en": "Tropical Storm Kaani",
+   "date": "2026-12-11T06:00:00Z",
+   "title_sv": "Tropiska lågtrycket Kaani",
+   "title_en": "Tropical Depression Kaani",
    "where_sv": "Norra Indiska oceanen",
    "where_en": "Northern Indian Ocean",
-   "value_sv": "vindar på 85 km/h",
-   "value_en": "winds of 85 km/h"
+   "value_sv": "vindar på 45 km/h",
+   "value_en": "winds of 45 km/h"
+  },
+  {
+   "kind": "volcano",
+   "date": "2026-12-08T00:00:00Z",
+   "title_sv": "Karangtang Volcano, Indonesia",
+   "title_en": "Karangtang Volcano, Indonesia",
+   "where_sv": "Vulkanutbrott",
+   "where_en": "Volcanic eruption",
+   "value_sv": "",
+   "value_en": ""
   },
   {
    "kind": "ice",

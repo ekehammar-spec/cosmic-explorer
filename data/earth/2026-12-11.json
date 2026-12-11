@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-11",
+  "title": "Twin Cyclones, Opposite Spin",
+  "title_sv": "Tvillingcykloner med motsatt rotation",
+  "place": "Indiska oceanen",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+  "credit": "NASA Earth Observatory/Michala Garrison",
+  "source": "NASA Earth Observatory image by Michala Garrison, using VIIRS data from NASA EOSDIS LANCE , GIBS/Worldview , and the Joint Polar Satellite System (JPSS).",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+  "w": 480,
+  "h": 356,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAXACADASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAQFAQIG/8QAKhAAAgEDAwIFBAMAAAAAAAAAAQIDAAQRBRIhQVETFCIxcRVCYZGhscH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAQQER/9oADAMBAAIRAxEAPwCHZ2jGZ45AI5SCdshHq+KZGhajelZIYduxuC52+3+U7Y6GyWkc8JuGDqXHiLwh6cH+6raXdahKXiPhMnAznHHxW91OJ9zoSLgXckWegDnP6FRvKpFf5tA5UcKzDGc9QO1XdctPp26QOESQ5CHOVOft/mtJrSGeTzEM8e0ruWM8EnsAO/47VIOcmuLuF2VnkV0I2FHwFA7CqFnqUrag+5dkzncSD1I59qKK1BnVb+TUblQ6FljHpG85BpSxuHlk8u4wFJKtnlc+9FFIP//Z",
+  "levels": {
+    "barn": "På bilden syns två stora, vita virvlar av moln över det mörka havet. De ser nästan ut som spegelbilder av varandra, men de snurrar åt olika håll.\n\nStormen norr om ekvatorn heter Kaani och snurrar motsols. Stormen söder om ekvatorn heter Bertrand och snurrar medsols. Det beror på att hela jorden snurrar runt sin egen axel, vilket gör att vindarna vrider sig åt olika håll på jordens norra och södra halva. De båda ovädren rör sig sakta bort från varandra över vattnet.",
+    "nyborjare": "Satellitbilden visar två väldiga, spiralformade stormsystem som breder ut sig över Indiska oceanens mörkblå vatten.\n\nNorr om ekvatorn roterar cyklonen Kaani moturs, medan cyklonen Bertrand söder om ekvatorn roterar medurs. Att de snurrar åt motsatta håll beror på corioliseffekten, ett fenomen som uppstår eftersom jordens rotation böjer av storskaliga vindar. När bilden togs låg stormarnas centrum ovanligt nära varandra, bara cirka 1 200 kilometer isär.\n\nBertrand hade vindhastigheter på 150 kilometer i timmen, medan Kaani nådde omkring 110 kilometer i timmen. Medan Bertrand väntas stanna kvar ute till havs rör sig Kaani västerut mot Maldiverna, där kraftiga vindar och en farlig stormflod hotar låglänta öar.",
+    "entusiast": "I bildens mitt framträder två symmetriska cyklonsystem över det mörka havet, inramade av skarvar från tidigare och senare satellitpassager i öster och väster.\n\nScenen fångades den 10 december 2026 klockan 08.30 universell tid av instrumentet VIIRS ombord på satelliten NOAA-20. Detta radiometerinstrument samlar in data i både synliga och infraröda våglängder, vilket ger meteorologer detaljerad information om molntopparnas struktur och stormarnas dynamik.\n\nBilden visar en ovanlig händelse där två stormar roterar på varsin sida om ekvatorn med sina centrum endast 1 200 kilometer från varandra. Kaani på norra halvklotet roterar moturs och Bertrand i sydväst roterar medurs till följd av corioliseffekten. Bertrand hade försvagats från kategori 4 till motsvarande kategori 1 på Saffir–Simpsons orkanskala med vindar på 150 kilometer i timmen. Kaani hade vindar på 110 kilometer i timmen och rörde sig västerut mot Maldivernas atoller, där den väntades orsaka kraftig stormflod. Forskare noterar att Kaani kan förstärkas ytterligare när avståndet mellan ovädren ökar."
+  },
+  "terms": [
+    {
+      "term": "corioliseffekten",
+      "explanation": "En fysikalisk effekt orsakad av jordens rotation som böjer av storskaliga vindar åt olika håll på norra och södra halvklotet."
+    },
+    {
+      "term": "VIIRS",
+      "explanation": "Ett satellitinstrument som mäter synligt och infrarött ljus för att observera jordens vädersystem och molnstrukturer."
+    },
+    {
+      "term": "ekvatorn",
+      "explanation": "Den tänkta cirkellinjen runt jordens mitt som delar planeten i norra och södra halvklotet."
+    },
+    {
+      "term": "stormflod",
+      "explanation": "Ett kraftigt stigande havsvattenstånd som pressas upp mot kusten av starka vindar och lågt lufttryck under en storm."
+    },
+    {
+      "term": "Saffir–Simpsons orkanskala",
+      "explanation": "En femgradig skala som klassificerar tropiska cykloner utifrån deras maximala ihållande vindhastighet."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "In this image, two huge white swirls of clouds spin over the dark ocean. They look almost like mirror images of each other, but they turn in opposite directions.\n\nThe storm north of the equator is named Kaani and spins counterclockwise. The storm south of the equator is named Bertrand and spins clockwise. This happens because our whole planet rotates, bending winds in different directions on each side of the globe. The two storms are slowly drifting apart across the water.",
+      "nyborjare": "The satellite image shows two massive, spiral-shaped storm systems churning over the dark waters of the Indian Ocean.\n\nNorth of the equator, cyclone Kaani spins counterclockwise, while cyclone Bertrand to the south rotates clockwise. This opposite motion is caused by the Coriolis effect, in which the rotation of the Earth deflects large-scale winds in reverse directions across each hemisphere. When this image was acquired, the storm centers were unusually close, roughly 1,200 kilometers apart.\n\nBertrand carried sustained winds of 150 kilometers per hour, whereas Kaani reached about 110 kilometers per hour. Bertrand was forecast to remain over open ocean, but Kaani tracked west-northwest toward the Maldives, bringing threats of damaging winds and storm surge.",
+      "entusiast": "Centered in this orbital view are two symmetrical tropical systems, flanked by visible data seams from adjacent satellite swaths to the east and west.\n\nThe scene was acquired on December 10, 2026, at 08:30 Universal Time by VIIRS aboard the NOAA-20 satellite. By recording radiation across visible and infrared spectral bands, the radiometer allows scientists to inspect cloud-top geometries and monitor convective storm strength.\n\nThe observation highlights a rare alignment of paired cyclones located roughly 1,200 kilometers apart on opposite sides of the equator. Due to the Coriolis effect, Kaani churns counterclockwise in the North Indian Ocean basin, while Bertrand turns clockwise in the South-West Indian Ocean basin. Bertrand had weakened from a Category 4 equivalent to a Category 1 storm on the Saffir-Simpson hurricane wind scale, producing 150 kilometer-per-hour winds. Kaani registered winds of 110 kilometers per hour as it moved toward the Maldives, where forecasters warned of high winds and storm surge between the Thaa and Laamu atolls."
+    },
+    "terms": [
+      {
+        "term": "Coriolis effect",
+        "explanation": "The deflection of moving air masses caused by Earth's rotation, directing winds opposite ways in each hemisphere."
+      },
+      {
+        "term": "VIIRS",
+        "explanation": "A satellite radiometer that collects visible and infrared imagery to track weather systems and surface conditions."
+      },
+      {
+        "term": "equator",
+        "explanation": "The imaginary line encircling Earth at zero degrees latitude that divides the Northern and Southern Hemispheres."
+      },
+      {
+        "term": "storm surge",
+        "explanation": "An abnormal rise in coastal sea levels driven ashore by intense storm winds and atmospheric low pressure."
+      },
+      {
+        "term": "Saffir-Simpson hurricane wind scale",
+        "explanation": "A 1-to-5 rating system that categorizes tropical cyclones based on their sustained wind speeds."
+      }
+    ],
+    "place": "Indian Ocean"
+  }
+}
