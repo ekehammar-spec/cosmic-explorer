@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T14:44:19.987Z",
+ "updated": "2026-12-12T18:57:14.879Z",
  "source": "NASA EONET",
  "events": [
   {
    "kind": "storm",
-   "date": "2026-12-12T00:00:00Z",
+   "date": "2026-12-12T12:00:00Z",
    "title_sv": "Tropiska cyklonen Bertrand",
    "title_en": "Tropical Cyclone Bertrand",
    "where_sv": "Södra Indiska oceanen",
@@ -44,9 +44,9 @@
   },
   {
    "kind": "ice",
-   "date": "2026-12-04T00:00:00Z",
-   "title_sv": "Isberget A84",
-   "title_en": "Iceberg A84",
+   "date": "2026-12-11T00:00:00Z",
+   "title_sv": "Isberget B52",
+   "title_en": "Iceberg B52",
    "where_sv": "Södra ishavet, vid Antarktis",
    "where_en": "Southern Ocean, near Antarctica",
    "value_sv": "",
