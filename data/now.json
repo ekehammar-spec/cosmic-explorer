@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T02:50:51.419Z",
+ "updated": "2026-12-12T14:44:19.987Z",
  "source": "NASA EONET",
  "events": [
   {
    "kind": "storm",
-   "date": "2026-12-11T18:00:00Z",
+   "date": "2026-12-12T00:00:00Z",
    "title_sv": "Tropiska cyklonen Bertrand",
    "title_en": "Tropical Cyclone Bertrand",
    "where_sv": "Södra Indiska oceanen",
