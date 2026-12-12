@@ -1,0 +1,143 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-12",
+  "title": "A Galactic Spectacle",
+  "title_sv": "Antenngalaxerna",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/A%20Galactic%20Spectacle_4862916839_o/A%20Galactic%20Spectacle_4862916839_o~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/A%20Galactic%20Spectacle_4862916839_o/A%20Galactic%20Spectacle_4862916839_o~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/A%20Galactic%20Spectacle_4862916839_o/A%20Galactic%20Spectacle_4862916839_o~orig.jpg",
+  "link": "https://images.nasa.gov/details/A%20Galactic%20Spectacle_4862916839_o",
+  "credit": "NASA Goddard Photo and Video",
+  "taken": "2010",
+  "src": "library",
+  "id": "A Galactic Spectacle_4862916839_o",
+  "px": [
+    1890,
+    1920
+  ],
+  "w": 630,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgAB8DASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAABAUGAQMH/8QAJhAAAgEEAQMDBQAAAAAAAAAAAQIDAAQFERIhMUEGFFETFSJxof/EABYBAQEBAAAAAAAAAAAAAAAAAAECBP/EAB0RAAICAgMBAAAAAAAAAAAAAAABAiESMRFCUWH/2gAMAwEAAhEDEQA/AOeIpc6FPsNgfuHPm3EKu6U2qbY7qnx0M5ws0sSsBy0WDeK0Ol9CEcpbozN6UiSJWkdo/HbzUtfWL2dxJE/dDr91YW2SjmsGtPcrEFk5OZD1I+an89dQXM7PFJz2dAk7JA8mpSfYZcbiK1mHTXQ1UYTJe2gkRX/GRdMvyKjq3287Rt0P9ozcqZKSQdkiPrniNbpcw0d0TPIZNOx8UK7b7Vc3Vgl4f//Z",
+  "quiz": [
+    {
+      "q": "Vad händer oftast med enskilda stjärnor när två galaxer kolliderar?",
+      "options": [
+        "De passerar oftast varandra utan att krocka.",
+        "De flesta krossas i våldsamma kollisioner.",
+        "De sugs genast in i svarta hål."
+      ],
+      "correct": 0,
+      "fact": "Avstånden mellan enskilda stjärnor är så enorma att de nästan aldrig krockar direkt med varandra."
+    },
+    {
+      "q": "Vad händer med gasmolnen när två galaxer krockar?",
+      "options": [
+        "De fryser till is och skingras.",
+        "De pressas samman och tänder nya stjärnor.",
+        "De förvandlas omedelbart till mörk materia."
+      ],
+      "correct": 1,
+      "fact": "När kolliderande gasmoln komprimeras av gravitationen bildas miljontals nya stjärnor i en intensiv våg av stjärnbildning."
+    },
+    {
+      "q": "Hur bildades Antenngalaxernas långa, böjda svansar?",
+      "options": [
+        "Genom kraftiga jetstrålar från galaxkärnorna.",
+        "Av magnetfält som stöter bort gas.",
+        "Genom tidvattenskrafter från galaxernas gravitation."
+      ],
+      "correct": 2,
+      "fact": "Gravitationella tidvattenskrafter drog ut långa strömmar av stjärnor och gas när galaxerna passerade nära varandra."
+    }
+  ],
+  "levels": {
+    "barn": "Titta på den här kosmiska krocken! Här ser vi två gigantiska galaxer som har slagits ihop, ungefär som två stora degklumpar som knådas samman. De kallas för Antenngalaxerna. När galaxer krockar slår stjärnorna nästan aldrig i varandra, eftersom rymden är så ofantligt stor och tom. Däremot krockar enorma moln av gas och rymdstoft. Krocken sätter fart på ett fantastiskt fyrverkeri och tänder miljontals glittrande nya stjärnor i regnbågens alla färger.",
+    "nyborjare": "Denna sammansatta bild, som publicerades år 2010, visar Antenngalaxerna på ett avstånd av cirka 62 miljoner ljusår från jorden. Två spiralgalaxer har kolliderat i en kosmisk process som inleddes för över 100 miljoner år sedan och som fortfarande pågår. När galaxer kolliderar krockar sällan de enskilda stjärnorna, men gigantiska gasmoln pressas samman med våldsam kraft. Detta har utlöst en intensiv våg av stjärnbildning. De allra mest massiva stjärnorna har redan nått slutet på sina liv och exploderat i varsin supernova. Kvar blir extremt kompakta rester som lyser i röntgenljus när materia faller mot ett svart hål eller en neutronstjärna. Rött visar infrarött ljus från varmt stoft, medan guld och brunt från ett optiskt rymdteleskop visar äldre stjärnor och mörka stoftstråk.",
+    "entusiast": "Antenngalaxerna (NGC 4038 och NGC 4039) är ett av de mest studerade exemplen på en pågående galaxkollision. Bilden släpptes 2010 som en flerkanalig komposit baserad på observationer gjorda mellan 1999 och 2005 av NASA:s tre stora rymdteleskop: Chandra (röntgen, blått), Hubble (optiskt, guld och brunt) samt Spitzer (infrarött, rött). Systemet befinner sig cirka 62 miljoner ljusår bort i stjärnbilden Korpen. Kollisionen har genererat starka tidvattenskrafter som dragit ut två vidsträckta svansar av stjärnor och gas, vilket gett galaxerna deras karaktäristiska antennlika utseende. Chockvågor i den interstellära gasen driver en omfattande starburst-fas där massiva stjärnor snabbt har utvecklats och exploderat som supernovor. Chandra avslöjar att den heta gasen berikats kraftigt med grundämnen som syre, järn, magnesium och kisel, vilket utgör råmaterial för kommande stjärn- och planetsystem. De ljusstarka punktkällorna i röntgen härrör från ackretion kring antingen en neutronstjärna eller ett svart hål med upp till 100 solmassor."
+  },
+  "terms": [
+    {
+      "term": "ljusår",
+      "explanation": "Den sträcka som ljuset färdas genom vakuum på ett år, vilket motsvarar ungefär 9,46 biljoner kilometer."
+    },
+    {
+      "term": "supernova",
+      "explanation": "En våldsam explosion som inträffar när en massiv stjärna kollapsar i slutet av sin livscykel."
+    },
+    {
+      "term": "svart hål",
+      "explanation": "Ett område i rymden med så extrem gravitation att ingenting, inte ens ljus, kan ta sig ut."
+    },
+    {
+      "term": "neutronstjärna",
+      "explanation": "En extremt kompakt rest av en kollapsad massiv stjärna, huvudsakligen bestående av tätt packade neutroner."
+    },
+    {
+      "term": "rymdteleskop",
+      "explanation": "Ett astronomiskt observationsinstrument placerat i omloppsbana ovanför jordens störande atmosfär."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at this massive cosmic collision! Here, two gigantic galaxies have crashed into each other like lumps of play dough squished together. They are called the Antennae galaxies. Even though the galaxies crash, the stars inside almost never bump into each other because space is so vast and roomy. Instead, giant clouds of dust and gas slam together. This sets off an amazing firework display, igniting millions of glittering new baby stars in all sorts of bright colors.",
+      "nyborjare": "Released in 2010, this composite image captures the Antennae galaxies located about 62 million light-years from Earth. Two spiral galaxies have collided in an epic encounter that began over 100 million years ago and still continues today. While individual stars rarely collide, enormous gas clouds are violently compressed by gravity. This triggers a frantic wave of star formation. The most massive newborn stars have already sped through their lives and detonated in a supernova. Left behind are dense stellar remnants shining in X-rays as gas falls onto a black hole or a neutron star. Warm dust clouds glow in infrared red, while an optical space telescope reveals older stars and dark dust filaments in gold and brown.",
+      "entusiast": "The Antennae galaxies (NGC 4038 and NGC 4039) represent one of the most famous and well-studied examples of an ongoing galactic merger. Released in 2010, this multi-wavelength composite synthesizes observations obtained between 1999 and 2005 by Chandra (X-ray, blue), Hubble (optical, gold and brown), and Spitzer (infrared, red). The interacting system lies roughly 62 million light-years away in the constellation Corvus. The collision produced extensive tidal tails of stars and gas that resemble insect antennae. Shockwaves compress the interstellar medium, fueling intense starburst activity where massive stars rapidly evolve and detonate as supernovas. Chandra reveals multi-million-degree interstellar gas enriched with oxygen, iron, magnesium, and silicon. Point-like X-ray sources identify bright accretion disks feeding stellar remnants such as a neutron star or an intermediate-mass black hole."
+    },
+    "terms": [
+      {
+        "term": "light-years",
+        "explanation": "The total distance that light travels through empty space in one year, approximately 9.46 trillion kilometers."
+      },
+      {
+        "term": "supernova",
+        "explanation": "A powerful stellar explosion that occurs at the end of a massive star's life cycle."
+      },
+      {
+        "term": "black hole",
+        "explanation": "A cosmic region with gravity so intense that nothing, not even light, can escape from it."
+      },
+      {
+        "term": "neutron star",
+        "explanation": "An extremely compact remnant formed by the gravitational collapse of a massive star."
+      },
+      {
+        "term": "space telescope",
+        "explanation": "An astronomical telescope operating in orbit above Earth's obscuring atmosphere."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What usually happens to individual stars when galaxies collide?",
+        "options": [
+          "They usually pass by without colliding.",
+          "Most are destroyed in violent collisions.",
+          "They are immediately pulled into black holes."
+        ],
+        "correct": 0,
+        "fact": "The vast distances separating individual stars mean they almost always pass right by each other without colliding."
+      },
+      {
+        "q": "What happens to interstellar gas clouds during a collision?",
+        "options": [
+          "They freeze into ice and dissipate.",
+          "They compress and trigger new star formation.",
+          "They transform directly into dark matter."
+        ],
+        "correct": 1,
+        "fact": "Gravitational compression of interacting gas clouds sparks intense starburst activity across the colliding galaxies."
+      },
+      {
+        "q": "How did the Antennae galaxies get their tails?",
+        "options": [
+          "Through powerful jets from galactic nuclei.",
+          "By magnetic fields repelling interstellar gas.",
+          "Through tidal forces from mutual gravity."
+        ],
+        "correct": 2,
+        "fact": "Mutual gravitational tidal forces pulled out long streamers of stars and gas as the galaxies collided."
+      }
+    ]
+  }
+}
