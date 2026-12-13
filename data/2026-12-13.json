@@ -1,0 +1,143 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-13",
+  "title": "Hubble Observes Galaxies' Evolution in Slow Motion",
+  "title_sv": "Galaxkollisionen NGC 3921",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000609/GSFC_20171208_Archive_e000609~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000609/GSFC_20171208_Archive_e000609~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000609/GSFC_20171208_Archive_e000609~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000609",
+  "credit": "NASA/GSFC",
+  "taken": "2017",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000609",
+  "px": [
+    1280,
+    1225
+  ],
+  "w": 640,
+  "h": 612,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeACADASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAgEDBAUGB//EACQQAAICAgEDBAMAAAAAAAAAAAECABEDBCESEzEFBlFhQXGB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A59icJkViquAeVbwfqPDEM+U9lSqk2FJuv7GAJofbumNxyoIDeBcgqs2iyYywYEjyJEI6eDNH6oi6iZEsF+VJBuZtuTc0hT00tWTXN/P1JujtZNZg+JirfIMgXCVysgsNrYfMvVkNkm5XN5MPuF2VWPF1+oOQBcjAGwCRZ/MD/9k=",
+  "quiz": [
+    {
+      "q": "Vad bildas ofta när två spiralgalaxer krockar och smälter samman?",
+      "options": [
+        "En jättelik ringgalax",
+        "En stor elliptisk galax",
+        "Ett ensamt supermassivt hål"
+      ],
+      "correct": 1,
+      "fact": "När två gasrika skivgalaxer kolliderar rörs stjärnornas banor om så att de oftast bildar en rundad elliptisk galax."
+    },
+    {
+      "q": "Varför krockar enskilda stjärnor ytterst sällan vid en galaxkollision?",
+      "options": [
+        "Avstånden mellan stjärnor är enorma",
+        "Stjärnornas magnetfält stöter bort varandra",
+        "Gravitationen slungar alltid isär dem"
+      ],
+      "correct": 0,
+      "fact": "Galaxer består till största delen av tom rymd, så stjärnor passerar nästan alltid rakt förbi varandra utan att stöta ihop."
+    },
+    {
+      "q": "Vad händer med rymdgasen när två galaxer kolliderar?",
+      "options": [
+        "Den försvinner omedelbart ut i tomrummet",
+        "Den kyls ner och stelnar till is",
+        "Den pressas samman och bildar nya stjärnor"
+      ],
+      "correct": 2,
+      "fact": "Kollisionen komprimerar gasmolnen kraftigt, vilket sätter igång en våldsam våg av stjärnbildning."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig två stora virvlar av såpbubblor som krockar med varandra. I stället för att spricka blandas de ihop till en enda stor bubbla! Det är precis vad som händer här ute i rymden. Två enorma galaxer, fulla av miljarder stjärnor, har krockat. Men stjärnorna krockar faktiskt inte med varandra eftersom det är så mycket tom plats mellan dem. Däremot krockar stora moln av gas. När gasen trycks ihop tänds massor av nya, glittrande stjärnor som lyser upp mörkret.",
+    "nyborjare": "Den här bilden från rymdteleskopet Hubble publicerades 2015 och visar galaxparet NGC 3921 i stjärnbilden Stora björnen. Här ser vi två skivgalaxer i slutskedet av en våldsam sammanslagning. Kollisionen startade för ungefär 700 miljoner år sedan när två ungefär lika tunga galaxer drogs mot varandra av gravitationen. I dag kan vi se långa svansar och öglor av stjärnor som har slitits loss i krocken. När de väldiga gasmolnen i galaxerna pressades samman utlöstes en intensiv stjärnbildning. Forskare har upptäckt över tusen nyfödda, lysande stjärnhopar mitt i det kaotiska centrumet. Med tiden kommer hela systemet att lugna ner sig och bilda en enda stor elliptisk galax.",
+    "entusiast": "NGC 3921 ligger på cirka 270 miljoner ljusårs avstånd i stjärnbilden Stora björnen och utgör ett sällsynt närbeläget laboratorium för att studera sena stadier av galaxsammanslagningar. Bilden, som togs fram med data från rymdteleskopet Hubble och släpptes 2015, visar ett så kallat restsystem efter en kollision mellan två likvärdiga skivgalaxer. Krocken inleddes för omkring 700 miljoner år sedan och har skapat karakteristiska tidvattenarmar och asymmetriska strukturer som vittnar om starka gravitationella tidvattenkrafter. Kollisioner av denna typ är centrala i den hierarkiska modellen för galaxutveckling, där sammansmältning av spiralgalaxer förväntas producera en elliptisk galax. Den hydrodynamiska kompressionen av interstellär gas har här drivit en kraftig starburstfas. Spektroskopiska och fotometriska observationer med Hubbles instrument har avslöjat mer än 1 000 unga, kompakta stjärnhopar i kärnområdet. Dessa superhopar är rika på massiva stjärnor med åldrar under några hundra miljoner år, vilket ger astronomer avgörande ledtrådar om hur klotformiga stjärnhopar en gång kan ha bildats i det tidiga universum."
+  },
+  "terms": [
+    {
+      "term": "skivgalaxer",
+      "explanation": "Galaxer med en platt, roterande skiva av stjärnor och gas, ofta med tydliga spiralarmer."
+    },
+    {
+      "term": "elliptisk galax",
+      "explanation": "En rund eller äggformad galax som mest innehåller äldre stjärnor och mycket lite kall gas."
+    },
+    {
+      "term": "stjärnbildning",
+      "explanation": "Processen där kalla moln av gas och stoft i rymden dras samman av gravitationen tills nya stjärnor tänds."
+    },
+    {
+      "term": "tidvattenkrafter",
+      "explanation": "Gravitationella skillnader som sträcker ut och deformerar himlakroppar eller galaxer som passerar nära varandra."
+    },
+    {
+      "term": "stjärnhopar",
+      "explanation": "Täta grupper av stjärnor som bildats ur samma gasmoln och hålls samman av gravitationen."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine two giant swirling soap bubbles crashing together. Instead of popping, they blend into one single massive bubble! That is what is happening out in space right here. Two huge galaxies, packed with billions of stars, have collided. The stars themselves do not bump into each other because space is so roomy. But vast clouds of cosmic gas do crash, squeezing together to ignite thousands of sparkling new baby stars.",
+      "nyborjare": "This image from the Hubble Space Telescope was released in 2015 and showcases NGC 3921, an interacting galaxy pair located in Ursa Major. The system represents two disk galaxies in the late stages of a merger. The cosmic crash began roughly 700 million years ago between two galaxies of similar mass. Long stellar loops and tidal tails stretch outward, pulled apart by gravity. When vast reservoirs of gas slammed into one another, they triggered an enormous burst of star formation. Astronomers have identified over one thousand bright young star clusters blazing within its chaotic core, which will eventually settle into a single smooth elliptical galaxy.",
+      "entusiast": "Located approximately 270 million light-years away in the constellation Ursa Major, NGC 3921 serves as a prime nearby laboratory for studying the late stages of major galactic mergers. Captured in detail by the Hubble Space Telescope and released in 2015, the system is a remnant of two colliding disk galaxies of comparable mass. Their initial encounter occurred about 700 million years ago, generating extensive tidal tails and disturbed morphology characteristic of dynamically relaxed post-mergers. Such events are cornerstone mechanisms in hierarchical galaxy evolution models, driving the morphological transformation of spirals into an elliptical galaxy. Strong hydrodynamic shocks compressed the interstellar medium, fueling an intense starburst. High-resolution Hubble photometry reveals more than 1,000 young, massive star clusters within the central region, offering valuable insights into the origin of globular clusters."
+    },
+    "terms": [
+      {
+        "term": "disk galaxies",
+        "explanation": "Galaxies characterized by a flat, rotating circular stellar disk, commonly exhibiting spiral arms."
+      },
+      {
+        "term": "elliptical galaxy",
+        "explanation": "A smooth, oval-shaped galaxy composed predominantly of older stars with minimal interstellar gas."
+      },
+      {
+        "term": "star formation",
+        "explanation": "The process by which dense regions within molecular gas clouds collapse under gravity to form stars."
+      },
+      {
+        "term": "star clusters",
+        "explanation": "Dense collections of gravitationally bound stars that formed around the same time from a shared gas cloud."
+      },
+      {
+        "term": "tidal tails",
+        "explanation": "Elongated ribbons of stars and interstellar gas drawn out by gravitational tidal forces during galactic encounters."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What type of galaxy usually forms when two spiral galaxies collide?",
+        "options": [
+          "A giant ring galaxy",
+          "A large elliptical galaxy",
+          "A single supermassive void"
+        ],
+        "correct": 1,
+        "fact": "When two gas-rich disk galaxies collide, the gravitational scramble redistributes stellar orbits into a rounded elliptical galaxy."
+      },
+      {
+        "q": "Why do individual stars rarely collide during a galactic merger?",
+        "options": [
+          "Distances between stars are vast",
+          "Magnetic fields deflect passing stars",
+          "Gravity repels stars at close range"
+        ],
+        "correct": 0,
+        "fact": "Galaxies consist mostly of empty space, meaning stars pass right by each other without physical impacts."
+      },
+      {
+        "q": "What happens to interstellar gas clouds during a major galactic clash?",
+        "options": [
+          "They disperse entirely into intergalactic space",
+          "They rapidly freeze into solid ice",
+          "They compress and trigger intense starbursts"
+        ],
+        "correct": 2,
+        "fact": "Gas clouds slam into each other and compress, igniting thousands of bright new stars."
+      }
+    ]
+  }
+}
