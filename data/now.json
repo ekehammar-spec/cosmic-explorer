@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-13T01:31:28.497Z",
+ "updated": "2026-12-13T13:19:46.857Z",
  "source": "NASA EONET",
  "events": [
   {
    "kind": "storm",
-   "date": "2026-12-12T12:00:00Z",
+   "date": "2026-12-13T00:00:00Z",
    "title_sv": "Tropiska cyklonen Bertrand",
    "title_en": "Tropical Cyclone Bertrand",
    "where_sv": "Södra Indiska oceanen",
    "where_en": "Southern Indian Ocean",
-   "value_sv": "vindar på 230 km/h",
-   "value_en": "winds of 230 km/h"
+   "value_sv": "vindar på 220 km/h",
+   "value_en": "winds of 220 km/h"
   },
   {
    "kind": "storm",
