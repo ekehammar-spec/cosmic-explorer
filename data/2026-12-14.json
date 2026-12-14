@@ -1,0 +1,143 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-14",
+  "title": "Solar System Portrait - 60 Frame Mosaic",
+  "title_sv": "Solsystemets familjeporträtt - mosaik av 60 bilder",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA00451/PIA00451~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA00451/PIA00451~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA00451/PIA00451~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA00451",
+  "credit": "NASA/JPL",
+  "taken": "1996",
+  "src": "library",
+  "id": "PIA00451",
+  "px": [
+    4000,
+    1200
+  ],
+  "w": 640,
+  "h": 192,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAKACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQIDBQb/xAAmEAADAAEDAwIHAAAAAAAAAAABAgMEABEhBRMiEkExMlJxgaHB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOT6JhzyoU7IgcpNmC2QuGUkb8D4bH9HU8zAR5pV5zwWJI5J9FB9Sg8/zWdi0edJNN2Ru4OVOx9tCtaVyaPR2dyTuzHc6B6dPyEI9K91W+Vp+QOlrh1jMvUqh9kLeR/GprWiIVSjqpPIBIB0FPi/20H/2Q==",
+  "quiz": [
+    {
+      "q": "Vilken är den yttersta planeten i vårt solsystem?",
+      "options": [
+        "Uranus",
+        "Neptunus",
+        "Pluto"
+      ],
+      "correct": 1,
+      "fact": "Neptunus kretsar längst ut av de åtta etablerade planeterna, cirka 30 gånger längre bort än jorden."
+    },
+    {
+      "q": "Vad är ekliptika i vårt solsystem?",
+      "options": [
+        "Planetbanornas gemensamma platta skiva runt solen",
+        "Området bortom den allra yttersta planetbanan",
+        "Solens yttersta atmosfär som sträcker sig utåt"
+      ],
+      "correct": 0,
+      "fact": "Ekliptika är det geometriska planet där jorden och de andra planeterna kretsar kring solen."
+    },
+    {
+      "q": "Varför framstår jorden som en dammprick från solsystemets utkant?",
+      "options": [
+        "Jordens mörka hav sväljer allt reflekterat solljus",
+        "Kamerans lins var täckt av rymdstoft",
+        "Avståndet är gigantiskt jämfört med planetens storlek"
+      ],
+      "correct": 2,
+      "fact": "På sex miljarder kilometers avstånd är jorden mindre än en pixel i rymdsondens kamera."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att du tar ett familjefoto, fast av hela solsystemet! Rymdsonden Voyager 1 åkte jättelångt bort i rymden. Sedan vände den sig om och tog bilder av planeterna och solen. På bilden ser jorden ut som en pytteliten ljusblå prick, mindre än ett dammkorn på en datorskärm. Solen lyser starkt i mitten, fast den är så långt bort. Härifrån ser vi hur otroligt stor rymden är och hur liten vår hemplanet jorden faktiskt är!",
+    "nyborjare": "År 1990 tog en rymdsond, Voyager 1, ett historiskt familjeporträtt av vårt solsystem. Den befann sig då cirka sex miljarder kilometer från jorden och högt ovanför solens ekliptika, den platta skivan där planeterna rör sig. Bilden sattes ihop som en mosaik av 60 enskilda fotografier och visar sex av solsystemets planeter samt solen i mitten. Eftersom kameran var så långt borta syns Neptunus, Uranus, Saturnus, Jupiter, jorden och Venus bara som små prickar. Den lilla pricken som är jorden har kommit att kallas den blekblå pricken. Bilden påminner om jordens ensamma och sårbara plats i en enorm rymd.",
+    "entusiast": "Den 14 februari 1990 vände rymdsonden Voyager 1 blicken inåt mot solsystemets centrum från ett avstånd på sex miljarder kilometer, cirka 32 grader ovanför planeternas gemensamma ekliptika. Uppdraget resulterade i en historisk mosaik sammansatt av 60 exponeringar tagna med både vidvinkel- och telekamera. Trettionio vidvinkelbilder länkade samman sex planeter med solen i centrum. För att solen inte skulle överbelasta kamerans vidikonrör användes det mörkaste filtret och en exponeringstid på fem millisekunder. Trots det enorma avståndet var solen åtta miljoner gånger ljusare än stjärnan Sirius. Jupiter och Saturnus kunde delvis upplösas i bilderna, medan jorden och Venus var mindre än en pixel vardera. Jorden syntes som en skära på 0,12 pixlar, fångad i en solstråle skapad av ljusspridning i optiken. Detta blev rymdsondens sista bildsekvens innan instrumenten stängdes av inför inträdet i ett interstellärt medium."
+  },
+  "terms": [
+    {
+      "term": "ekliptika",
+      "explanation": "Det tänkta geometriska planet i rymden där jorden och de flesta andra planeter kretsar runt solen."
+    },
+    {
+      "term": "rymdsond",
+      "explanation": "Ett obemannat rymdfordon som skickas ut i rymden för att undersöka himlakroppar och samla vetenskapliga mätdata."
+    },
+    {
+      "term": "mosaik",
+      "explanation": "En sammansatt bild som skapas genom att foga samman flera mindre fotografier till en större vy."
+    },
+    {
+      "term": "vidikonrör",
+      "explanation": "En äldre typ av elektroniskt bildrör som användes i videokameror innan moderna digitala sensorer utvecklades."
+    },
+    {
+      "term": "interstellärt medium",
+      "explanation": "Rymden mellan stjärnorna som huvudsakligen består av mycket gles gas, rymdstoft och kosmisk strålning."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine taking a family portrait of our entire solar system! A spacecraft called Voyager 1 flew very far away into deep space. Then it turned around and snapped pictures of the planets and the Sun. In the picture, Earth looks like a tiny pale blue dot, smaller than a speck of dust on a screen. The Sun shines brightly in the middle. It shows how giant space really is and how small our home planet is!",
+      "nyborjare": "In 1990, the robotic spacecraft Voyager 1 captured a historic family portrait of our solar system. The probe was about six billion kilometers from Earth and high above the ecliptic plane, the flat disc where planets orbit the Sun. The image was assembled as a mosaic of 60 separate photographs, showing six planets alongside the Sun. Because the spacecraft was so far away, Neptune, Uranus, Saturn, Jupiter, Earth, and Venus appear only as tiny points of light. The tiny speck containing Earth became famously known as the Pale Blue Dot. The portrait offers a humbling perspective on our fragile home in the vastness of space.",
+      "entusiast": "On February 14, 1990, controllers commanded the cameras of the Voyager 1 spacecraft to look back toward the inner solar system. Positioned roughly six billion kilometers away and 32 degrees above the ecliptic plane, the probe captured the first wide mosaic of our planetary system from the outside. The mosaic combines 60 frames taken through wide-angle and narrow-angle optics, linking six planets with the Sun at the center. To image the brilliant Sun without damaging the camera vidicon tube, engineers utilized the narrowest methane filter and an exposure of just five milliseconds. Even from that extreme distance, the Sun shone eight million times brighter than Sirius. Jupiter and Saturn were partially resolved, whereas Earth and Venus spanned less than a single pixel. Earth appeared as a crescent of only 0.12 pixels, centered in a ray of scattered sunlight. This sequence marked the final imaging operation of Voyager 1 before its cameras were permanently shut down to conserve power for its journey toward the interstellar medium."
+    },
+    "terms": [
+      {
+        "term": "spacecraft",
+        "explanation": "A vehicle or machine designed to fly and operate in outer space beyond Earth's atmosphere."
+      },
+      {
+        "term": "ecliptic plane",
+        "explanation": "The imaginary flat geometric disc traced by Earth and other planets as they orbit the Sun."
+      },
+      {
+        "term": "mosaic",
+        "explanation": "A composite image created by stitching together multiple smaller photographic frames into a single larger view."
+      },
+      {
+        "term": "vidicon tube",
+        "explanation": "An early type of electronic camera tube used to capture video images before digital charge-coupled devices existed."
+      },
+      {
+        "term": "interstellar medium",
+        "explanation": "The matter and radiation that exist in the space between the star systems within a galaxy."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which is the outermost planet in our solar system?",
+        "options": [
+          "Uranus",
+          "Neptune",
+          "Pluto"
+        ],
+        "correct": 1,
+        "fact": "Neptune orbits outermost among the eight recognized planets, roughly 30 times farther from the Sun than Earth."
+      },
+      {
+        "q": "What is the ecliptic in our solar system?",
+        "options": [
+          "The shared flat orbital plane around the Sun",
+          "The region far beyond the outermost planet",
+          "The outermost solar atmosphere expanding into space"
+        ],
+        "correct": 0,
+        "fact": "The ecliptic is the geometric plane in which Earth and the other planets orbit the Sun."
+      },
+      {
+        "q": "Why does Earth appear as a tiny speck from deep space?",
+        "options": [
+          "Earth absorbs nearly all incident sunlight",
+          "Camera lenses were coated in space dust",
+          "The distance is immense compared to Earth's size"
+        ],
+        "correct": 2,
+        "fact": "At a distance of six billion kilometers, Earth occupies less than a single camera pixel."
+      }
+    ]
+  }
+}
