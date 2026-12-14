@@ -1,0 +1,68 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-14",
+  "title": "Record Heat in California’s Coastal Waters",
+  "title_sv": "Rekordvärme i Kaliforniens kustvatten",
+  "place": "Kalifornien, USA",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+  "credit": "NASA Earth Observatory",
+  "source": "NASA Earth Observatory image by Lauren Dauphin, using data from the Multiscale Ultrahigh Resolution (MUR) project.",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+  "w": 399,
+  "h": 480,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgABoDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAABQECBgf/xAAnEAABAwMDBAEFAAAAAAAAAAABAgMRAAQhBRIxEyJBUZEGYXGBof/EABYBAQEBAAAAAAAAAAAAAAAAAAMEBf/EAB0RAAIDAAIDAAAAAAAAAAAAAAABAgMREiETIlH/2gAMAwEAAhEDEQA/AOjSCJ8UX1UXlw4pEFDSij8kc0kqSmIxHzQei3HWRc7iCtu4cSoARGZEj90L7sz4JFejkINJ2gp4mrQff8qeMic1NMGXeuEowTkmMGsnc3jVj9QtuNIK3XmFBSRjeRlMgecGn7myfdWVBsdpG3vGR96zupaNeXGooumrba42AC6l3aJHmIms+PkdnKSZo0RrzG12alh1DzSXG1bkKSFAjyCJq+5Puj9GtLm2StBQkW5JU3nKZMlMegeKT6CvQ+avT1aQzjxk0mf/2Q==",
+  "levels": {
+    "barn": "Bilden visar havet utanför Kalifornien i Förenta staterna. Där syns mörkröda färger som betyder att vattnet är ovanligt varmt. Vattnet har blivit uppvärmt av en stark väderhändelse som kallas El Niño tillsammans med en marin värmebölja. Värmen gör att havsvattnet utvidgar sig och stiger lite grand. Det varma vattnet kan ställa till problem för fiskar och andra djur som lever i havet och trivs i svalare vatten.",
+    "nyborjare": "Satellitbilden visar havets yttemperaturer utanför Kaliforniens kust i december 2026. De mörkröda områdena markerar var temperaturen var mer än 5 grader Celsius över det normala. Detta extrema läge beror på en kombination av en långvarig marin värmebölja, som är en period med ovanligt varma havstemperaturer, och ett tilltagande El Niño-fenomen. När passadvindarna försvagas i ekvatoriska Stillahavsområdet rör sig stora mängder varmt ytvatten österut. Detta skapar så kallade Kelvinvågor som för värmen djupt ner i vattnet. Den höga temperaturen gör att vattnet utvidgas vilket leder till höjda havsnivåer och risk för översvämningar, samtidigt som marina ekosystem och fisken störs när tropiska arter flyttar norrut.",
+    "entusiast": "Kartan är baserad på data från projektet Multiscale Ultrahigh Resolution Sea Surface Temperature, kallat MUR SST. Detta är ett samarbete vid Jet Propulsion Laboratory som sammanställer mätningar av havets yttemperatur från flera olika satelliter tillhörande NASA, NOAA och internationella organ, samt observationer från fartyg och bojstationer. Bilden visar avvikelser i yttemperaturen den 9 december 2026 där de mörkrödaste partierna indikerar temperaturer som låg mer än 5 grader Celsius över genomsnittet. Forskare förklarar att händelsen drivs av en marin värmebölja som inleddes redan i december 2025 och som har samverkat med en stark El Niño. Svagare passadvindar i ekvatoriska Stilla havet har orsakat så kallade Kelvinvågor som pulserar österut och för med sig ett förtjockat varmt ytskikt djupt ner i vattenpelaren. Detta djupt liggande varma skikt förhindrar uppvällning av svalt och näringsrikt vatten underifrån vilket ger följder för marina ekosystem och kustzoner genom termisk expansion och tillfälligt höjda havsnivåer."
+  },
+  "terms": [
+    {
+      "term": "El Niño",
+      "explanation": "Ett väderfenomen som gör att passadvindarna försvagas och varmt ytvatten rör sig österut i Stilla havet."
+    },
+    {
+      "term": "Kelvinvåg",
+      "explanation": "En vågformad rörelse där ett förtjockat varmt ytskikt rör sig österut och värmer upp stora vattendjup."
+    },
+    {
+      "term": "MUR SST",
+      "explanation": "Ett projekt som sammanställer havstemperaturer från flera satelliter, fartyg och bojar."
+    },
+    {
+      "term": "termisk expansion",
+      "explanation": "Att vatten utvidgar sig när det blir varmare vilket leder till tillfälligt höjda havsnivåer."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "The picture shows the ocean off the coast of California in the United States. Dark red colors show where the water is unusually warm. The water has been heated by a strong weather event called El Niño together with a marine heat wave. The unusual heat causes the ocean water to expand and rise a little bit. This warm water can cause problems for fish and other marine animals that prefer cooler water.",
+      "nyborjare": "The satellite image shows sea surface temperatures off the coast of California in December 2026. The dark red areas highlight where temperatures were more than 5 degrees Celsius above average. This extreme situation is caused by a combination of a prolonged marine heat wave, which is a period of unusually warm sea surface temperatures, and a strengthening El Niño event. When trade winds weaken in the equatorial Pacific, warm surface waters move eastward. This creates so-called Kelvin waves that push the heat deep into the water column. The high temperature causes the water to expand, leading to elevated sea levels and flood risks while disrupting marine ecosystems and fisheries as tropical species move further north.",
+      "entusiast": "The map is based on data from the Multiscale Ultrahigh Resolution Sea Surface Temperature project, known as MUR SST. This is a Jet Propulsion Laboratory effort that blends sea surface temperature measurements from multiple NASA, NOAA, and international satellites, along with ship and buoy observations. The image shows sea surface temperature anomalies on December 9, 2026, with the darkest red areas indicating temperatures more than 5 degrees Celsius above average. Researchers explain that the event is driven by a marine heat wave that began in December 2025 and compounded with a strong El Niño. Weaker trade winds in the equatorial Pacific have caused Kelvin waves to pulse eastward, carrying a thickened warm surface layer deep into the water column. This deep layer of heat suppresses the upwelling of cool, nutrient-rich waters from below, impacting marine ecosystems and coastal zones through thermal expansion and temporary sea level rises."
+    },
+    "terms": [
+      {
+        "term": "El Niño",
+        "explanation": "A climate pattern where trade winds weaken and warm surface waters move eastward across the Pacific."
+      },
+      {
+        "term": "Kelvin wave",
+        "explanation": "A phenomenon where a thickened warm surface layer propagates eastward, causing warming deep into the water column."
+      },
+      {
+        "term": "MUR SST",
+        "explanation": "A project that blends sea surface temperature measurements from multiple satellites, ships, and buoys."
+      },
+      {
+        "term": "thermal expansion",
+        "explanation": "The physical expansion of ocean water as it warms, leading to temporary rises in sea level."
+      }
+    ],
+    "place": "California, USA"
+  }
+}
