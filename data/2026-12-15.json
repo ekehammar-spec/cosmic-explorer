@@ -1,0 +1,78 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-15",
+  "title": "Cyclones Spinning in Opposite Directions",
+  "title_sv": "Cykloner som roterar i motsatta riktningar",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+  "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+  "credit": "NASA",
+  "taken": "2026",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+  "px": [
+    1600,
+    1185
+  ],
+  "w": 480,
+  "h": 355,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAXACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgb/xAAoEAACAQMDAgUFAAAAAAAAAAABAgMABBEFEiFBURMUIjFxQmGhscH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAgH/xAAXEQEBAQEAAAAAAAAAAAAAAAAAQQER/9oADAMBAAIRAxEAPwCHZ2jGZ45MRykE7ZCPV8UyNB1G9KvDDtCNwXO32/lO2OhslpHPCbhg6lx4i8IenB/dVtLutQlLxHwmTgZzjj4q91PE640JF2rdSRZ6AOc/io3lEiv82YkIB9LMMZz1A7Ve1y0GnZkDhElOQhzlTn6axNaQ3EnmIZ48Fdyxngk9gB3+1ZGucmuLuJ2UvIHRhsKPgKB2HtVCz1KVtQfcuyZzuJB6kc0UVUBq19JqVyodCyxj0jecg0rZXEksht3GArEq2eVz70UUg//Z",
+  "quiz": [
+    {
+      "q": "Varför roterar cykloner i olika riktningar på södra och norra halvklotet?",
+      "options": [
+        "På grund av jordens rotation och Corioliseffekten.",
+        "På grund av skillnader i oceanernas salthalt.",
+        "På grund av jordens asymmetriska magnetfält."
+      ],
+      "correct": 0,
+      "fact": "Jordens rotation styr vindarna åt höger på norra halvklotet och åt vänster på södra halvklotet genom Corioliseffekten."
+    },
+    {
+      "q": "Varför kan en tropisk cyklon i praktiken inte korsa ekvatorn?",
+      "options": [
+        "Passadvindarna blockerar alla stormar nära ekvatorn.",
+        "Corioliseffekten avtar till noll vid ekvatorn.",
+        "Havsvattnet vid ekvatorn är alldeles för varmt."
+      ],
+      "correct": 1,
+      "fact": "Utan Corioliseffekten vid ekvatorn tappar stormen sin rotation och fylls snabbt ut av omgivande luft."
+    },
+    {
+      "q": "Vad är den främsta energikällan som driver en tropisk cyklon?",
+      "options": [
+        "Friktionsvärme från jetströmmar högt uppe i atmosfären.",
+        "Tidvattenkrafter från månens och solens gravitation.",
+        "Värmeenergi som frigörs vid fuktig luftkondensation."
+      ],
+      "correct": 2,
+      "fact": "Avdunstning från varma oceaner tillför fukt, och när vattenångan kondenserar i molnen frigörs latent värme som driver ovädret."
+    }
+  ],
+  "levels": {
+    "barn": "Titta på de två stora virvlarna av vita moln! Det är två väldiga stormar som kallas cykloner. De snurrar över havet på varsin sida om jordens mittlinje, ekvatorn.\n\nDet häftiga är att de snurrar åt varsitt håll, precis som när två kugghjul möts. Eftersom hela jorden snurrar runt böjs vindarna på olika sätt på den norra och den södra halvan av vår planet. Det ser nästan ut som två dansande jättekaruseller ute i rymden!",
+    "nyborjare": "Satellitbilden visar ett sällsynt och fascinerande väderfenomen: två tvillingstormar över Indiska oceanen på varsin sida om ekvatorn. Varje storm är en tropisk cyklon som hämtar sin kraft från havets varma ytvatten. När fuktig luft stiger uppåt och kyls sker en kondensation av vattenånga, vilket frigör enorma mängder värmeenergi och driver stormen vidare.\n\nDet mest iögonfallande är att ovädren roterar åt olika håll. Detta beror på Corioliseffekten, en fysikalisk effekt som orsakas av att jorden snurrar runt sin egen axel. Rörelsen gör att vindar som sugs in mot ett lågtryck styrs av åt höger på det norra halvklotet och åt vänster på det södra. Vid själva ekvatorn är denna effekt noll, vilket gör att stormarna håller sig på sin egen sida.",
+    "entusiast": "Denna bild från radiometern VIIRS ombord på vädersatelliten NOAA-20 fångar ett spektakulärt par av symmetriska stormsystem över Indiska oceanen. När storskaliga atmosfäriska vågor, som Kelvinvågor eller Madden-Julian-oscillationen, korsar ekvatorn kan de initiera tvillingcykloner på exakt samma longitud men med motsatt spin.\n\nEn tropisk cyklon fungerar som en atmosfärisk värmemotor där drivkraften är latent värme från kondensation av fuktig marin gränsskiktsluft. Stormarnas motsatta rotationsriktningar styrs av Corioliseffekten, där coriolisparametern f = 2Ω sin(φ) byter tecken vid ekvatorn (latitud φ = 0). På norra halvklotet tvingar corioliskraften inblåsande luftmassor att avböjas moturs kring lågtryckscentrumet, medan det omvända cyklonala mönstret medurs uppstår söder om ekvatorn.\n\nEftersom corioliskraften är proportionell mot sinus för latituden närmar den sig noll kring ekvatorn. Detta skapar en dynamisk barriär som förhindrar att cyklonerna korsar nollmeridianen för latitud, eftersom en korsning skulle motverka och till slut utplåna stormens bevarande av potentiell virvling."
+  },
+  "terms": [
+    {
+      "term": "ekvatorn",
+      "explanation": "Den tänkta cirkeln runt jordens mitt som delar planeten i norra och södra halvklotet."
+    },
+    {
+      "term": "tropisk cyklon",
+      "explanation": "Ett intensivt roterande lågtryckssystem med åskväder som bildas över varma tropiska hav."
+    },
+    {
+      "term": "Corioliseffekten",
+      "explanation": "En skenbar kraft orsakad av jordens rotation som avlänkar rörliga luft- och vattenmassor."
+    },
+    {
+      "term": "kondensation",
+      "explanation": "Fasövergången när en gas, såsom vattenånga i atmosfären, kyls ner och övergår till vätska."
+    }
+  ]
+}

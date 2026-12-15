@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-15",
+  "title": "Many Shades of Lake Magadi",
+  "title_sv": "Magadisjöns många färger",
+  "place": "Kenya",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+  "credit": "NASA Earth Observatory / Lauren Dauphin",
+  "source": "NASA Earth Observatory images by Lauren Dauphin, using Landsat data from the U.S. Geological Survey .",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+  "w": 461,
+  "h": 480,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgAB4DASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAwQFAf/EACkQAAICAQIDBwUAAAAAAAAAAAECAxEABCESIjEFEzJBYXGRFEKhscH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAZEQEBAAMBAAAAAAAAAAAAAAAAAQIRIUH/2gAMAwEAAhEDEQA/AI5emLC7F7nNjdWR3Wr4f3mzrwRIv3HdsUilMbtGoUAWf7hh9tEj1EYREVPHHu9nc+d/nBOxIC9APXGHWL6eKRHLFr4tqCk9cWkoV5H1OX1NrM0YkXm63kfVqIpEaj4TxVtltqeMdN98nTxA877gkBV9sOJb10JuTRRLVX5Y92BFLqNfIkPdK3dWS6BuhGwv3ydLKW5RQAN4fRdoNpFDqVdhaKgU2AaJPzXxjjO1/9k=",
+  "levels": {
+    "barn": "Från rymden ser den här sjön i Kenya ut som en färgsprakande målning i rött, rosa och vitt. Det vita är ett tjockt lager av salt på marken. Det röda vattnet beror på pyttesmå varelser som älskar salt. De färgar sjön precis som karamellfärg. Runt kanten finns varma källor där vattnet bubblar upp ur jorden. Här bor en liten tålig fisk som simmar i det heta vattnet, och flockar av rosa flamingor som gärna äter de små algerna.",
+    "nyborjare": "Satellitbilden visar Magadisjön i Kenya, belägen i det östafrikanska gravsänkesystemet Great Rift Valley. Sjön skiftar i slående nyanser av rött, rosa och vitt beroende på vattenmängd och salthalt. Den vita ytan består av en upp till 40 meter tjock skorpa av mineralsaltet trona, som skördas för framställning av soda. När regn fyller delar av sjön förvandlas vattnet till en intensivt röd soppa. Färgen orsakas av halofiler, saltälskande mikroorganismer som tillverkar rödaktiga pigment när salthalten är den rätta. Trots den extrema miljön med heta mineralrika källor och hög alkalinitet sjuder sjön av liv. Mindre flamingor samlas här för att beta cyanobakterier, och i källornas över 40 grader varma vatten lever fisken Magadi-tilapia, sjöns enda ryggradsdjur.",
+    "entusiast": "Denna rymdbild över Magadisjön i södra Kenya fångades i naturliga färger av instrumentet OLI (Operational Land Imager) ombord på satelliterna Landsat 8 och Landsat 9. Sjön vilar i en förkastningssänka i Great Rift Valley och saknar utlopp. Dess hydrologi styrs av mineralrika geotermiska källor och korta regnperioder som orsakar kraftiga svängningar i vattenstånd och salinitet. I november syns vattenmassorna djupt rödfärgade av pigmenterade halofila mikroorganismer och arkéer som blommar upp när salthalten når optimala nivåer. I lagunerna längs sjökanten skapar lokala källflöden mikromiljöer där andra mikrobpopulationer ger upphov till gröna och rosa nyanser. När sjön torkar under december framträder den bländvita evaporitbädden som till största del utgörs av trona, ett hydratiserat natriumkarbonatsalt. Denna mineralskorpa har en mäktighet på upp till 40 meter och har brutits industriellt i över hundra år via mudderverk och avdunstningsdammar för tillverkning av natriumkarbonat. Geologin kompletteras av en unik biologi där cyanobakterier föder stora skaror av mindre flamingo. I de extremt alkaliska källorna med temperaturer över 40 grader Celsius frodas Magadi-tilapian (Alcolapia grahami), en av jordens mest värmetoleranta fiskarter."
+  },
+  "terms": [
+    {
+      "term": "trona",
+      "explanation": "Ett evaporitmineral bestående av vattenhaltigt natriumkarbonat som bryts och förädlas till soda för industriellt bruk."
+    },
+    {
+      "term": "halofil",
+      "explanation": "En organism som är anpassad för att överleva och trivas i miljöer med extremt höga saltkoncentrationer."
+    },
+    {
+      "term": "cyanobakterie",
+      "explanation": "Fotosyntetiserande bakterie som ofta bildar biomassa i näringsrika eller mineralrika vattenmiljöer."
+    },
+    {
+      "term": "Great Rift Valley",
+      "explanation": "Ett vidsträckt system av geologiska förkastningar och gravsänkor som sträcker sig genom östra Afrika."
+    },
+    {
+      "term": "OLI",
+      "explanation": "Ett multispektralt bildinstrument ombord på jordresurssatelliterna Landsat 8 och Landsat 9."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Seen from space, this lake in Kenya looks like a bright painting in red, pink, and white. The white areas are a thick crust of salt on the lakebed. The bright red water comes from tiny living creatures that love salt and tint the water like food coloring. Hot springs bubble up along the edges of the lake. A tiny fish swims in the warm water, and pink flamingos gather to feast on microscopic algae.",
+      "nyborjare": "This satellite view shows Lake Magadi in Kenya, nestled within the Great Rift Valley faults. The lake exhibits vibrant shades of red, pink, and white depending on seasonal water levels and salinity. Its bed is covered by a crust of trona, a sodium-rich salt reaching thicknesses of up to 40 meters, which has been mined for soda ash for over a century. When rains supply water, halophilic, or salt-loving, microorganisms flourish and produce vivid red pigments that color the brine. Along the shoreline, geothermal springs produce lagoons with distinct microbial mixes and contrasting colors. Lake Magadi also supports unique wildlife: flocks of lesser flamingos feed on cyanobacteria, and the Magadi tilapia survives in alkaline hot spring waters that exceed 40 degrees Celsius.",
+      "entusiast": "Captured by the Operational Land Imager (OLI) aboard Landsat 8 and Landsat 9, this scene displays the dynamic hydrology and mineralogy of Lake Magadi in the southern Kenyan Rift Valley. As a closed-basin hypersaline lake fed primarily by geothermal springs and seasonal runoff, its surface area and chemistry change rapidly between wet and dry periods. In late spring, shallow water supports massive blooms of halophilic microorganisms containing red and pink carotenoid pigments, tinting large expanses of the brine. By December, receding waters expose the extensive evaporite crust composed predominantly of trona, a hydrous sodium carbonate mineral up to 40 meters thick harvested by dredging operations. Magadi's extreme alkaline and high-temperature environment also drives remarkable ecological adaptations. Masses of lesser flamingos feed upon cyanobacteria blooms, while the Magadi tilapia (Alcolapia grahami) inhabits alkaline geothermal spring waters at temperatures exceeding 40 degrees Celsius."
+    },
+    "terms": [
+      {
+        "term": "trona",
+        "explanation": "A natural sodium carbonate mineral harvested from evaporite lakebeds and processed into soda ash."
+      },
+      {
+        "term": "halophile",
+        "explanation": "An organism that thrives in environments with extremely high concentrations of dissolved mineral salts."
+      },
+      {
+        "term": "cyanobacteria",
+        "explanation": "Photosynthetic microorganisms that often form large blooms in nutrient-rich or saline aquatic environments."
+      },
+      {
+        "term": "Great Rift Valley",
+        "explanation": "A continuous system of geologically active rift valleys and fault zones spanning East Africa."
+      },
+      {
+        "term": "OLI",
+        "explanation": "The Operational Land Imager, a multispectral sensor carried by the Landsat 8 and Landsat 9 satellites."
+      }
+    ],
+    "place": "Kenya"
+  }
+}
