@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "title": "NEOWISE View of Comet Christensen",
+  "title_sv": "Kometen Christensen sedd av NEOWISE",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA20118/PIA20118~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA20118/PIA20118~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA20118/PIA20118~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA20118",
+  "credit": "NASA/JPL-Caltech",
+  "taken": "2015",
+  "src": "library",
+  "id": "PIA20118",
+  "px": [
+    1015,
+    1015
+  ],
+  "w": 640,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAUH/8QAIBAAAgEDBAMAAAAAAAAAAAAAAAMBAgQRBRIhQRMUMf/EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/EABkRAQEBAQEBAAAAAAAAAAAAAAEAEQISMf/aAAwDAQACEQMRAD8A82Ecg16YvzXy14zu4wHT5FkNcsgOhq1n6b9vzPRzw56Oj0UmOQmptaW0sXO2umcxMdEAa+xW3Ny26bLX1zXXPclQAABhV//Z",
+  "quiz": [
+    {
+      "q": "Vad består en kometkärna huvudsakligen av?",
+      "options": [
+        "Is, frusna gaser och stoft",
+        "Rent flytande vatten under tryck",
+        "Fast metalliskt järn och nickel"
+      ],
+      "correct": 0,
+      "fact": "Kometer kallas ofta smutsiga snöbollar eftersom de till största delen består av is, frusna gaser och stoft."
+    },
+    {
+      "q": "Varifrån i solsystemet kommer kometen Christensen ursprungligen?",
+      "options": [
+        "Från asteroidbältet mellan Mars och Jupiter",
+        "Från det avlägsna Oorts moln",
+        "Från rymden utanför Vintergatan"
+      ],
+      "correct": 1,
+      "fact": "Kometen Christensen härstammar från Oorts moln, en gigantisk sfärisk svärm av isiga kroppar bortom planeterna."
+    },
+    {
+      "q": "Varför lyser kometstoft så tydligt i infrarött ljus?",
+      "options": [
+        "Stoftet genomgår kärnfusion i rymden",
+        "Det reflekterar bara ultraviolett strålning",
+        "Solen värmer stoftet som avger värmestrålning"
+      ],
+      "correct": 2,
+      "fact": "När kometstoft värms upp av solens strålar återutsänder partiklarna energin som osynlig värmestrålning i infrarött."
+    }
+  ],
+  "levels": {
+    "barn": "Den här lysande gula pricken är en komet som heter Christensen. En komet är som en jättestor, smutsig snöboll som flyger genom den kalla rymden. När kometen kommer närmare solen börjar isen inuti den att förångas. Då släpper den ifrån sig ett stort moln av rymdstoft. Den här bilden är tagen med en speciell värmekamera, så stoftet glöder som en varm lampa i mörkret. Bakom kometen syns många avlägsna stjärnor som små färgade prickar.",
+    "nyborjare": "År 2010 fångade rymdteleskopet WISE den här gyllene vyn av kometen C/2006 W3 (Christensen). Kometer är uråldriga rester från när vårt solsystem bildades och består främst av is, frusna gaser och stoftkorn. Den här bilden togs i infrarött ljus, vilket innebär att teleskopet känner av osynlig värme istället för vanligt solljus. När kometen färdas genom rymden värms stoftet upp av solen och börjar glöda i infraröda våglängder, vilket ger kometen dess guldgula färg på bilden. Kometen har sitt ursprung i Oorts moln, en gigantisk svärm av isiga kroppar som omger solsystemets allra yttersta gränser. Vid fototillfället befann den sig ungefär 600 miljoner kilometer från jorden, på tryggt avstånd när den rörde sig genom stjärnbilden Skytten.",
+    "entusiast": "Den 20 april 2010 observerade NASA:s rymdteleskop WISE den långperiodiska kometen C/2006 W3 (Christensen) när den rörde sig genom stjärnbilden Skytten. Vid observationstillfället befann sig kometen ungefär 600 miljoner kilometer från jorden, och bildfältet spänner över en halv båggrad på varje sida. Kometen har sitt ursprung i Oorts moln och rör sig i en extremt utsträckt bana. Denna sammansatta bild bygger på observationer i tre infraröda våglängdsband vid 3,4, 12 och 22 mikrometer, vilka har färgkodats i blått, grönt respektive rött. I dessa våglängder domineras signalen inte av reflekterat solljus, utan av termisk strålning från mikroskopiska stoftkorn som värms upp av solen och kastas ut från kometens kärna. Denna värmeemission ger kometen dess karakteristiska gyllene ton mot bakgrundens stjärnor. Rymdfarkosten WISE kartlade tre fjärdedelar av en miljard objekt innan den lades i dvala 2011. År 2013 återaktiverades farkosten under namnet NEOWISE för att söka efter och karakterisera jordnära asteroider och kometer. Sådana infraröda mätningar av kometstoft ger astronomer ovärderlig information om kometkärnans aktivitet, stoftproduktion och de primitiva beståndsdelar som bevarats sedan solsystemets allra tidigaste barndom."
+  },
+  "terms": [
+    {
+      "term": "komet",
+      "explanation": "En himlakropp av is, sten och stoft som bildar en koma och svans när den värms av solen."
+    },
+    {
+      "term": "infrarött ljus",
+      "explanation": "Elektromagnetisk strålning med längre våglängd än synligt ljus som ofta uppfattas som värme."
+    },
+    {
+      "term": "Oorts moln",
+      "explanation": "Ett gigantiskt sfäriskt område av isiga småkroppar i solsystemets allra yttersta utkant."
+    },
+    {
+      "term": "termisk strålning",
+      "explanation": "Elektromagnetisk strålning som sänds ut från ett objekt på grund av dess temperatur."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This glowing yellow dot is a comet named Christensen. A comet is like a giant, dirty snowball traveling through cold space. When the comet gets closer to the Sun, the ice inside begins to evaporate. It releases a big cloud of space dust. This picture was taken with a special heat camera, making the dust glow like a warm nightlight. Far behind the comet, distant stars twinkle as colorful dots in the dark.",
+      "nyborjare": "In 2010, NASA's WISE space telescope captured this golden view of comet C/2006 W3 (Christensen). Comets are ancient remnants from the formation of our solar system, consisting mostly of ice, frozen gases, and rocky dust grains. This image shows the comet in infrared light, meaning the telescope senses invisible heat rather than ordinary sunlight. As the comet travels through space, sunlight warms its dust particles, causing them to glow at infrared wavelengths and creating the golden hue. Comet Christensen originated in the Oort cloud, an enormous swarm of icy bodies at the outermost edge of our solar system. When imaged, it was cruising about 600 million kilometers from Earth in the constellation Sagittarius.",
+      "entusiast": "On April 20, 2010, NASA's WISE space telescope observed the long-period comet C/2006 W3 (Christensen) moving through the constellation Sagittarius. At the time of observation, the comet was roughly 600 million kilometers from Earth, with the image covering half a degree on each side. The comet originated in the distant Oort cloud on an extremely eccentric orbit. This composite image combines three infrared channels at wavelengths of 3.4, 12, and 22 microns, mapped respectively to blue, green, and red. The observed signal is dominated not by reflected sunlight, but by thermal radiation from fine dust grains heated by the Sun and released from the nucleus. This thermal emission gives the comet its golden hue against background stars. After entering hibernation in 2011, the spacecraft was reactivated in 2013 as NEOWISE to discover and characterize near-Earth objects."
+    },
+    "terms": [
+      {
+        "term": "comet",
+        "explanation": "An icy small solar system body that releases gas and dust when warmed by the Sun."
+      },
+      {
+        "term": "infrared light",
+        "explanation": "Electromagnetic radiation with wavelengths longer than visible light, commonly associated with heat emission."
+      },
+      {
+        "term": "Oort cloud",
+        "explanation": "A vast theoretical spherical shell of icy objects surrounding the outer boundaries of the solar system."
+      },
+      {
+        "term": "thermal radiation",
+        "explanation": "Electromagnetic radiation emitted by an object as a result of its temperature."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a comet nucleus primarily composed of?",
+        "options": [
+          "Ice, frozen gases, and dust",
+          "Pure liquid water under pressure",
+          "Solid metallic iron and nickel"
+        ],
+        "correct": 0,
+        "fact": "Comets are often called dirty snowballs because they consist predominantly of frozen water, gases, and rocky dust."
+      },
+      {
+        "q": "Where in the solar system did comet Christensen originate?",
+        "options": [
+          "From the asteroid belt near Jupiter",
+          "From the distant Oort cloud",
+          "From space outside the Milky Way"
+        ],
+        "correct": 1,
+        "fact": "Comet Christensen originated in the Oort cloud, a distant reservoir of icy bodies surrounding the solar system."
+      },
+      {
+        "q": "Why does comet dust shine brightly in infrared light?",
+        "options": [
+          "The dust undergoes nuclear fusion reactions",
+          "It reflects only ultraviolet solar radiation",
+          "Solar heating makes it emit thermal radiation"
+        ],
+        "correct": 2,
+        "fact": "As solar radiation warms the comet dust, the grains reradiate that energy as infrared thermal emission."
+      }
+    ]
+  }
+}
