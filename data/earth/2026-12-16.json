@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-16",
+  "title": "Aqua Satellite Eyes Punjab Fires",
+  "title_sv": "Satelliten Aqua observerar bränder i Punjab",
+  "place": "Punjab, Indien",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+  "credit": "NASA Earth Observatory",
+  "source": "NASA Earth Observatory images by Michala Garrison, using MODIS data from NASA EOSDIS LANCE and GIBS/Worldview .",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+  "w": 480,
+  "h": 356,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAXACADASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQBAwIFBv/EACIQAQABAwMFAQEAAAAAAAAAAAECAAMRITFBBBIiUWEUcf/EABUBAQEAAAAAAAAAAAAAAAAAAAIA/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AJiXpqxiPoOKmdnMAxpj+07anacxg9kk14oLbrEF+cUE1Fy2dqSNKR6q34Mzf0cldDetQmSjNwvLSh04S1RDbGtSq2amMBj7RC6oCJE5HWiiiSyN/wAXPkbZ5rP9cLe0WiilBr//2Q==",
+  "levels": {
+    "barn": "Bilden visar norra Indien uppifrån rymden. Man ser runda moln av vit och grå rök som sprider sig över landskapet. Röken kommer från bränder som bönder tänder för att rensa bort växter efter risskörden. Satelliten tittar ner på jorden och hjälper forskare att se hur röken sprider sig i luften.",
+    "nyborjare": "Satelliten Aqua har tagit en bild över norra Indien där man ser utbredda rökpelare från bränder. Varje höst brukar bönder i Punjab elda upp växtrester efter risskörden för att förbereda jorden för vete. Denna tradition skapar mycket luftföroreningar som påverkar miljön och människors hälsa. Eftersom satellitens omloppsbana har förändrats har den kunnat upptäcka bränder som annars hade missats på eftermiddagen. Forskare använder instrumentet MODIS för att mäta bränderna men påpekar att man behöver flera olika datakällor för att få en fullständig bild av hur bränderna utvecklar sig över tid.",
+    "entusiast": "Bilden visar jordens yta i norra Indien fångad av sensorn MODIS ombord på NASA-satelliten Aqua. MODIS fångade händelsen klockan 16 lokal tid den 8 november 2026 vilket sammanföll med Diwali-firandet och höjdpunkten för årets bränningssäsong. Satelliten Aqua har varit i drift i nästan tjugofem år och har under lång tid observerat regionen klockan 13:35 lokal tid. På grund av minskat bränsle har atmosfäriskt motstånd dock lett till att omloppsbanan har förskjutits vilket gör att passeringarna numera sker drygt två timmar senare. Den sena tidpunkten gav forskarna en unik möjlighet att upptäcka många sena eftermiddagsbränder som tidigare år missades. För att tolka mätningarna korrekt kombinerar forskare data från MODIS med observationer från andra sensorer som VIIRS på NOAA-20-satelliten samt geostationära satelliter. Detta ger viktig information om hur eldarna varierar under dygnet och bidrar till att förstå de långsiktiga trenderna för luftföroreningar i regionen."
+  },
+  "terms": [
+    {
+      "term": "Aqua",
+      "explanation": "En nästan tjugofem år gammal forskningssatellit från NASA som observerar jordens miljö och klimat."
+    },
+    {
+      "term": "MODIS",
+      "explanation": "En sensor ombord på satelliten Aqua som används för att ta bilder av jordens yta."
+    },
+    {
+      "term": "VIIRS",
+      "explanation": "En liknande sensor placerad på satelliten NOAA-20 som gör observationer vid andra tidpunkter."
+    },
+    {
+      "term": "Diwali",
+      "explanation": "En högtid vars firande inföll den 8 november 2026 under den mest intensiva bränningsveckan."
+    },
+    {
+      "term": "Indo-Gangetic Plain",
+      "explanation": "Ett tätt befolkat slättlandsområde där hundratals miljoner människor drabbas av ökade luftföroreningar."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "The image shows northern India from space. You can see round plumes of white and gray smoke spreading across the landscape. The smoke comes from fires that farmers light to clear away plants after the rice harvest. The satellite looks down at the Earth and helps scientists see how smoke moves through the air.",
+      "nyborjare": "The Aqua satellite captured an image over northern India showing widespread plumes of smoke from fires. Every autumn farmers in Punjab burn plant stubble after the rice harvest to prepare the soil for wheat. This practice creates severe air pollution that affects the environment and human health. Because the satellite orbit has changed it has been able to detect afternoon fires that were previously missed. Researchers use the MODIS instrument to measure the fires but note that multiple data sources are needed to get a complete picture of how fires develop over time.",
+      "entusiast": "The image reveals the Earth surface in northern India captured by the MODIS sensor aboard NASA Aqua satellite. MODIS captured the event at approximately 4 p.m. local time on November 8, 2026, coinciding with Diwali festivities and the peak of the burning season. The Aqua satellite has operated for nearly twenty-five years, long observing the region at 1:35 p.m. local time. Due to dwindling fuel supplies, atmospheric drag has caused its orbit to drift, shifting passes roughly two and a half hours later into the afternoon. This later timing provided researchers a rare glimpse of late-afternoon fires that earlier years missed. To properly interpret the measurements, scientists combine MODIS data with observations from other sensors like VIIRS on the NOAA-20 satellite and geostationary satellites, yielding vital insight into hourly variations and long-term trends."
+    },
+    "terms": [
+      {
+        "term": "Aqua",
+        "explanation": "A nearly twenty-five-year-old NASA research satellite observing Earth environment and climate."
+      },
+      {
+        "term": "MODIS",
+        "explanation": "A sensor aboard the Aqua satellite used to capture images of the Earth surface."
+      },
+      {
+        "term": "VIIRS",
+        "explanation": "A similar sensor located on the NOAA-20 satellite that makes observations at different times."
+      },
+      {
+        "term": "Diwali",
+        "explanation": "A festival whose celebrations coincided with November 8, 2026, during the busiest crop burning week."
+      },
+      {
+        "term": "Indo-Gangetic Plain",
+        "explanation": "A densely populated plain where hundreds of millions of people are affected by increased air pollution."
+      }
+    ],
+    "place": "Punjab, India"
+  }
+}
