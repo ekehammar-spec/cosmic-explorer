@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-17",
+  "title": "OSIRIS-APEX Sees Earth from a Distance",
+  "title_sv": "OSIRIS-APEX ser jorden på avstånd",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+  "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+  "credit": "NASA",
+  "taken": "2025",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+  "px": [
+    1600,
+    1200
+  ],
+  "w": 479,
+  "h": 360,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAYACADASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAIDBAYHBf/EACgQAAEDAgUCBwEAAAAAAAAAAAEAAgMEEQUSEyFBFDEGFTJCUmFxsf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDNx3WlYfC1uF0Th6enZ/N1nEexIsFd/D+LU3k2hVyiMREszfEcIldB0IkGbNvyotQ0AbjtymKLFaeaq0o5cxdta1roxKoihIDy7M5wFgiKPmKejcdN9mNIOxJF7faEI0kQu6WVk/aw9p3uf1KrKipqzrOFgOSRcoQiP//Z",
+  "quiz": [
+    {
+      "q": "Vilken asteroid är rymdsonden OSIRIS-APEX på väg mot?",
+      "options": [
+        "Asteroiden Apophis",
+        "Asteroiden Bennu",
+        "Asteroiden Ryugu"
+      ],
+      "correct": 0,
+      "fact": "Efter att ha lämnat stoft från Bennu till jorden styrdes sonden om mot asteroiden Apophis."
+    },
+    {
+      "q": "Varför passerar rymdsonder ofta nära planeter under långa resor?",
+      "options": [
+        "För att testa kamerorna i solljus",
+        "För att ändra hastighet och bana",
+        "För att ladda batterierna i atmosfären"
+      ],
+      "correct": 1,
+      "fact": "Genom en gravitationsslunga kan sonden ändra både fart och riktning med hjälp av planetens gravitation."
+    },
+    {
+      "q": "Vad kallas området kring jorden som skyddar mot solvinden?",
+      "options": [
+        "Ozonlagret",
+        "Stratosfären",
+        "Magnetosfären"
+      ],
+      "correct": 2,
+      "fact": "Jordens magnetosfär styrs av planetens inre magnetfält och avleder skadliga laddade partiklar från solen."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att du åker på en lång resa och vänder dig om för att vinka hejdå till ditt hem. Det var precis vad rymdsonden OSIRIS-APEX gjorde här! Bilden visar vår fantastiska planet sedd långt ute från rymden.\n\nFrån rymden ser jorden ut som en skimrande blå och vit kula som svävar i det djupa mörkret. Det vita är virvlande moln och det blåa är enorma hav fyllda med vatten. Rymdsonden fortsätter nu sin färd mot nya äventyr bland avlägsna asteroider.",
+    "nyborjare": "Den här bilden visar vår hemplanet jorden sedd från rymdsonden OSIRIS-APEX på ungefär 3 400 kilometers avstånd. Det kan låta väldigt långt, men i rymdens enorma skala är det en mycket nära förbiflygning.\n\nFarkosten hette tidigare OSIRIS-REx och blev historisk när den samlade in och skickade prover från asteroiden Bennu tillbaka till jorden. Efter att ha släppt ner provkapseln fick sonden ett nytt uppdrag av NASA. Genom att utnyttja jordens dragningskraft i en så kallad gravitationsslunga ändrade sonden sin bana genom rymden. Den är nu på väg mot asteroiden Apophis, en känd rymdsten som kommer att passera nära jorden år 2029. Under förbiflygningen testade forskarna även farkostens instrument genom att rikta dem bakåt mot jorden.",
+    "entusiast": "Under sitt förlängda uppdrag genomförde rymdsonden OSIRIS-APEX en nära förbiflygning av jorden på en höjd av cirka 3 400 kilometer. Farkosten hette ursprungligen OSIRIS-REx och slutförde framgångsrikt sitt primära uppdrag att leverera ett materialprov från den kolhaltiga asteroiden Bennu till jordens yta. Därefter omdirigerades sonden mot den potentiellt farliga asteroiden Apophis.\n\nPassagen förbi jorden fungerade som en kritisk gravitationsslunga. Genom att utnyttja planetens gravitationsfält kunde teknikerna modifiera sondens bana och sänka dess perihelium, vilket sparade värdefullt drivmedel ombord. Manövern krävde extrem precision, eftersom minsta avvikelse i infallsvinkel eller hastighet vid den lägsta punkten skulle ha förändrat banan avsevärt. Denna banjustering är helt avgörande för att farkosten ska kunna möta Apophis kort efter att asteroiden gör sin historiskt nära passage förbi jorden i april 2029.\n\nNär sonden väl anländer till Apophis planerar forskarna att använda dess kameror och spektrometer för att i detalj analysera hur jordens gravitationella tidvattenskrafter påverkar asteroidens rotation, form och ytmaterial. Sonden kommer även att använda sina styrraketer för att virvla upp damm på Apophis, vilket blottlägger orörda lager för mätningar. Denna bild togs under manövern och visar både planetens sköra atmosfär och den extrema precision som krävs vid interplanetär navigering."
+  },
+  "terms": [
+    {
+      "term": "gravitationsslunga",
+      "explanation": "En manöver där en rymdfarkost utnyttjar en planets gravitation för att ändra hastighet och riktning utan bränsle."
+    },
+    {
+      "term": "perihelium",
+      "explanation": "Den punkt i en bana kring solen där en himlakropp befinner sig allra närmast stjärnan."
+    },
+    {
+      "term": "tidvattenskrafter",
+      "explanation": "Gravitationskrafter som drar olika starkt i olika delar av en kropp och kan förändra dess form."
+    },
+    {
+      "term": "spektrometer",
+      "explanation": "Ett mätinstrument som delar upp ljus i olika våglängder för att undersöka ett objekts kemiska sammansättning."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine going on a long road trip and looking out the back window to wave goodbye to your home. That is exactly what the OSIRIS-APEX spacecraft did here! This picture shows planet Earth from high above in space.\n\nFrom far away, our planet looks like a glowing blue and white marble floating in the dark. The white swirls are clouds, and the blue areas are vast oceans of water. The spacecraft is now speeding away toward a brand new adventure among distant asteroids.",
+      "nyborjare": "This image shows our home planet captured by the OSIRIS-APEX spacecraft as it flew past at an altitude of about 3,400 kilometers. While that distance sounds vast, it is a very close pass on the scale of the solar system.\n\nThe spacecraft was originally named OSIRIS-REx and gained fame by collecting samples from asteroid Bennu. After safely dropping its sample capsule back to Earth, NASA extended its mission. By performing a gravity assist around Earth, the probe bent its trajectory toward a new target: asteroid Apophis. This famous space rock is scheduled to make an extraordinarily close approach to Earth in 2029. During the flyby, scientists also tested the probe's instruments by turning them back toward Earth.",
+      "entusiast": "During its extended mission, the OSIRIS-APEX spacecraft (formerly OSIRIS-REx) conducted a close flyby of Earth at an altitude of approximately 3,400 kilometers. Having successfully delivered a pristine sample from the carbonaceous asteroid Bennu to Earth, the spacecraft was redirected toward the potentially hazardous asteroid Apophis.\n\nThe flyby served as a critical gravity assist. By utilizing Earth's gravitational field, navigators modified the spacecraft's heliocentric trajectory and lowered its perihelion without expending large quantities of onboard propellant. The maneuver required extreme precision, as even a minor error in approach velocity or angle would alter the trajectory significantly. This orbital adjustment is essential to rendezvous with Apophis shortly after the asteroid's historic close encounter with Earth in April 2029.\n\nOnce it reaches Apophis, the spacecraft will use its onboard cameras and spectrometer to examine how Earth's gravitational tidal forces affected the asteroid's surface structure, rotation, and shape. The spacecraft will also fire its thrusters to stir up surface dust, exposing subsurface layers for spectral analysis. This Earth image captured during the maneuver demonstrates the high navigational precision required for interplanetary exploration."
+    },
+    "terms": [
+      {
+        "term": "gravity assist",
+        "explanation": "An orbital maneuver that uses a planet's gravity to alter a spacecraft's speed and trajectory without fuel."
+      },
+      {
+        "term": "perihelion",
+        "explanation": "The point in an orbit around the Sun where an object is closest to the star."
+      },
+      {
+        "term": "tidal forces",
+        "explanation": "Gravitational forces that pull differently on parts of an object, altering its shape or rotation."
+      },
+      {
+        "term": "spectrometer",
+        "explanation": "A scientific instrument that splits light into wavelengths to determine the chemical composition of matter."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which asteroid is the OSIRIS-APEX spacecraft traveling toward?",
+        "options": [
+          "Asteroid Apophis",
+          "Asteroid Bennu",
+          "Asteroid Ryugu"
+        ],
+        "correct": 0,
+        "fact": "After delivering samples from Bennu to Earth, the spacecraft was redirected toward asteroid Apophis."
+      },
+      {
+        "q": "Why do spacecraft fly close to planets on long journeys?",
+        "options": [
+          "To test cameras in bright sunlight",
+          "To change speed and orbital path",
+          "To recharge batteries in the atmosphere"
+        ],
+        "correct": 1,
+        "fact": "A gravity assist alters a spacecraft's speed and trajectory using the planet's gravitational pull."
+      },
+      {
+        "q": "What region around Earth protects it from the solar wind?",
+        "options": [
+          "The ozone layer",
+          "The stratosphere",
+          "The magnetosphere"
+        ],
+        "correct": 2,
+        "fact": "Earth's magnetosphere is generated by the planet's internal magnetic field and deflects solar wind particles."
+      }
+    ]
+  }
+}

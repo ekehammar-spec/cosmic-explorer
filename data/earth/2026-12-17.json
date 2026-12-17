@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-17",
+  "title": "Terra’s Parting Shot",
+  "title_sv": "Terras avskedsbild",
+  "place": "Mexikanska golfens kust, USA",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+  "credit": "NASA Earth Observatory / Lauren Dauphin",
+  "source": "NASA Earth Observatory images by Lauren Dauphin, using MODIS data from NASA EOSDIS LANCE and GIBS/Worldview .",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+  "w": 480,
+  "h": 467,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAfACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAABAMFBgEH/8QAJxAAAgIBAwQBBAMAAAAAAAAAAQIDEQQAEiEFIjFRcRMVI0EyYbH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAYEQEBAQEBAAAAAAAAAAAAAAAAAQIREv/aAAwDAQACEQMRAD8A1q4UsQR1Kkr3eKv50uCUuGaREFGr12WaM0CRYHB1WTuGJijvaTfGhH5UpVN7IroOfA41SQhsnI3tN2J3UooA+hqDrGfkCNcdA2xyAW/VetMgiGLhGUH8gHb8njQllJs2vvAquNASeB0dgyqQvPNUND651ZcLDuy7MaP9WNY77zOXM5FpX0wn6N/571qZtZuuNWcvHzZyiSqRH3cj1ppyQcdQCrR7gfNCj4515903KIlyJ5f4hSztVkE8DjU05y4MSGSSSNRLHvjq/nTcUen/2Q==",
+  "levels": {
+    "barn": "Här ser vi två bilder av samma kustremsa i Nordamerika, sedda rakt uppifrån rymden. Kusten slingrar sig fram med gröna och bruna landområden intill det mörkblå havet, och bitvis syns vita, fluffiga moln. Bilden till vänster togs för nästan 27 år sedan och bilden till höger är alldeles ny. Båda bilderna fotograferades av en känd rymdsatellit som heter Terra. Nu har satelliten tagit sitt allra sista fotografi och ska gå i pension efter att ha vaktat vår jord under en mycket lång tid.",
+    "nyborjare": "Bildparet visar kusten vid Mexikanska golfen i USA, från Texas till Mississippiflodens delta. Grönt och brunt landskap möter havets mörka vatten, och vita moln driver över delar av kusten. Den vänstra bilden togs den 24 februari 2000 och var en av de allra första vyerna från NASA:s satellit Terra. Den högra bilden togs den 30 november 2026 och blev satellitens sista ögonkast över detta område. Terra utrustades med ett avancerat optiskt instrument kallat MODIS, en spektroradiometer som skannar jorden varje dag. Satelliten var egentligen byggd för att fungera i sex år, men den fortsatte arbeta i nästan 27 år. Dess bilder har hjälpt forskare att övervaka översvämningar efter orkaner, spåra oljeutsläpp och följa hur flodens sediment omfördelas längs kusten.",
+    "entusiast": "Detta bildpar visar Mexikanska golfens kustlinje från Texas Coastal Bend till Mississippifloden, fångat i naturliga färger med landytor i dämpat grönt och brunt samt havsytan i djupblått under spridda vita molnformationer. Den vänstra bilden togs den 24 februari 2000 och utgör en av de tidigaste observationerna från MODIS, en bildalstrande spektroradiometer ombord på NASA:s satellit Terra. Den högra bilden togs den 30 november 2026 och blev instrumentets allra sista vy över området innan insamlingen av vetenskapliga data upphörde den 1 december. Terra sköts upp den 18 december 1999 som det första flaggskeppet i NASA:s Earth Observing System, en satellitflotta skapad för att analysera planeten som ett sammanhängande system. Förutom MODIS rymde Terra fyra andra instrument: ASTER för digitala höjdmodeller, CERES för jordens strålningsbalans, MISR för atmosfäriska partiklar och plymer samt MOPITT för spårning av kolmonoxid från bränder och föroreningar. Fastän farkosten ursprungligen byggdes för ett sexårigt uppdrag samlade den in värdefulla mätdata under nästan 27 år. Dess observationer har hjälpt forskare att kartlägga sedimenthalter, översvämningar efter orkaner som Katrina och Harvey, samt global förgröning. Satellitens återstående bränsle används nu till att sänka omloppsbanan inför fullständig avveckling, medan mätserien fortsätter genom instrumentet VIIRS på satelliterna NOAA-20 och NOAA-21."
+  },
+  "terms": [
+    {
+      "term": "MODIS",
+      "explanation": "Ett bildalstrande optiskt instrument ombord på satelliter som observerar jordens yta och atmosfär i flera olika våglängder."
+    },
+    {
+      "term": "Earth Observing System",
+      "explanation": "NASA:s samordnade program av observationssatelliter som kartlägger jorden och dess sammankopplade biogeofysiska kretslopp."
+    },
+    {
+      "term": "sediment",
+      "explanation": "Små partiklar av sand och lera som forslas med rinnande vatten och sedimenterar längs kuster och floddeltan."
+    },
+    {
+      "term": "ASTER",
+      "explanation": "Ett högupplöst satellitinstrument som mäter reflekterat solljus och värmestrålning för att skapa digitala höjdmodeller av jordytan."
+    },
+    {
+      "term": "kolmonoxid",
+      "explanation": "En gas som bildas vid ofullständig förbränning och som spåras i atmosfären för att följa skogsbränder och utsläpp."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Here we see two views of the same coastline in North America, seen straight from space. The land curves across the image in shades of green and brown next to the deep blue sea, with fluffy white clouds scattered above. The image on the left was captured nearly 27 years ago, while the one on the right is brand new. Both pictures were taken by a famous satellite called Terra, which has now finished its mission exploring Earth.",
+      "nyborjare": "This pair of images shows the Gulf Coast of the United States, stretching from Texas to the Mississippi River Delta. Green and brown land meets the dark ocean waters beneath patches of white clouds. The left image was acquired on February 24, 2000, as one of the first views captured by NASA’s Terra satellite. The right image was taken on November 30, 2026, marking Terra’s final look at this region. The images were gathered by MODIS, an imaging spectroradiometer aboard the spacecraft that recorded daily global data. Although designed to last six years, Terra operated for nearly 27 years. Its measurements have helped scientists monitor river sediment, track coastal flooding after major hurricanes, and observe environmental changes across the globe.",
+      "entusiast": "This side-by-side view displays the northern Gulf Coast from the Texas Coastal Bend to the Mississippi River Delta, presenting land in natural hues of green and brown alongside the deep blue of the sea under scattered cloud decks. The scene on the left was captured on February 24, 2000, representing one of the earliest acquisitions by the MODIS instrument aboard NASA’s Terra spacecraft. The scene on the right, captured on November 30, 2026, was Terra’s final observation of the area before science operations ended on December 1. Launched on December 18, 1999, Terra served as the premier flagship of NASA’s Earth Observing System, designed to investigate Earth as an integrated system. Alongside MODIS, the platform carried ASTER for global digital elevation models, CERES for measuring radiant energy, MISR for atmospheric aerosols, and MOPITT for tropospheric carbon monoxide. Although designed for a six-year lifetime, Terra provided nearly 27 years of continuous observations. Scientists used its data to assess sediment fluxes, map flooding from hurricanes such as Katrina and Harvey, and quantify global trends in greening. With its remaining fuel utilized to lower its orbit toward decommissioning, Terra leaves a lasting legacy now continued by VIIRS on NOAA satellites."
+    },
+    "terms": [
+      {
+        "term": "MODIS",
+        "explanation": "An imaging spectroradiometer aboard NASA satellites that measures reflected sunlight and emitted thermal radiation to monitor Earth systems."
+      },
+      {
+        "term": "Earth Observing System",
+        "explanation": "A coordinated fleet of NASA satellites designed to study the planet's atmosphere, oceans, and land as an integrated system."
+      },
+      {
+        "term": "sediment",
+        "explanation": "Solid mineral and organic particles carried by flowing water that settle along river channels and delta systems."
+      },
+      {
+        "term": "ASTER",
+        "explanation": "An imaging radiometer aboard the Terra satellite that acquired stereo observations to produce high-resolution global digital elevation models."
+      },
+      {
+        "term": "carbon monoxide",
+        "explanation": "A trace gas generated during incomplete combustion, measured in the atmosphere to track forest fires and human pollution."
+      }
+    ],
+    "place": "Gulf Coast, United States"
+  }
+}
