@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-18",
+  "title": "Northern Coalsack Nebula",
+  "title_sv": "Norra Kolsäcksnebulosan",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+  "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+  "credit": "NASA",
+  "taken": "",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+  "px": [
+    1600,
+    1542
+  ],
+  "w": 480,
+  "h": 462,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeACADASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAwQFAQIG/8QAIhAAAgEEAgIDAQAAAAAAAAAAAQIDABEhMQQSBVETImFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGREBAQADAQAAAAAAAAAAAAAAAQACEUFh/9oADAMBAAIRAxEAPwDho4wsgBz7FEkVOjut1Pb6jYt/aLAqicG4IG7jFMc+T5eMgYJ2BIBRQLD1RbeOIi06GWxPa+sEUaFFILOpIINiDm9JkEaFEjk6r+08sTMQY/QZvrOqc5fjpoePHM9gJASB2zU6CZonBFU+f5efmRQxzG4jXqLYxRqNKVAZLNe35W/IdWZEQgqgx7oelJuawQAwZTsZxbNXXab5f//Z",
+  "quiz": [
+    {
+      "q": "Vad blockerar ljuset i en mörk nebulosa?",
+      "options": [
+        "Kallt interstellärt rymdstoft och gas",
+        "Skuggor kastade av närliggande planeter",
+        "Ett tätt band av kometer"
+      ],
+      "correct": 0,
+      "fact": "Mörka nebulosor består av tät, kall gas och mikroskopiska stoftkorn som absorberar och sprider det synliga stjärnljuset bakom molnet."
+    },
+    {
+      "q": "Vad bildas inuti kalla och täta gasmoln?",
+      "options": [
+        "Mörka kvasarer",
+        "Nya stjärnor",
+        "Gamla neutronstjärnor"
+      ],
+      "correct": 1,
+      "fact": "När gravitationen får täta områden i kalla gas- och stoftmoln att kollapsa tänds nya stjärnor i processen."
+    },
+    {
+      "q": "I vilken stjärnbild ligger Norra Kolsäcken på himlen?",
+      "options": [
+        "Stora björn",
+        "Orion",
+        "Svanen"
+      ],
+      "correct": 2,
+      "fact": "Norra Kolsäcken är ett mörkt område i Vintergatan som sträcker sig tvärs över stjärnbilden Svanen."
+    }
+  ],
+  "levels": {
+    "barn": "Titta på den mörka rymden! Det ser nästan ut som ett tomt hål bland alla glittrande prickar, men det är inte alls tomt. Det är ett jättestort moln av rymdstoft och gas, ungefär som en tjock rökpuff. Molnet är så tätt att ljuset från stjärnorna bakom inte kan lysa igenom.\n\nLängst inne i detta mörker händer något fantastiskt: nya stjärnor håller på att födas, precis som små glödande frön som sakta börjar tändas.",
+    "nyborjare": "Denna bild visar en del av Norra Kolsäcksnebulosan, ett mystiskt område på vår natthimmel. Det som ser ut som tomma fläckar utan stjärnor kallas en mörk nebulosa. I själva verket är molnet fyllt av kall vätgas och rymdstoft.\n\nStoftet fungerar som en kosmiskt tjock gardin som skärmar av ljuset från stjärnorna bakom. Fastän området ser tyst och tomt ut är det en aktiv stjärnfabrik. När gravitation drar samman gasen och stoftet bildas täta klumpar. Med tiden blir trycket och hettan i mitten så höga att kärnfusion startar och en ny stjärna tänds.",
+    "entusiast": "Norra Kolsäcksnebulosan, belägen i stjärnbilden Svanen, är en framträdande del av den stora Cygnussprickan i Vintergatan. Detta komplex av mörka molekylmoln döljer det bakomliggande ljuset från galaxens stjärnrika skiva genom optisk extinktion. Mikroskopiska stoftpartiklar, bestående av främst kol och silikater, absorberar och sprider kortvågigt ljus mycket effektivt.\n\nI synligt ljus framstår molnet som en ogenomtränglig silhuett. Inuti dessa kalla miljöer, där temperaturen ofta sjunker under 20 kelvin, pågår de allra tidigaste stadierna av stjärnbildning. Gravitationell kollaps sker i täta protostellära kärnor. När trycket och temperaturen stiger i dessa kondensationer bildas en protostjärna, ofta ackompanjerad av bipolära utflöden och en ackretionsskiva, innan den slutligen når huvudserien."
+  },
+  "terms": [
+    {
+      "term": "mörk nebulosa",
+      "explanation": "Ett tätt moln av interstellärt stoft och gas som döljer ljuset från bakomliggande stjärnor."
+    },
+    {
+      "term": "rymdstoft",
+      "explanation": "Mikroskopiska fasta partiklar i rymden som absorberar och sprider synligt ljus."
+    },
+    {
+      "term": "gravitation",
+      "explanation": "Den universella dragningskraft som får materia i rymden att dras samman till stjärnor och planeter."
+    },
+    {
+      "term": "protostjärna",
+      "explanation": "Ett tidigt utvecklingsstadium hos en blivande stjärna innan stabil kärnfusion har startat i centrum."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at this mysterious part of space! It might look like an empty black hole between the stars, but it is not empty at all. It is a giant cloud made of interstellar dust and gas, just like a thick cosmic smoke puff. The cloud is so thick that light from stars behind it cannot shine through.\n\nDeep inside this dark blanket, something wonderful is happening: brand-new baby stars are slowly forming and getting ready to glow!",
+      "nyborjare": "This image captures part of the Northern Coalsack, a striking region of the night sky known as a dark nebula. What looks like an empty gap without stars is actually filled with cold molecular gas and tiny grains of dust. This dust acts like a heavy curtain, blocking the light from stars shining behind it.\n\nAlthough the cloud appears dark and peaceful, it is actually a busy stellar nursery. As gravity pulls the dense gas together, compact pockets collapse under their own weight. Eventually, heat and pressure spark nuclear fusion, giving birth to a brilliant new star.",
+      "entusiast": "The Northern Coalsack Nebula, situated in the constellation Cygnus, is a prominent segment of the Great Rift in the Milky Way. This complex of dense molecular clouds creates strong optical extinction, obscuring visible starlight from the galactic disk behind it. Microscopic grains of interstellar dust, composed largely of carbon compounds and silicates, scatter and absorb blue and optical light with remarkable efficiency.\n\nWhile virtually opaque at visual wavelengths, these cold clouds host the earliest phases of star formation. At temperatures dropping below 20 kelvin, dense cores undergo gravitational collapse. Within these pockets, a young protostar accretes surrounding matter and drives bipolar outflows before finally entering the main sequence."
+    },
+    "terms": [
+      {
+        "term": "dark nebula",
+        "explanation": "A dense interstellar cloud of gas and dust that obscures the light of objects behind it."
+      },
+      {
+        "term": "interstellar dust",
+        "explanation": "Microscopic solid particles drifting in space that scatter and absorb visible light."
+      },
+      {
+        "term": "gravity",
+        "explanation": "The natural attractive force that pulls matter together to form stars and celestial bodies."
+      },
+      {
+        "term": "protostar",
+        "explanation": "An early stage of stellar evolution before sustained nuclear fusion begins in the core."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What blocks background starlight in a dark nebula?",
+        "options": [
+          "Cold interstellar dust and gas",
+          "Shadows cast by giant planets",
+          "Dense clusters of frozen comets"
+        ],
+        "correct": 0,
+        "fact": "Dark nebulae consist of cold gas and microscopic dust grains that absorb and scatter visible light."
+      },
+      {
+        "q": "What is born inside dense molecular gas clouds?",
+        "options": [
+          "White dwarfs",
+          "New stars",
+          "Old pulsars"
+        ],
+        "correct": 1,
+        "fact": "Gravity causes dense clumps of cold gas and dust to collapse, eventually igniting nuclear fusion to form stars."
+      },
+      {
+        "q": "In which constellation is the Northern Coalsack located?",
+        "options": [
+          "Ursa Major",
+          "Orion",
+          "Cygnus"
+        ],
+        "correct": 2,
+        "fact": "The Northern Coalsack is a prominent dark cloud complex situated within the constellation Cygnus."
+      }
+    ]
+  }
+}

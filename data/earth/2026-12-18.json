@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-18",
+  "title": "A Gold View of the Blue Planet",
+  "title_sv": "En gyllene blick på den blå planeten",
+  "place": "Västra halvklotet",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+  "credit": "NASA/UC Berkeley/Northern Arizona University/Lucint",
+  "source": "",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+  "w": 480,
+  "h": 480,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgACADASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAIDBQEEB//EACAQAAICAgIDAQEAAAAAAAAAAAECAAMEESFRBRJBYaH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A5tCMo9mAAJJ+CXo8ZTX4DIsuQi9QHV/m9jj+wKCEzACBJj3HHuWxVViPjDib2Z5bJz6RQy110g79axob7PcrZKp9AGbX4sB2pFSAsVG++TIGbfA4HUHYudmLA//Z",
+  "levels": {
+    "barn": "Här ser du vår planet jorden från rymden. Bilden togs av en liten rymdsond som heter Gold när den susade förbi oss på väg mot Mars. Den ljusa delen visar Sydamerika med virvlande vita moln och ett glittrande blått hav där solen lyser. Den mörka delen visar natten. Rymdsonden har också en speciell värmekamera som kan se värmen från jorden även mitt i mörkret. Där ser man att haven och marken är mycket varmare än de kalla molnen uppe i luften.",
+    "nyborjare": "Bilden visar jorden från ungefär 62 000 kilometers avstånd, fotograferad av rymdsonden Gold, en av två tvillingfarkoster i NASA:s ESCAPADE-uppdrag. I bilden i synligt ljus ser vi västra halvklotet uppdelat av terminatorn, som är gränsen mellan dag och natt. På dagsidan glimmar solljuset i havet intill Sydamerika under vita molnformationer. Sondens kamerasystem, VISIONS, tog samtidigt en infraröd bild. Denna värmekamera fångar strålning både från dagsidan och nattsidan. Den visar att kontinenter och oceaner har en varmare strålningstemperatur än de kalla molntopparna ovanför. Bilderna togs efter att sonden passerat jorden i en gravitationsslunga för att öka farten mot Mars. Där ska farkosterna undersöka hur rymdväder och solvind har påverkat den röda planetens atmosfär.",
+    "entusiast": "Den 9 november 2026 fångade instrumentet VISIONS ombord på rymdsonden Gold denna vy över jorden från 62 000 kilometers avstånd. Gold utgör tillsammans med systersonden Blue NASA:s ESCAPADE-uppdrag. Efter uppskjutningen i november 2025 tillbringade de två farkosterna ett år i en väntbana kring lagrangepunkt 2 innan de återvände till jorden. Genom en tändning av motorerna och en gravitationsslunga runt jorden ökade hastigheten med 1 600 kilometer i timmen på kurs mot Mars. VISIONS, utvecklat vid Northern Arizona University, består av två kamerasystem. Dess kamera för synligt ljus registrerar rött, grönt och blått och visar här terminatorn diagonalt över västra halvklotet tillsammans med solglitter och Sydamerika. Dessutom registrerar en infraröd kamera värmestrålning mellan 8 och 14 mikrometer. Den mäter ljusstyrketemperatur på både dag- och nattsidan, vilket avslöjar att land och hav utstrålar mer värme än de kyliga molntopparna. I september 2027 går sonderna in i bana runt Mars för att studera planetens hybridmagnetosfär, polarkalotter, gröna syrenorrsken och hur solvinden har eroderat dess atmosfär."
+  },
+  "terms": [
+    {
+      "term": "terminator",
+      "explanation": "Gränslinjen på en himlakropp som skiljer den belysta dagsidan från den mörka nattsidan."
+    },
+    {
+      "term": "infraröd kamera",
+      "explanation": "Ett instrument som avbildar värmestrålning och våglängder som är längre än det synliga ljuset."
+    },
+    {
+      "term": "lagrangepunkt",
+      "explanation": "En position i rymden där gravitationen från två större himlakroppar balanserar ett mindre föremåls rörelse."
+    },
+    {
+      "term": "solvind",
+      "explanation": "En kontinuerlig ström av laddade partiklar som slungas ut från solen genom solsystemet."
+    },
+    {
+      "term": "magnetosfär",
+      "explanation": "Det område kring en himlakropp som styrs och formas av dess magnetiska fält."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Here you can see planet Earth from space. The picture was taken by a small spacecraft named Gold as it flew past us on its way to Mars. The bright side shows South America, swirling white clouds, and glittering blue ocean where the sun shines. The dark half is nighttime. The spacecraft also carries a special infrared camera that senses heat in the dark, showing that land and ocean are much warmer than the cold clouds high in the sky.",
+      "nyborjare": "This view of Earth was captured from about 62,000 kilometers away by NASA's Gold spacecraft, one of two twin probes in the ESCAPADE mission. The visible-light image reveals the Western Hemisphere split by the terminator, which is the boundary between day and night. Sunlight glints across the ocean near South America beneath white cloud formations. Gold's VISIONS camera system also took an infrared image that measures heat radiation on both the day and night sides of the globe. It shows that land and ocean surfaces emit warmer brightness temperatures than the frigid cloud tops above. The spacecraft snapped the photo shortly after using Earth's gravity as a slingshot to boost its speed toward Mars, where it will study how space weather stripped away the Red Planet's early atmosphere.",
+      "entusiast": "On November 9, 2026, the VISIONS instrument aboard NASA's Gold spacecraft captured this view of Earth from roughly 62,000 kilometers away. Gold and its twin Blue comprise the ESCAPADE mission, designed to study how Mars lost its atmosphere. Following launch in November 2025 and a year looping around Lagrange point 2, the probes performed an Earth flyby and engine burn, gaining 1,600 kilometers per hour via gravitational slingshot toward Mars. Built by Northern Arizona University, VISIONS combines an RGB visible-light camera with a thermal infrared sensor operating between 8 and 14 micrometers. The visible view highlights the terminator crossing the Western Hemisphere, displaying sunglint and South America. Meanwhile, the infrared camera maps brightness temperatures across day and night hemispheres, demonstrating that ocean and land radiate significantly more heat than the colder cloud tops. In September 2027, the probes will orbit Mars to investigate its hybrid magnetosphere, solar wind erosion, auroras, and polar caps."
+    },
+    "terms": [
+      {
+        "term": "terminator",
+        "explanation": "The boundary line on a celestial body separating the sunlit day side from the dark night side."
+      },
+      {
+        "term": "infrared camera",
+        "explanation": "An imaging device that records thermal radiation at wavelengths longer than visible light."
+      },
+      {
+        "term": "Lagrange point",
+        "explanation": "A position in space where the gravitational forces of two large bodies balance an object's motion."
+      },
+      {
+        "term": "solar wind",
+        "explanation": "A continuous stream of charged particles flowing outward from the Sun through interplanetary space."
+      },
+      {
+        "term": "magnetosphere",
+        "explanation": "The region surrounding an astronomical body where its magnetic field governs plasma dynamics."
+      }
+    ],
+    "place": "Western Hemisphere"
+  }
+}
