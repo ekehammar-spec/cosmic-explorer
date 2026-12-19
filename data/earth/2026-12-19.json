@@ -1,0 +1,81 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-19",
+  "title": "Iceberg in North Star Bay, Greenland",
+  "title_sv": "Isberg i North Star Bay på Grönland",
+  "place": "North Star Bay, Grönland",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000736/GSFC_20171208_Archive_e000736~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000736/GSFC_20171208_Archive_e000736~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000736/GSFC_20171208_Archive_e000736~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000736",
+  "credit": "NASA Earth Observatory",
+  "source": "Credit: NASA Earth Observatory",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000736",
+  "archive": true,
+  "px": [
+    1919,
+    1628
+  ],
+  "w": 640,
+  "h": 542,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAbACADASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAABAUAAwECBv/EACIQAAEEAgEEAwAAAAAAAAAAAAEAAgMRBDETEiFRYQVBwf/EABYBAQEBAAAAAAAAAAAAAAAAAAIBBP/EABcRAQEBAQAAAAAAAAAAAAAAAAABEQL/2gAMAwEAAhEDEQA/AOLMFKt0Sdy4pGwhXY5vS13nAhZxqGLtpMBjk6ChgIGkcWw2zPmuZzjDhxRN+rcXH8QDsov7vAv0KQDXGtrBcfKWiMilLHE9RF+rVhyW8brouGjVWl3UfK0e4+UaU6x//9k=",
+  "levels": {
+    "barn": "Bilden visar ett stort och vackert isberg som fastnat i isen. Det är taggigt och vitt, och det ligger i havet där vattnet har frusit till is. Hela himlen lyser i vackra färger eftersom solen aldrig riktigt går ner där uppe i norr. Till höger syns ljus från byggnader på en plats som heter Thule. Om du tittar riktigt noga kan du till och med se stjärnor och Vintergatan uppe på natthimlen.",
+    "nyborjare": "På bilden syns ett unikt isberg som har frusit fast i havsisen i North Star Bay på Grönland. Fotografiet togs den 21 mars 2015 av en assisterande forskare vid namn Jeremy Harbeck som arbetade för NASA:s Operation IceBridge. Eftersom det är arktisk vår och solen aldrig går ner helt skiner solljuset in från vänster samtidigt som man kan se lampor från Thule Air Base till höger. Ovanför syns Vintergatan och svaga stjärnfall. Bara den del av isberget som syns ovanför vattnet är lika stor som ett lägenhetshus.",
+    "entusiast": "Denna bild togs den 21 mars 2015 av Jeremy Harbeck, som arbetade som assisterande forskare för NASA:s Operation IceBridge. Det är en sammanslagning av fyra bilder med en exponeringstid på 49 sekunder vardera tagna klockan 02:30 lokal tid. Operation IceBridge var ett flygburet uppdrag för att studera polarisarna, och data bearbetades vanligtvis vid Goddard Space Flight Center i Maryland. På grund av ett mekaniskt fel på ett flygplan fastnade Harbeck och andra forskare på Thule Air Base på Grönland, vilket gav dem möjlighet att vandra 2,4 kilometer över den tjocka havsisen för att undersöka det namnlösa isberget. I bilden syns solljus från vänster eftersom solen aldrig går ner helt i Arktis vid den tiden på året, medan basens ljus syns till höger samt Vintergatan och svaga meteorer på himlen. Isberget uppskattades vara i storlek med ett lägenhetshus sett till den tiondel av massan som befinner sig ovanför vattenytan."
+  },
+  "terms": [
+    {
+      "term": "Operation IceBridge",
+      "explanation": "Ett flygburet uppdrag som startats av NASA för att studera polaris."
+    },
+    {
+      "term": "Thule Air Base",
+      "explanation": "En militärbas på Grönland dit forskarna anlände i mars 2015."
+    },
+    {
+      "term": "Vintergatan",
+      "explanation": "Vår galax som är synlig högst upp till vänster på natthimlen i bilden."
+    },
+    {
+      "term": "Goddard Space Flight Center",
+      "explanation": "Ett av NASA:s rymdforskningscenter där bearbetning av data vanligtvis ägde rum."
+    },
+    {
+      "term": "North Star Bay",
+      "explanation": "En vik på Grönland där isberget hade frusit fast i havsisen."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "The picture shows a large and beautiful iceberg stuck in the ice. It is jagged and white, floating in the sea where the water has frozen. The sky glows with colors because the sun never fully sets up north. To the right, you can see lights from buildings at a place called Thule. If you look closely, you can even spot stars and the Milky Way in the sky.",
+      "nyborjare": "The image shows a unique iceberg frozen in place by sea ice in North Star Bay, Greenland. The photograph was taken on March 21, 2015, by support scientist Jeremy Harbeck working for NASA's Operation IceBridge. Because it is spring in the Arctic and the sun never fully sets, sunlight illuminates the left side while lights from Thule Air Base appear on the right. Above, the Milky Way and faint meteors are visible. The iceberg is about the size of an apartment building just for the part above water.",
+      "entusiast": "This photograph was captured on March 21, 2015, by Jeremy Harbeck, a support scientist for NASA's Operation IceBridge mission. It is a composite of four 49-second exposures taken at around 2:30 a.m. local time. Operation IceBridge was an airborne mission to study polar ice, and data processing typically occurred at NASA's Goddard Space Flight Center in Maryland. Due to a mechanical issue that grounded an aircraft, researchers stationed at Thule Air Base hiked 2.4 kilometers across the thick sea ice to reach the berg. The image features sunlight from the left since the sun never fully sets in the Arctic at this time of year, lights from Thule on the right, and the Milky Way along with faint meteors in the sky. The iceberg was noted to be roughly the size of an apartment building considering only the mass protruding above the water."
+    },
+    "terms": [
+      {
+        "term": "Operation IceBridge",
+        "explanation": "An airborne mission by NASA to study polar ice."
+      },
+      {
+        "term": "Thule Air Base",
+        "explanation": "An air base in Greenland where researchers were temporarily grounded in March 2015."
+      },
+      {
+        "term": "Milky Way",
+        "explanation": "Our galaxy visible at the top left of the morning sky in the photograph."
+      },
+      {
+        "term": "Goddard Space Flight Center",
+        "explanation": "A NASA research center where data processing for the mission typically took place."
+      },
+      {
+        "term": "North Star Bay",
+        "explanation": "A bay in Greenland where the unnamed iceberg was frozen in sea ice."
+      }
+    ],
+    "place": "North Star Bay, Greenland"
+  }
+}

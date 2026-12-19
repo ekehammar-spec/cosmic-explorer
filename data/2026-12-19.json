@@ -1,0 +1,139 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-19",
+  "title": "Lonely Galaxy Lost in Space",
+  "title_sv": "Spiralgalaxen NGC 6503",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000710/GSFC_20171208_Archive_e000710~medium.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000710/GSFC_20171208_Archive_e000710~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000710/GSFC_20171208_Archive_e000710~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000710",
+  "credit": "NASA/GSFC",
+  "taken": "2017",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000710",
+  "px": [
+    1280,
+    1070
+  ],
+  "w": 640,
+  "h": 535,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAaACADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAABQYBAgMEB//EACUQAAEEAQMCBwAAAAAAAAAAAAEAAgMEEQUSMSFRBhMiQVJhgf/EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/EABcRAQEBAQAAAAAAAAAAAAAAAAEAETH/2gAMAwEAAhEDEQA/APOgFrFEXnAWkEJe7ACc9A8MmWMWLI2xAZxjqVLkhsu09LkkG7b6RyTwqWo2wHDSD9pu1u/DUhEFbYzb1IHISRZm3vJ7pOUmMd0Cgx0jZZBljSDt+SN6rrba8flM6YGMdkArve2EBrnAY9ihN9xMrskn9WUOyOcpv332ZnPeclxyVwF2SqnlQmzf/9k=",
+  "quiz": [
+    {
+      "q": "Vad är de klarröda områdena i galaxens spiralarmar?",
+      "options": [
+        "Glödande gasmoln där stjärnor föds",
+        "Områden som värms upp av stoftkollisioner",
+        "Gamla och svala röda jättestjärnor"
+      ],
+      "correct": 0,
+      "fact": "De röda stråken består av joniserad vätgas som lyser upp kring unga, heta stjärnor i aktiva stjärnbildningsregioner."
+    },
+    {
+      "q": "Vad kallas de enorma tomrummen mellan universums galaxhopar?",
+      "options": [
+        "Mörka nebulosor",
+        "Kosmiska tomrum",
+        "Intergalaktiska skuggor"
+      ],
+      "correct": 1,
+      "fact": "Universums storskaliga struktur liknar ett kosmiskt nätverk, där galaxer samlas längs trådar runt gigantiska tomrum som kallas kosmiska tomrum eller voids."
+    },
+    {
+      "q": "Hur stor är galaxen NGC 6503 jämfört med Vintergatan?",
+      "options": [
+        "Ungefär dubbelt så stor",
+        "Ungefär lika stor",
+        "Ungefär en tredjedel så stor"
+      ],
+      "correct": 2,
+      "fact": "NGC 6503 har en diameter på cirka 30 000 ljusår, vilket gör den till ungefär en tredjedel så bred som vår egen galax."
+    }
+  ],
+  "levels": {
+    "barn": "Titta på den här vackra spiralen! Det är en galax som heter NGC 6503, full av miljarder glittrande stjärnor. Den snurrar runt i rymden precis som ett hjul av ljus. De blå prickarna är unga stjärnbarn som nyss har tänts. De röda fläckarna är stora, varma gasmoln där ännu fler stjärnor håller på att bakas. De flesta galaxer bor tillsammans i stora familjer, men den här galaxen är ganska ensam. Den svävar alldeles vid kanten av ett enormt och tomt område i rymden.",
+    "nyborjare": "De flesta galaxer i universum samlas i täta grupper eller väldiga galaxhopar, men spiralgalaxen NGC 6503 har en ovanligt enslig tillvaro. Den ligger 18 miljoner ljusår bort i stjärnbilden Draken, precis vid kanten av det Lokala tomrummet. Det är en gigantisk ödemark i rymden som sträcker sig över minst 150 miljoner ljusår och nästan helt saknar stjärnor och galaxer. Den här detaljerade bilden sattes samman 2013 med hjälp av rymdteleskopet Hubble. Den visar galaxens vindlande spiralarmar där lysande blå stjärnhopar blandas med röda vätgasmoln och mörka band av kosmiskt stoft. Trots sin ensamhet myllrar NGC 6503 av liv och nybildade stjärnor.",
+    "entusiast": "Spiralgalaxen NGC 6503 ligger ungefär 18 miljoner ljusår från jorden i stjärnbilden Draken och klassificeras morfologiskt som SA(s)cd. Med en spännvidd på cirka 30 000 ljusår är den ungefär en tredjedel så stor som Vintergatan. Denna färgprakt fångades av rymdteleskopet Hubble med instrumenten ACS år 2003 och WFC3 år 2013. Galaxen har väckt stort intresse tack vare sin dynamiska isolering: den ligger precis vid randen av det Lokala tomrummet, ett kosmiskt tomrum med en utsträckning på över 150 miljoner ljusår. Observationer visar distinkta H II-regioner som lyser rött längs spiralarmarna, sammanvävda med unga populationer av massiva, blå stjärnor och skymmande stoftstråk. Kärnområdet uppvisar egenskaper typiska för en övergång mellan LINER och H II, vilket tyder på en lugn ackretion till dess centrala supermassiva svarta hål."
+  },
+  "terms": [
+    {
+      "term": "spiralgalax",
+      "explanation": "En skivformad galax med roterande spiralarmar fyllda av stjärnor, gas och stoft."
+    },
+    {
+      "term": "ljusår",
+      "explanation": "Den sträcka som ljuset färdas i vakuum under ett helt år, cirka 9,46 biljoner kilometer."
+    },
+    {
+      "term": "galaxhop",
+      "explanation": "En storskalig samling av tiotals till tusentals galaxer som binds samman av gravitation."
+    },
+    {
+      "term": "kosmiskt tomrum",
+      "explanation": "Ett enormt utrymme mellan galaxfilament i universum som innehåller ytterst få eller inga galaxer."
+    },
+    {
+      "term": "H II-region",
+      "explanation": "Ett lysande moln av joniserad vätgas där nya och massiva stjärnor nyligen har bildats."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at this shining spiral in deep space! It is a galaxy named NGC 6503, packed with billions of twinkling stars. It spins around like a cosmic Catherine wheel. The blue dots are hot young stars that have just sparked to life. The red patches are big, warm clouds of gas where baby stars are still growing. Most galaxies live close to lots of galactic friends, but this one is drifting alone right on the edge of a giant, empty desert in space.",
+      "nyborjare": "Most galaxies in the universe congregate in groups or massive clusters, but the spiral galaxy NGC 6503 leads an unusually isolated life. Located 18 million light-years away in the constellation Draco, it sits right at the border of the Local Void. This void is a colossal expanse spanning at least 150 million light-years that seems devoid of stars and galaxies. Captured in remarkable detail by the Hubble Space Telescope in 2013, the image reveals sprawling spiral arms teeming with starbirth. Bright blue clusters of young stars mingle with glowing red hydrogen clouds, all crisscrossed by winding lanes of dark cosmic dust.",
+      "entusiast": "Located approximately 18 million light-years away in the constellation Draco, NGC 6503 is a dwarf spiral galaxy classified morphologically as SA(s)cd. Spanning roughly 30,000 light-years across, it is about one-third the size of the Milky Way. This Hubble Space Telescope view combines ACS data from 2003 with WFC3 exposures from 2013. The system is astrophysically notable for its solitary environment along the boundary of the Local Void, a cosmic void extending over 150 million light-years. High-resolution imagery traces vivid H II regions glowing in red along the arms, interleaved with young blue stellar populations and filamentary dust lanes. Nuclear spectroscopy indicates a LINER/H II transition nucleus, suggesting low-level accretion onto its central black hole."
+    },
+    "terms": [
+      {
+        "term": "spiral galaxy",
+        "explanation": "A disc-shaped galaxy featuring rotating spiral arms composed of interstellar gas, dust, and stars."
+      },
+      {
+        "term": "light-year",
+        "explanation": "The distance light travels through vacuum in one Earth year, roughly 9.46 trillion kilometers."
+      },
+      {
+        "term": "cosmic void",
+        "explanation": "A vast, underdense region of space situated between galactic filaments containing almost no galaxies."
+      },
+      {
+        "term": "H II region",
+        "explanation": "An interstellar cloud of ionized atomic hydrogen illuminated by the radiation of hot, young stars."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What are the bright red patches in the galaxy's spiral arms?",
+        "options": [
+          "Glowing gas clouds where stars are born",
+          "Regions heated up by dust collisions",
+          "Aging and cooling red giant stars"
+        ],
+        "correct": 0,
+        "fact": "The red patches are ionized hydrogen clouds energized by ultraviolet light from massive newly formed stars."
+      },
+      {
+        "q": "What do astronomers call the vast expanses between galaxy clusters?",
+        "options": [
+          "Dark nebulae",
+          "Cosmic voids",
+          "Intergalactic shadows"
+        ],
+        "correct": 1,
+        "fact": "Cosmic voids are enormous stretches of space within the cosmic web containing very few or no galaxies."
+      },
+      {
+        "q": "How large is NGC 6503 compared to the Milky Way?",
+        "options": [
+          "About twice as large",
+          "Roughly the same size",
+          "About one-third of the size"
+        ],
+        "correct": 2,
+        "fact": "Spanning roughly 30,000 light-years across, NGC 6503 is about one-third the diameter of our Milky Way."
+      }
+    ]
+  }
+}
