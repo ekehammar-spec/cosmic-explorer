@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19T15:08:31.855Z",
+ "updated": "2026-12-20T04:58:06.756Z",
  "source": "NASA EONET",
  "events": [
-  {
-   "kind": "storm",
-   "date": "2026-12-16T18:00:00Z",
-   "title_sv": "Tropiska stormen Yani",
-   "title_en": "Tropical Storm Yani",
-   "where_sv": "Södra Stilla havet",
-   "where_en": "Southern Pacific",
-   "value_sv": "vindar på 65 km/h",
-   "value_en": "winds of 65 km/h"
-  },
   {
    "kind": "volcano",
    "date": "2026-12-08T00:00:00Z",
@@ -34,9 +24,9 @@
   },
   {
    "kind": "ice",
-   "date": "2026-12-11T00:00:00Z",
-   "title_sv": "Isberget B52",
-   "title_en": "Iceberg B52",
+   "date": "2026-12-18T00:00:00Z",
+   "title_sv": "Isberget D35",
+   "title_en": "Iceberg D35",
    "where_sv": "Södra ishavet, vid Antarktis",
    "where_en": "Southern Ocean, near Antarctica",
    "value_sv": "",

@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-20",
+  "title": "Hubble Sees Galaxies Spiraling around Leo",
+  "title_sv": "Stavspiralgalaxen NGC 3455 i Lejonet",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001151/GSFC_20171208_Archive_e001151~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001151/GSFC_20171208_Archive_e001151~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001151/GSFC_20171208_Archive_e001151~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001151",
+  "credit": "NASA/GSFC",
+  "taken": "2017",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e001151",
+  "px": [
+    1280,
+    930
+  ],
+  "w": 640,
+  "h": 465,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAXACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEFBAb/xAAgEAABBAICAwEAAAAAAAAAAAABAAIDEQQFIUESMVFh/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABURAQEAAAAAAAAAAAAAAAAAAAAx/9oADAMBAAIRAxEAPwDg8uaKeRroYGwNDAC1pJsgcnn6s9JgWVV1Wmm2MoZH77/EhUvw4SrlW9tpjrWgFwJJqrtR3j5175QKI0Se+lTwdtkYDC2J3jfN0hCDNmbCbKf5SOLnfSsSEIP/2Q==",
+  "quiz": [
+    {
+      "q": "Hur stor andel av alla spiralgalaxer har en central stav?",
+      "options": [
+        "Cirka en tiondel",
+        "Cirka två tredjedelar",
+        "Nästan alla"
+      ],
+      "correct": 1,
+      "fact": "Ungefär två tredjedelar av alla kända spiralgalaxer har en central stav av stjärnor rakt genom mitten, precis som vår egen Vintergata."
+    },
+    {
+      "q": "Vad kallas systemet som klassificerar galaxer efter deras form?",
+      "options": [
+        "Hubbleserien",
+        "Messierkatalogen",
+        "Hertzsprung-Russell-diagrammet"
+      ],
+      "correct": 0,
+      "fact": "Astronomen Edwin Hubble skapade Hubbleserien, ett klassificeringssystem som delar in galaxer i elliptiska galaxer, spiraler och stavspiraler."
+    },
+    {
+      "q": "Vad kallas de stjärnfyllda banden som ringlar ut från mitten?",
+      "options": [
+        "Ackretionsskivor",
+        "Stoftpelare",
+        "Spiralarmar"
+      ],
+      "correct": 2,
+      "fact": "Spiralarmar är enorma områden av gas, stoft och unga stjärnor som breder ut sig i en snurrande skiva runt galaxkärnan."
+    }
+  ],
+  "levels": {
+    "barn": "Här ser du en galax som heter NGC 3455. Den snurrar som ett gigantiskt tomtebloss långt ute i rymden. Galaxen består av miljarder stjärnor, planeter och glödande gasmoln.\n\nFrån mitten ringlar vackra spiralarmar utåt i mörkret. Genom mitten av galaxen går det som en rak stång av stjärnor, ungefär som ett handtag på en vindsnurra. Det tar ljuset 65 miljoner år att resa från denna fantastiska stjärnstad ända fram till oss på jorden.",
+    "nyborjare": "Denna bild från rymdteleskopet Hubble offentliggjordes 2014 och visar galaxen NGC 3455 på 65 miljoner ljusårs avstånd i stjärnbilden Lejonet. Det är en stavspiralgalax, vilket betyder att en avlång stav av stjärnor skär rakt genom galaxens lysande mitt.\n\nAstronomer använder ett system som kallas Hubbleserien för att ordna galaxer efter form. Cirka två tredjedelar av alla spiralgalaxer har en sådan stav. Utifrån stavens ändar böjer sig öppna spiralarmar fyllda med heta stjärnor och kosmiskt stoft. Vår egen Vintergata är också en stavspiral, vilket gör galaxer som denna extra spännande att studera.",
+    "entusiast": "Rymdteleskopet Hubbles bild från 2014 fångar den vackra galaxen NGC 3455 med instrumentet Advanced Camera for Surveys. Galaxen ligger cirka 65 miljoner ljusår bort i stjärnbilden Lejonet. I Edwin Hubbles klassificeringssystem Hubbleserien kategoriseras den som en stavspiralgalax av typen SBb.\n\nBeteckningen SBb innebär att galaxen har en framträdande central stavstruktur och medelhårt lindade spiralarmar. Till skillnad från SBa-galaxer med tätt samlade armar och SBc med mycket lösa armar, uppvisar NGC 3455 en balanserad morfologi med synliga stoftstråk och ljusstarka stjärnbildningsregioner i armarna.\n\nNGC 3455 ingår i ett galaxpar tillsammans med grannen NGC 3454, som ligger strax utanför bildfältet. Paret tillhör NGC 3370-gruppen, som i sin tur utgör en del av Leo II-grupperna. Dessa glesa galaxhopar sträcker sig tiotals miljoner ljusår ut mot kanten av den väldiga Jungfruhopen."
+  },
+  "terms": [
+    {
+      "term": "stavspiralgalax",
+      "explanation": "En spiralgalax där en tydlig stavliknande formation av stjärnor korsar kärnan."
+    },
+    {
+      "term": "spiralarmar",
+      "explanation": "Långsträckta, svängda band av stjärnor och gasmoln som sträcker sig ut från galaxens centrum."
+    },
+    {
+      "term": "ljusår",
+      "explanation": "Den sträcka som en ljusstråle färdas genom rymdens vakuum under ett helt år."
+    },
+    {
+      "term": "Hubbleserien",
+      "explanation": "Ett klassificeringssystem som delar in galaxer efter deras visuella form och uppbyggnad."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This is a glittering galaxy called NGC 3455. It spins like a giant pinwheel out in the dark ocean of space. The galaxy is packed with billions of glowing stars, gas clouds, and planets.\n\nSwirling spiral arms wrap outward from its center. Right across the middle sits a straight bar of stars, almost like a handle on a toy pinwheel. Light from this distant city of stars traveled for 65 million years to reach us here on Earth.",
+      "nyborjare": "Released in 2014 by the Hubble Space Telescope, this image shows NGC 3455, located 65 million light-years away in the constellation Leo. It is classified as a barred spiral galaxy, meaning a straight bar of stars cuts directly across the central bulge.\n\nAstronomers classify galaxy shapes using a framework called the Hubble Sequence. Roughly two thirds of all spirals feature such bars. At the ends of the bar, wide spiral arms sweep outward, peppered with hot newborn stars. Because our Milky Way is also a barred spiral, studying NGC 3455 helps us understand our cosmic home.",
+      "entusiast": "Captured by Hubble's Advanced Camera for Surveys and released in 2014, NGC 3455 resides roughly 65 million light-years away in Leo. Under the Hubble Sequence scheme created by Edwin Hubble, it is classified as an SBb barred spiral galaxy.\n\nThis SBb designation denotes an intermediate winding of its spiral arms between the tightly wound SBa and loosely open SBc variants. Distinct dust lanes and luminous star-forming knots trace its rotating arms as they emerge from the prominent stellar bar.\n\nNGC 3455 forms an interacting pair with its companion NGC 3454, which lies just outside this frame. Together, they are members of the NGC 3370 group within the Leo II groups, situated on the outskirts of the massive Virgo cluster."
+    },
+    "terms": [
+      {
+        "term": "barred spiral galaxy",
+        "explanation": "A spiral galaxy containing a central bar-shaped structure composed of stars spanning its core."
+      },
+      {
+        "term": "spiral arms",
+        "explanation": "Curved regions of stars, gas, and cosmic dust extending outward from a galaxy's center."
+      },
+      {
+        "term": "light-years",
+        "explanation": "The distance that light travels through the vacuum of space in one Earth year."
+      },
+      {
+        "term": "Hubble Sequence",
+        "explanation": "A morphological classification scheme that organizes galaxies based on their visual appearance."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What fraction of all spiral galaxies feature a central bar?",
+        "options": [
+          "About one tenth",
+          "About two thirds",
+          "Almost all"
+        ],
+        "correct": 1,
+        "fact": "Roughly two thirds of all spiral galaxies, including our Milky Way, host a central bar composed of stars slicing across the core."
+      },
+      {
+        "q": "What is the system classifying galaxies by their visual appearance?",
+        "options": [
+          "The Hubble Sequence",
+          "The Messier Catalog",
+          "The Hertzsprung-Russell Diagram"
+        ],
+        "correct": 0,
+        "fact": "Devised by Edwin Hubble, the Hubble Sequence organizes galaxies according to their structural shapes into ellipticals, spirals, and barred spirals."
+      },
+      {
+        "q": "What are the star-filled bands curving outward from the core?",
+        "options": [
+          "Accretion disks",
+          "Pillars of dust",
+          "Spiral arms"
+        ],
+        "correct": 2,
+        "fact": "Spiral arms are sweeping bands of stars, gas, and dust rotating within a galaxy's flattened disk."
+      }
+    ]
+  }
+}

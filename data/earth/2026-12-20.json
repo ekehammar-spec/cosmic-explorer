@@ -1,0 +1,81 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-20",
+  "title": "Activity at Klyuchevskaya Volcano Resumes",
+  "title_sv": "Aktiviteten återupptas vid vulkanen Kljutjevskaja",
+  "place": "Kamtjatka, Ryssland",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001924/GSFC_20171208_Archive_e001924~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001924/GSFC_20171208_Archive_e001924~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001924/GSFC_20171208_Archive_e001924~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001924",
+  "credit": "NASA Earth Observatory image by Jesse Allen & Robert Simmon, using ALI data from the NASA EO-1 team",
+  "source": "NASA Earth Observatory image by Jesse Allen & Robert Simmon, using ALI data from the NASA EO-1 team.",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e001924",
+  "archive": true,
+  "px": [
+    1920,
+    1912
+  ],
+  "w": 640,
+  "h": 637,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQQCA//EACgQAAIBAwIGAAcAAAAAAAAAAAECEQADBCExEhMiQVGRQ2FicXKBwf/EABYBAQEBAAAAAAAAAAAAAAAAAAABA//EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/ADmsdWlZa1B3rsbiqxJme01tCLmijU+60EvLU9zWkxS30r3JpMYtvFQXMrpc7W51/fio8nKUkAAKPlRBjc17/AsAASXYwqjyTTeFk4+HaPJ4r14/GYQB+I/pqLKtAKwZYmDvUuNe4GIYgidKDtmZji4zEknczv7oq5mNceSftSGbw3YIg+Zow46hpkAehQf/2Q==",
+  "levels": {
+    "barn": "Bilden visar ett snötäckt berg fotograferat uppifrån rymden. Från bergets topp stiger ett mörkt och grått moln ut över det vita landskapet. Det är vulkanen Kljutjevskaja som vaknade till liv igen i slutet av år 2010 efter en kort vila. Det grå molnet består av aska, ånga och gaser som sprutade rakt upp i luften. En bit bort syns också ett litet vitt moln från grannvulkanen Bezymiannyj. Vulkaner kan vila en stund för att sedan plötsligt börja pysa igen.",
+    "nyborjare": "Satellitbilden visar vulkanen Kljutjevskaja på Kamtjatkahalvön i Ryssland den 4 december 2010. Efter en viloperiod på mindre än en månad återupptogs utbrotten i slutet av november samma år. På bilden syns en mörk plym av vulkanisk aska, vattenånga och gaser som strömmar ut från toppen och breder ut sig över snön. Enligt Global Volcanism Program nådde askpelare upp till 7,9 kilometer över havet mellan den 25 och 29 november. Forskare rapporterade även strombolisk aktivitet, vilket innebär måttliga och rytmiska explosioner av glödande lava. I närheten syns dessutom en betydligt mindre pelare av ånga och aska från grannen Bezymiannyj.",
+    "entusiast": "Denna bild i naturliga färger togs den 4 december 2010 av instrumentet Advanced Land Imager (ALI) ombord på satelliten Earth Observing-1 (EO-1). Den visar stratovulkanen Kljutjevskaja på Kamtjatka sedan aktiviteten åter tagit fart i slutet av november 2010 efter knappt en månads uppehåll. Sensorn fångar reflekterat solljus och visar tydligt kontrasten mellan en mörk askplym och det snötäckta landskapet. Enligt Global Volcanism Program nådde askpelare höjder på upp till 7,9 kilometer över havet under perioden 25 till 29 november. Övervakningsgruppen Kamchatka Volcanic Eruption Response Team (KVERT) noterade seismisk aktivitet något över bakgrundsnivån den 26 och 27 november och observerade strombolisk aktivitet den 1 och 2 december. Plymen på bilden består av finfördelad aska, vattenånga och vulkaniska gaser som förs bort med vindarna. I samma bild syns även en mindre plym från grannvulkanen Bezymiannyj. Satellitmätningar som dessa ger forskare viktig kunskap om partikelspridning i atmosfären och bidrar till flygsäkerheten runt norra Stilla havet."
+  },
+  "terms": [
+    {
+      "term": "Kljutjevskaja",
+      "explanation": "En mycket aktiv stratovulkan belägen på halvön Kamtjatka i östra Ryssland."
+    },
+    {
+      "term": "Askplym",
+      "explanation": "Ett moln av aska och vulkaniska gaser som stiger upp i atmosfären vid ett utbrott."
+    },
+    {
+      "term": "Strombolisk aktivitet",
+      "explanation": "Vulkanisk aktivitet med regelbundna, måttliga explosioner av gas och glödande lavafragment."
+    },
+    {
+      "term": "Advanced Land Imager",
+      "explanation": "Ett satellitburet multispektralt optiskt instrument utvecklat av NASA för jordobservation."
+    },
+    {
+      "term": "KVERT",
+      "explanation": "En rysk forskningsgrupp som övervakar vulkanisk och seismisk aktivitet på Kamtjatkahalvön."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This picture shows a snow-covered mountain viewed from space. A dark, gray cloud rises from the peak and drifts across the bright white ground. It shows Klyuchevskaya Volcano, which started erupting again in late 2010. The dark stream is made of ash, steam, and gases escaping high into the air. Nearby, you can also spot a much smaller white puff coming from a neighboring peak named Bezymianny. Volcanoes can rest quietly for weeks before waking up again.",
+      "nyborjare": "This satellite image captures Klyuchevskaya Volcano on Russia's Kamchatka Peninsula on December 4, 2010. Following a pause of less than a month, volcanic activity resumed in late November. The natural-color view shows a dark plume of ash, steam, and volcanic gases streaming away from the snowy summit. The Global Volcanism Program recorded ash plumes reaching up to 7.9 kilometers above sea level between November 25 and 29. Regional scientists also observed strombolian activity, which describes mild, rhythmic bursts of lava and expanding gases. Right nearby, a much smaller plume is visible above neighboring Bezymianny Volcano.",
+      "entusiast": "Acquired on December 4, 2010, this natural-color scene was captured by the Advanced Land Imager (ALI) aboard NASA's Earth Observing-1 (EO-1) satellite. It documents revived activity at Klyuchevskaya Volcano after less than a month of dormancy. Using visible and near-infrared bands, the sensor readily differentiates the dark, ash-laden plume from surrounding snow and clouds. The Global Volcanism Program noted that multiple ash plumes climbed up to 7.9 kilometers above sea level between November 25 and 29. The Kamchatka Volcanic Eruption Response Team (KVERT) detected seismicity slightly above background levels on November 26 and 27, followed by observations of strombolian activity on December 1 and 2. The main plume consists of fragmented rock, water vapor, and volcanic gases drifting downwind. A much smaller emission column is also apparent above neighboring Bezymianny Volcano. Spaceborne observations like these supply vital data on atmospheric aerosol distribution and support civil aviation safety along busy North Pacific flight routes."
+    },
+    "terms": [
+      {
+        "term": "Klyuchevskaya Volcano",
+        "explanation": "A steep and active stratovolcano situated on Russia's Kamchatka Peninsula."
+      },
+      {
+        "term": "Ash plume",
+        "explanation": "A column of pulverized rock, glass, and volcanic gases expelled during an explosive eruption."
+      },
+      {
+        "term": "Strombolian activity",
+        "explanation": "A style of volcanic eruption marked by discrete, relatively mild explosions of incandescent lava."
+      },
+      {
+        "term": "Advanced Land Imager",
+        "explanation": "A multispectral imaging instrument flown on NASA's EO-1 satellite to test Earth-observing technologies."
+      },
+      {
+        "term": "KVERT",
+        "explanation": "The Kamchatka Volcanic Eruption Response Team, which monitors volcanic hazards for aviation safety."
+      }
+    ],
+    "place": "Kamchatka, Russia"
+  }
+}
