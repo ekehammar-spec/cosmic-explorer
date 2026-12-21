@@ -1,0 +1,81 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-21",
+  "title": "Salt Lake City, Utah 2002",
+  "title_sv": "Salt Lake City inför vinter-OS 2002",
+  "place": "Utah, USA",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001241/GSFC_20171208_Archive_e001241~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001241/GSFC_20171208_Archive_e001241~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001241/GSFC_20171208_Archive_e001241~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001241",
+  "credit": "NASA Earth Observatory",
+  "source": "Credit: NASA Earth Observatory",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e001241",
+  "archive": true,
+  "px": [
+    957,
+    1920
+  ],
+  "w": 319,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgQB/8QAJhAAAgECBQQDAQEAAAAAAAAAAQIDBAUAERITMSEiQWFRcYFCUv/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAXEQEBAQEAAAAAAAAAAAAAAAABEQAC/9oADAMBAAIRAxEAPwBBcHkWOmmhkyjUai47ic/Q5xQi7rFiO0gFGB5+h484GWkXBqs01tmE9iXKQbgB21YZ6AedQ6jCanqpEjGtDtof65BxUabKk0tlsbWOhkomfXPMC7uB2E/AHr5xPNFI7bClshn0HA+/X7jb5dNmtmaSQhUyZcm5XyB7wXqbrUVjrOQoiVs9OfRyP9fmFegJjFbv/9k=",
+  "levels": {
+    "barn": "På bilden ser du stora, snötäckta berg som lyser vita mot det mörkare landskapet. Till vänster syns det mörka vattnet i Stora Saltsjön, och mellan bergen och sjön breder städer ut sig som grå och bruna fält. Satellitbilden togs i februari 2001 över norra Utah i USA, ett år innan de olympiska vinterspelen hölls där år 2002. Uppe i de snöiga bergen och nere i städerna tävlade idrottare från hela världen på snö och is.",
+    "nyborjare": "Denna bild togs den 8 februari 2001 och visar norra och centrala Utah i simulerade naturliga färger, vilket innebär att mätdata har anpassats för att efterlikna hur landskapet ser ut för det mänskliga ögat. I öster reser sig den snötäckta bergskedjan Wasatch Mountains som ett brett, vitt band. Väster om bergen breder städerna Ogden, Salt Lake City och Provo ut sig i dalgångarna intill den mörka Stora Saltsjön. Området förberedde sig vid fototillfället för de olympiska vinterspelen 2002, där tävlingarna arrangerades både i städerna och på bergens pister. Bilden togs med satellitinstrumentet ASTER ombord på NASA:s satellit Terra.",
+    "entusiast": "Den 8 februari 2001 registrerade instrumentet ASTER ombord på NASA:s satellit Terra denna vy över norra Utah inför vinter-OS 2002. Området sträcker sig från Ogden i norr till Provo i söder och visar de snötäckta Wasatchbergen och östra delen av Stora Saltsjön. ASTER, som byggdes av Japans ministerium för ekonomi, handel och industri och drivs i samarbete med NASA, är det enda högupplösta bildinstrumentet på Terra. Med fjorton spektralband från det synliga området till termiskt infrarött och en spatial upplösning mellan 15 och 90 meter kartlägger instrumentet jordytans dynamiska processer. Terra ingår i NASA:s program Earth Science Enterprise, som studerar jordens landmassor, hav, atmosfär, kryosfär och biosfär som ett integrerat system. Forskare använder ASTER:s mätningar för att följa glaciärers rörelser, kartlägga vulkanisk aktivitet, analysera molns fysikaliska egenskaper, övervaka vattenstress i grödor och mäta markens yttemperaturer."
+  },
+  "terms": [
+    {
+      "term": "ASTER",
+      "explanation": "Ett japanskt satellitinstrument på NASA:s Terra som observerar jorden i fjorton spektralband från synligt till termiskt infrarött ljus."
+    },
+    {
+      "term": "Terra",
+      "explanation": "En satellit uppskjuten av NASA år 1999 för att undersöka jordens miljö och klimatsystem som en integrerad helhet."
+    },
+    {
+      "term": "spatial upplösning",
+      "explanation": "Ett mått på hur små detaljer på marken en kamerasensor kan särskilja, angivet i meter per bildpunkt."
+    },
+    {
+      "term": "termiskt infrarött",
+      "explanation": "Våglängder av osynligt ljus som motsvarar värmestrålning och används för att mäta temperaturer på jordytan."
+    },
+    {
+      "term": "Earth Science Enterprise",
+      "explanation": "Ett långsiktigt forskningsprogram inom NASA med syfte att studera jordens mark, hav, atmosfär och is som ett system."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "In this picture, you can see tall mountains covered in bright white snow. To the left lies the dark water of the Great Salt Lake, and next to it are cities shown in gray and brown shades. A satellite took this image in February 2001 over Utah in the United States, right before the 2002 Winter Olympic Games. The snowy mountain slopes were the places where athletes from all over the world gathered to race on snow and ice.",
+      "nyborjare": "This simulated natural color image was captured on February 8, 2001, showing north-central Utah ahead of the 2002 Winter Olympic Games. Simulated natural color means satellite measurements were processed to resemble what human eyes would see from orbit. Stretching from Ogden in the north to Provo in the south, the view features the snow-covered Wasatch Mountains alongside the Great Salt Lake. The Olympic venues were located within the urban valleys and on the neighboring mountain slopes. The scene was acquired by the ASTER sensor aboard NASA's Terra satellite.",
+      "entusiast": "Acquired on February 8, 2001, by the ASTER instrument on NASA's Terra satellite, this simulated natural color view covers north-central Utah before the 2002 Winter Olympics. The scene spans from Ogden south to Provo, featuring the snow-capped Wasatch Mountains and the eastern Great Salt Lake. ASTER is the sole high-resolution imaging sensor on Terra, developed by Japan's Ministry of Economy, Trade and Industry and managed jointly with NASA. Featuring fourteen spectral bands from visible to thermal infrared wavelengths and spatial resolutions of 15 to 90 meters, ASTER monitors dynamic terrestrial changes. Terra forms part of NASA's Earth Science Enterprise, which investigates Earth's land, oceans, atmosphere, ice, and life as an integrated system. Data from ASTER enables scientists to observe glacier fluctuations, study volcanic activity, evaluate crop stress, examine cloud properties, and map surface temperature variations."
+    },
+    "terms": [
+      {
+        "term": "ASTER",
+        "explanation": "A Japanese imaging instrument aboard NASA's Terra satellite featuring fourteen spectral bands from visible to thermal infrared wavelengths."
+      },
+      {
+        "term": "Terra",
+        "explanation": "A NASA Earth-observing satellite launched in 1999 to study interactions between Earth's land, oceans, atmosphere, and ice."
+      },
+      {
+        "term": "Spatial resolution",
+        "explanation": "A measurement describing the smallest physical detail on the ground that a satellite sensor can distinguish."
+      },
+      {
+        "term": "Thermal infrared",
+        "explanation": "Electromagnetic radiation corresponding to heat emissions, used by satellite sensors to map surface temperature."
+      },
+      {
+        "term": "Earth Science Enterprise",
+        "explanation": "A long-term NASA research initiative designed to study Earth's environmental processes as an interconnected system."
+      }
+    ],
+    "place": "Utah, United States"
+  }
+}

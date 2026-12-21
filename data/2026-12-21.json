@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-21",
+  "title": "Neptune Rings and 1989N2",
+  "title_sv": "Neptunus ringar och månen 1989N2",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA00053/PIA00053~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA00053/PIA00053~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA00053/PIA00053~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA00053",
+  "credit": "NASA/JPL",
+  "taken": "1996",
+  "src": "library",
+  "id": "PIA00053",
+  "px": [
+    785,
+    1000
+  ],
+  "w": 502,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgABkDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABAYAAwUH/8QAJRAAAQQBAQgDAAAAAAAAAAAAAQACAwQRBQYVITVBUXKRMVSB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOcxRPmkbHG0ue44AHVFHSbwGTWeB+KaPzWt5pzxkcQECLYrTVXBs8ZY4jIB7KlbG0js3Yx1EfH2VjoDdH5rW806JBilfDI2SNxa9pyCOiK3tf8AtSIDNpWht6Mj5dHx9lYytsWZrTg6eR0jgMAnsqkH/9k=",
+  "quiz": [
+    {
+      "q": "Vad är ringarna kring jätteplaneter som Neptunus huvudsakligen gjorda av?",
+      "options": [
+        "Glödande gas och plasma",
+        "Partiklar av is och stoft",
+        "Fast sammanhängande metall"
+      ],
+      "correct": 1,
+      "fact": "Planeternas ringsystem består av oräkneliga små bitar av is, sten och stoft som kretsar i samma plan."
+    },
+    {
+      "q": "Vilken rymdsond fotograferade Neptunus och dess ringar på nära håll 1989?",
+      "options": [
+        "Cassini",
+        "Voyager 2",
+        "New Horizons"
+      ],
+      "correct": 1,
+      "fact": "Voyager 2 är hittills den enda rymdsond som har flugit förbi och fotograferat iskalla Neptunus."
+    },
+    {
+      "q": "Varför ser Neptunus yttersta ring klumpig ut istället för helt jämn?",
+      "options": [
+        "Solen smälter bort materialet periodiskt",
+        "Små herderymdstenar samlar stoftet ojämnt",
+        "Månars gravitation håller kvar material i bågar"
+      ],
+      "correct": 2,
+      "fact": "Månars gravitationella påverkan samlar partiklarna så att de bildar täta ringbågar istället för ett jämnt band."
+    }
+  ],
+  "levels": {
+    "barn": "Visste du att även den blå planeten Neptunus har ringar, precis som Saturnus? Här syns de som tunna, lysande ränder i mörkret. Ringarna består av massor av småbitar av is och mörkt stoft. På bilden kan du också se ett vitt streck högst uppe till höger. Det är en liten måne som rusar fram så snabbt att den blev suddig på fotot, som när någon springer förbi kameran!",
+    "nyborjare": "Saturnus är mest känd för sina ringar, men även den avlägsna isjätten Neptunus har ett eget ringsystem. Det här fotografiet togs av rymdsonden Voyager 2 år 1989 från ett avstånd på två miljoner kilometer. Neptunus ringar är mycket mörkare och svagare än Saturnus isiga prakt, vilket gör dem svåra att upptäcka från jorden.\n\nI bildens nedre del syns ringbågar, där stoft och ispartiklar klumpat ihop sig i täta ansamlingar i stället för att fördelas jämnt runt planeten. Uppe till höger syns ett utdraget ljusstreck. Det är månen Despina, som under fotograferingen hade den tillfälliga beteckningen 1989N2. Månen rörde sig snabbt i sin bana under den långa exponeringstiden och bildade därför ett streck.",
+    "entusiast": "Under sin historiska förbiflygning i augusti 1989 tog Voyager 2 denna vidvinkelbild av Neptunus svaga ringsystem. Från jorden hade ockultationer antytt att ringarna inte var sammanhängande utan bestod av isolerade bågar. Denna bild bekräftade förekomsten av dessa täta ringbågar i den yttre Adamsringen, samtidigt som känsligare exponeringar visade att material faktiskt sträcker sig runt hela banan.\n\nDynamiken bakom ringbågarna styrs av gravitationsresonanser med inre herdemånar. Uppe till höger i bild syns månen Despina (som då bar beteckningen 1989N2), utsträckt till ett streck på grund av banrörelsen under exponeringen. Varje distinkt stoftring ligger precis utanför omloppsbanan för en nyupptäckt herdemåne. För att göra de ytterst ljussvaga strukturerna synliga krävdes lång exponeringstid och kraftig bildbehandling, vilket har gett upphov till de mörka artefakterna kring månen och bakgrundsstjärnorna."
+  },
+  "terms": [
+    {
+      "term": "ringbågar",
+      "explanation": "Täta sektioner i en planetring där partiklar har klumpats ihop och inte fördelats jämnt."
+    },
+    {
+      "term": "ockultationer",
+      "explanation": "Händelser där en himlakropp passerar framför en stjärna och tillfälligt skymmer dess ljus."
+    },
+    {
+      "term": "Adamsringen",
+      "explanation": "Neptunus yttersta och mest framträdande ring där flera täta stoftbågar finns."
+    },
+    {
+      "term": "herdemånar",
+      "explanation": "Små månar vars gravitation håller ordning på och formar planetariska ringsystem."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Did you know that Neptune has rings just like Saturn? Here you can see them as thin, faint curves glowing in the dark. The rings are made of tiny bits of ice and dark dust. Near the top right, there is a bright white streak. That is a tiny moon moving so fast across the camera view that it looks blurred, just like someone running past a snapshot!",
+      "nyborjare": "Saturn is famous for its bright rings, but the distant ice giant Neptune also possesses a delicate ring system. This image was captured by the Voyager 2 spacecraft in 1989 from a distance of two million kilometers. Neptune's rings are far fainter and darker than Saturn's, which makes them nearly invisible from Earth.\n\nIn the lower section, distinct ring arcs can be seen where dust and ice are clumped into dense clusters rather than spread out evenly. In the upper right corner, an elongated streak of light marks the moon Despina, temporarily designated 1989N2 at the time. The moon's rapid orbital motion during the long exposure caused it to appear smeared.",
+      "entusiast": "During its historic flyby in August 1989, Voyager 2 obtained this wide-angle view of Neptune's tenuous ring system. Prior ground-based stellar occultations had suggested that the rings were fragmented into discontinuous arcs. This image confirmed the presence of prominent ring arcs embedded within the outer Adams ring, while also revealing fainter, continuous dust sheets encircling the planet.\n\nThe confinement of these clumps is governed by resonant gravitational interactions with inner shepherd moons. Near the top right, the moon Despina (initially known as 1989N2) appears streaked by orbital motion during the exposure. Each ring boundary sits just outside the orbit of an inner satellite. Extensive image processing was required to bring out the faint material, producing noticeable dark artifacts around bright stars and the moon."
+    },
+    "terms": [
+      {
+        "term": "ring arcs",
+        "explanation": "Denser segments of a planetary ring where dust particles remain clustered together."
+      },
+      {
+        "term": "occultations",
+        "explanation": "Astronomical events where a foreground celestial body passes in front of a distant star."
+      },
+      {
+        "term": "Adams ring",
+        "explanation": "The outermost and best-known main ring of Neptune containing distinct dense clumps."
+      },
+      {
+        "term": "shepherd moons",
+        "explanation": "Small moons whose gravitational influence confines and shapes the edges of planetary rings."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What are planetary rings around gas giants mainly composed of?",
+        "options": [
+          "Glowing gas and plasma",
+          "Particles of ice and dust",
+          "Solid continuous sheets of metal"
+        ],
+        "correct": 1,
+        "fact": "Planetary ring systems consist of countless individual pieces of water ice, rock, and dust."
+      },
+      {
+        "q": "Which spacecraft captured close-up images of Neptune's rings in 1989?",
+        "options": [
+          "Cassini",
+          "Voyager 2",
+          "New Horizons"
+        ],
+        "correct": 1,
+        "fact": "Voyager 2 remains the only spacecraft to have visited and photographed Neptune up close."
+      },
+      {
+        "q": "Why does Neptune's outermost ring appear clumpy rather than smooth?",
+        "options": [
+          "Sunlight periodically evaporates ring material",
+          "Tiny shepherd asteroids gather dust randomly",
+          "Gravitational forces from moons trap material"
+        ],
+        "correct": 2,
+        "fact": "Gravitational interactions with nearby moons herd particles into dense ring arcs rather than a uniform sheet."
+      }
+    ]
+  }
+}
