@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-22",
+  "title": "Jupiter Great Red Spot",
+  "title_sv": "Jupiters stora röda fläck",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA00296/PIA00296~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA00296/PIA00296~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA00296/PIA00296~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA00296",
+  "credit": "NASA/JPL",
+  "taken": "1997",
+  "src": "library",
+  "id": "PIA00296",
+  "px": [
+    1024,
+    2048
+  ],
+  "w": 320,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAwUGBP/EACUQAAIBBAEDBAMAAAAAAAAAAAECAwAEBREhBhJxExQiMVGh8P/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGREAAgMBAAAAAAAAAAAAAAAAABEBAhIi/9oADAMBAAIRAxEAPwCCx2Lu8o7pZxeoyAFh3Aa35rRc4DI2kUkk8KqsY2x71Ov3TfoaRkmvQvHdGuz+OaN1beBbNYFPylbnwP4VOukXnnQ27I7WyiMUaIXiTbKoBPA+6hcrdm8vWcHaL8V8UzyPUXuceltAjoQgRmJH0Brip+itVLG13CP/2Q==",
+  "quiz": [
+    {
+      "q": "Vad är Stora röda fläcken på Jupiter?",
+      "options": [
+        "En gigantisk storm i atmosfären",
+        "En aktiv vulkan på ytan",
+        "En krater efter ett kometnedslag"
+      ],
+      "correct": 0,
+      "fact": "Stora röda fläcken är ett enormt högtryckssystem som har rasat i Jupiters atmosfär under flera sekel."
+    },
+    {
+      "q": "Hur stor är stormen jämfört med jorden?",
+      "options": [
+        "Mindre än vår egen måne",
+        "Tillräckligt stor för att rymma jorden",
+        "Flera gånger större än hela solen"
+      ],
+      "correct": 1,
+      "fact": "Trots att stormen sakta har krympt med tiden är den fortfarande bred nog att svälja hela vår planet."
+    },
+    {
+      "q": "Vilket grundämne dominerar planeten Jupiters tjocka atmosfär?",
+      "options": [
+        "Kväve likt jordens atmosfär",
+        "Koldioxid från forntida vulkaner",
+        "Väte tillsammans med helium"
+      ],
+      "correct": 2,
+      "fact": "Jupiter är en gasjätte som till allra största del består av väte och helium."
+    }
+  ],
+  "levels": {
+    "barn": "Den här jättelika virveln kallas Stora röda fläcken. Det är inte en målad fläck, utan en enorm storm på planeten Jupiter! Tänk dig en gigantisk orkan som aldrig slutar blåsa. Den snurrar runt ungefär som vattnet när du drar ur proppen i ett badkar, men stormen är så ofantligt stor att hela vår planet jorden skulle få plats inuti den. Människor har tittat på den genom teleskop i hundratals år och den snurrar fortfarande för fullt.",
+    "nyborjare": "Stora röda fläcken på Jupiter är solsystemets mest berömda storm. Denna närbild sattes ihop 1996 med bilder från rymdsonden Galileo när den utforskade planeten. Jupiter är en gasjätte utan fast markyta, vilket gör att stormar kan rasa i hundratals år utan att bromsas av berg eller kontinenter. Fläcken fungerar som ett mäktigt högtryckssystem och klassas meteorologiskt som en anticyklon. Den roterar moturs på planetens södra halvklot med vindar som i stormens kanter överstiger 400 kilometer i timmen. Astronomer har följt stormen i mer än 300 år, och även om den krympt är den fortfarande större än hela jorden.",
+    "entusiast": "Denna mosaik från rymdsonden Galileo togs den 26 juni 1996 och visar Stora röda fläckens komplexa virvlar i detalj. Stormen är en anticyklon belägen på 22 grader sydlig latitud i Jupiters atmosfär. Eftersom en gasjätte saknar en fast skorpa som skapar friktion kan vädersystem överleva i sekel, underblåsta av inre värme och atmosfärisk konvektion. Runt virveln löper en kraftig jetström i östlig riktning i norr och en motriktad ström i söder, vilket skapar en enorm skjuvning som driver stormens rotation moturs med en period på cirka sex dygn. Den distinkta rödbruna färgen tros uppstå genom fotokemi, där ultraviolett solljus bryter ned ammoniumhydrosulfid eller fosfin på hög höjd. Trots kontinuerliga observationer sedan 1800-talet visar nutida data att stormen gradvis minskar i diameter."
+  },
+  "terms": [
+    {
+      "term": "anticyklon",
+      "explanation": "Ett roterande högtryckssystem i en atmosfär där vindarna blåser runt ett område med maximalt tryck."
+    },
+    {
+      "term": "gasjätte",
+      "explanation": "En stor planet som huvudsakligen består av väte och helium och saknar en fast yta."
+    },
+    {
+      "term": "högtryckssystem",
+      "explanation": "Ett område i en atmosfär där lufttrycket är högre än i den omgivande luften."
+    },
+    {
+      "term": "jetström",
+      "explanation": "En kraftig och snabb vindflod som rör sig på hög höjd i en atmosfär."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This giant reddish swirl is called the Great Red Spot. It is not a painted mark, but a colossal storm on the planet Jupiter! Imagine a monster hurricane that never stops blowing. It spins around just like water swirling down a bathtub drain, yet this storm is so huge that our entire planet Earth could easily fit inside it. People have watched it through telescopes for hundreds of years, and it is still spinning today.",
+      "nyborjare": "Jupiter's Great Red Spot is the solar system's most famous storm. This detailed view was assembled in 1996 by the Galileo spacecraft while exploring the giant planet. Jupiter is a gas giant with no solid surface, allowing weather systems to persist for centuries without being slowed down by landmasses. The spot acts as a massive high-pressure system and is classified meteorologically as an anticyclone. It rotates counterclockwise in Jupiter's southern hemisphere, with perimeter winds exceeding 400 kilometers per hour. Astronomers have observed this storm for well over 300 years, and it still remains large enough to swallow Earth.",
+      "entusiast": "This mosaic from the Galileo spacecraft was captured on June 26, 1996, revealing the intricate vortices of the Great Red Spot. Located at 22 degrees south latitude, the storm is a persistent anticyclone in Jupiter's atmosphere. Because a gas giant lacks a solid crust to provide surface friction, vortices can endure for centuries, continually energized by internal heat and convective plumes. A high-speed jet stream bounds the spot to the north flowing eastward, while another jet flows westward along its southern edge, producing shear that sustains its counterclockwise circulation. The signature reddish color likely stems from photolysis of chemical compounds lofted into the upper cloud decks."
+    },
+    "terms": [
+      {
+        "term": "anticyclone",
+        "explanation": "A rotating high-pressure weather system where winds circulate around an area of maximum atmospheric pressure."
+      },
+      {
+        "term": "gas giant",
+        "explanation": "A massive planet composed primarily of hydrogen and helium without a well-defined solid surface."
+      },
+      {
+        "term": "high-pressure system",
+        "explanation": "A weather region where atmospheric pressure is higher than that of the surrounding air."
+      },
+      {
+        "term": "jet stream",
+        "explanation": "A narrow, fast-flowing current of wind located at high altitudes in a planetary atmosphere."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is Jupiter's Great Red Spot?",
+        "options": [
+          "A giant storm in the atmosphere",
+          "An active volcano on the surface",
+          "A crater from a comet impact"
+        ],
+        "correct": 0,
+        "fact": "The Great Red Spot is a colossal high-pressure storm that has raged in Jupiter's atmosphere for centuries."
+      },
+      {
+        "q": "How large is the storm compared to Earth?",
+        "options": [
+          "Smaller than our own Moon",
+          "Large enough to contain Earth",
+          "Several times larger than the Sun"
+        ],
+        "correct": 1,
+        "fact": "Although the storm has shrunk over time, it is still wide enough to fit our entire planet inside."
+      },
+      {
+        "q": "Which chemical element dominates planet Jupiter's thick atmosphere?",
+        "options": [
+          "Nitrogen similar to Earth's air",
+          "Carbon dioxide from ancient volcanoes",
+          "Hydrogen along with helium"
+        ],
+        "correct": 2,
+        "fact": "Jupiter is a gas giant primarily composed of hydrogen and helium."
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-22",
+  "title": "Black Marble - City Lights 2012",
+  "title_sv": "Svarta marmorn - stadsljus 2012",
+  "place": "Jorden",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001588/GSFC_20171208_Archive_e001588~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001588/GSFC_20171208_Archive_e001588~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001588/GSFC_20171208_Archive_e001588~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001588",
+  "credit": "NASA Earth Observatory",
+  "source": "Credit: NASA Earth Observatory",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e001588",
+  "archive": true,
+  "px": [
+    1280,
+    720
+  ],
+  "w": 640,
+  "h": 360,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAASACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAMEB//EACIQAAIBAgUFAAAAAAAAAAAAAAABAhFBAwQSITETIjJCcf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAACATH/2gAMAwEAAhEDEQA/AOfm15RQSjLz2ct+K2MVjdmZ9amPDeMktSXrK9TUpqGLg6U2uVYgXnN6WmQFdUCk4vtbXwAyFa8gAD//2Q==",
+  "levels": {
+    "barn": "Tänk dig att du flyger högt upp i rymden och tittar ner på jorden när det har blivit mörkt. Då ser du alla städer lysa som små fina stjärnor eller glittrande diamanter mot den svarta natten. Ljusen visar var det bor människor. De flesta ljusen syns där det finns stora städer med många gator och hus. Satelliten flög runt jorden och tog kort på allt för att visa hur vi sprider oss.",
+    "nyborjare": "Den här bilden visar jorden på natten, där städernas ljus glittrar mot mörkret. Ingenting visar människors utbredning på jorden tydligare än just stadsljusen. Bilden är ett fotografi som sattes ihop av data från satelliten Suomi NPP. Satelliten kretsade kring jorden i april och oktober 2012 för att få en tydlig bild av varje landområde och ö. Forskarna använde en speciell dag- och nattsensor som kan upptäcka svaga signaler som stadsljus, norrsken, skogsbränder och reflekterat månljus. På så sätt fick man en realistisk bild av vår planet.",
+    "entusiast": "År 2012 sattes en global vy och animation av jordens stadsljus samman av data från satelliten Suomi National Polar-orbiting Partnership, kallad Suomi NPP. Data samlades in under nio dagar i april och tretton dagar i oktober samma år. Satelliten behövde 312 omlopp och 2,5 terabyte data för att få en skarp bild av varje del av jordens landyta och öar. Dessa nya data mappades över äldre Blue Marble-bilder för att skapa en realistisk vy. Observationerna möjliggjordes av en ny dag- och nattsensor i instrumentet Visible Infrared Imaging Radiometer Suite, förkortat VIIRS. Instrumentet upptäcker ljus i våglängder från grönt till nära infrarött och använder avancerad filtrering för att urskilja svaga signaler som stadsljus, norrsken, skogsbränder och reflekterat månljus. Ljussensorn har en kapacitet som är tio till hundratals gånger bättre än tidigare. Satelliten är uppkallad efter satellitmeteorologins pionjär Verner Suomi och flyger i en polarbana 824 kilometer ovanför ytan. Den kretsar runt planeten 14 gånger om dygnet och passerar en given punkt två gånger om dagen vid ungefär klockan 01:30 på natten och eftermiddagen. Data skickas varje omlopp till en markstation i Svalbard i Norge och sänds kontinuerligt till lokala direktmottagare runt om i världen. Missionen leds av NASA med operationellt stöd från NOAA och dess Joint Polar Satellite System."
+  },
+  "terms": [
+    {
+      "term": "Suomi NPP",
+      "explanation": "En polarkretsande satellit som samlade in data om jordens ljus på natten."
+    },
+    {
+      "term": "VIIRS",
+      "explanation": "Ett instrument med en dag- och nattsensor som kan upptäcka svaga ljussignaler från rymden."
+    },
+    {
+      "term": "NOAA",
+      "explanation": "En amerikansk organisation som ger operationellt stöd till satellitmissionen."
+    },
+    {
+      "term": "Verner Suomi",
+      "explanation": "En pionjär inom satellitmeteorologi som satelliten är uppkallad efter."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine flying high up in space and looking down at Earth when it is nighttime. Then you see all the cities glowing like little fine stars or sparkling diamonds against the dark night. The lights show where people live. Most lights are seen where there are big cities with many streets and houses. The satellite flew around Earth and took pictures of everything to show how we spread out.",
+      "nyborjare": "This image shows the night side of Earth, where city lights twinkle against the darkness. Nothing tells us more about the spread of humans across the Earth than city lights. The image is a composite assembled from data acquired by the Suomi National Polar-orbiting Partnership satellite, known as Suomi NPP. The satellite orbited Earth in April and October 2012 to get a clear shot of every land surface and island. Researchers used a special day-night band sensor that can detect dim signals such as city lights, auroras, wildfires, and reflected moonlight, providing a realistic view of our planet.",
+      "entusiast": "In 2012, a global view and animation of Earth's city lights was assembled from data acquired by the Suomi National Polar-orbiting Partnership satellite, or Suomi NPP. Data was acquired over nine days in April and thirteen days in October of that year. The satellite required 312 orbits and 2.5 terabytes of data to get a clear shot of every parcel of Earth's land surface and islands. These new data were mapped over existing Blue Marble imagery to provide a realistic view. The nighttime observations were made possible by a new day-night band in the Visible Infrared Imaging Radiometer Suite instrument, abbreviated as VIIRS. The instrument detects light in a range of wavelengths from green to near-infrared and uses filtering techniques to observe dim signals such as city lights, auroras, wildfires, and reflected moonlight. This low-light sensor has a light detection capability ten to hundreds of times better than before. Named after satellite meteorology pioneer Verner Suomi, the polar-orbiting satellite flies 824 kilometers above the surface as it circles the planet 14 times a day, passing any given point twice daily at roughly 1:30 a.m. and 1:30 p.m. Data is sent once per orbit to a ground station in Svalbard, Norway, and continuously to local direct broadcast users around the world. The mission is managed by NASA with operational support from NOAA and its Joint Polar Satellite System."
+    },
+    "terms": [
+      {
+        "term": "Suomi NPP",
+        "explanation": "A polar-orbiting satellite that acquired data on Earth's night lights."
+      },
+      {
+        "term": "VIIRS",
+        "explanation": "An instrument featuring a day-night band sensor capable of detecting dim light signals."
+      },
+      {
+        "term": "NOAA",
+        "explanation": "An organization providing operational support for the satellite mission."
+      },
+      {
+        "term": "Verner Suomi",
+        "explanation": "A pioneer in satellite meteorology whom the satellite is named after."
+      }
+    ],
+    "place": "Earth"
+  }
+}
