@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22T17:09:56.507Z",
+ "updated": "2026-12-23T06:12:14.956Z",
  "source": "NASA EONET",
  "events": [
   {
    "kind": "storm",
-   "date": "2026-12-22T06:00:00Z",
+   "date": "2026-12-22T18:00:00Z",
    "title_sv": "Tropiska stormen 08P",
    "title_en": "Tropical Storm 08P",
    "where_sv": "Södra Stilla havet",
    "where_en": "Southern Pacific",
-   "value_sv": "vindar på 65 km/h",
-   "value_en": "winds of 65 km/h"
+   "value_sv": "vindar på 100 km/h",
+   "value_en": "winds of 100 km/h"
   },
   {
    "kind": "volcano",

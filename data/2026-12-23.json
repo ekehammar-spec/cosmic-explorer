@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-23",
+  "title": "Space Out in the Large Magellanic Cloud",
+  "title_sv": "Stora magellanska molnet",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+  "link": "https://www.nasa.gov/image-detail/lmc-bar/",
+  "credit": "NASA",
+  "taken": "2023",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/lmc-bar/",
+  "px": [
+    1600,
+    955
+  ],
+  "w": 480,
+  "h": 286,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAATACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAADBv/EAB4QAAIDAQEAAwEAAAAAAAAAAAECAAMRIQQyQYGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDh6PLUUUuunNPYkUVL8UUfkxrbgiUOiUHtoRjpUEzFkVQcAEcyg7362D9JCIdIBzkgx8zMR072Jd2SslThyUoAH9FzHtjfyZkknSdlKB//2Q==",
+  "quiz": [
+    {
+      "q": "Vad är Stora magellanska molnet för något?",
+      "options": [
+        "En satellitgalax som kretsar kring Vintergatan",
+        "Ett gasmoln nära solsystemets yttre gräns",
+        "En jättelik nebulosa inuti stjärnbilden Orion"
+      ],
+      "correct": 0,
+      "fact": "Stora magellanska molnet är en dvärggalax som befinner sig i gravitationsmässig bana runt vår egen galax Vintergatan."
+    },
+    {
+      "q": "Vilken typ av galax är detta objekt?",
+      "options": [
+        "En elliptisk galax med gammal stjärnmassa",
+        "En oregelbunden galax med aktiv stjärnbildning",
+        "En spiralgalax med en tydlig central stav"
+      ],
+      "correct": 1,
+      "fact": "Objektet klassificeras som en oregelbunden galax och präglas av intensiv nybildning av stjärnor."
+    },
+    {
+      "q": "Varför är detta objekt så intressant för astronomer?",
+      "options": [
+        "Det är den mest avlägsna galaxen man känner till",
+        "Det ligger tillräckligt nära för detaljerade stjärnstudier",
+        "Det innehåller enbart svarta hål och inga stjärnor"
+      ],
+      "correct": 1,
+      "fact": "Tack vare närheten kan forskare studera enskilda stjärnor och gasmoln i detalj på ett sätt som är omöjligt i mer avlägsna galaxer."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att Vintergatan har en liten kompis som flyger bredvid i rymden. Det är Stora magellanska molnet, som ser ut som ett glittrande moln av socker. Det är fullt av tusentals glada stjärnor som leker tafatt i mörkret.",
+    "nyborjare": "Stora magellanska molnet är en satellitgalax till vår egen galax Vintergatan. Den fotograferades här år 2023 av Nancy Grace Roman Space Telescope. Till skillnad från mer ordnade spiralgalaxer har denna en oregelbunden form som påminner om en utspridd molnslöja på natthimlen. Inuti denna galax föds stjärnor i en rasande takt, vilket gör den till ett spännande laboratorium för rymdforskare som vill förstå hur nya stjärnsystem bildas.",
+    "entusiast": "Denna bild från Nancy Grace Roman Space Telescope, tagen år 2023, fångar Stora magellanska molnet i fantastisk detalj. Som en oregelbunden dvärggalax i Lokala gruppen är den bunden till Vintergatan genom gravitation. Dess närhet gör det möjligt att observera populationer av unga massiva stjärnor, stjärnhopar och vidsträckta nebulosor med hög upplösning. Teleskopets breda synfält och infraröda instrument kan tränga igenom det omgivande stoftet, vilket ger ovärderliga data om stjärnors livscykler och den kemiska utvecklingen i galaktiska miljöer som skiljer sig från vår egen."
+  },
+  "terms": [
+    {
+      "term": "satellitgalax",
+      "explanation": "En mindre galax som dras till och kretsar kring en betydligt större galax."
+    },
+    {
+      "term": "dvärggalax",
+      "explanation": "En liten galax som bara innehåller några miljarder stjärnor, till skillnad från Vintergatans hundratals miljarder."
+    },
+    {
+      "term": "gravitation",
+      "explanation": "Den osynliga dragningskraft som gör att himlakroppar dras mot varandra i universum."
+    },
+    {
+      "term": "nebulosor",
+      "explanation": "Enorma moln av gas och rymdstoft som ofta fungerar som födelseplatser för nya stjärnor."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine that the Milky Way has a little friend flying alongside it in space. This is the Large Magellanic Cloud, which looks like a glittering cloud of sugar. It is packed with thousands of bright stars playing hide and seek in the dark.",
+      "nyborjare": "The Large Magellanic Cloud is a satellite galaxy orbiting our own Milky Way. Imaged here in 2023 by the Nancy Grace Roman Space Telescope, it appears as a hazy celestial cloud on the southern sky. Unlike orderly spiral galaxies, it has an irregular shape filled with regions where new stars are born at a rapid pace, making it a key target for researchers studying stellar formation.",
+      "entusiast": "Captured in 2023 by the Nancy Grace Roman Space Telescope, this view highlights the Large Magellanic Cloud in unprecedented detail. As an irregular dwarf galaxy in the Local Group, its gravitational interaction with the Milky Way triggers intense starburst activity. The telescope utilizes wide-field infrared imaging to peer through obscuring dust, allowing astronomers to study stellar populations, clusters, and nebulae with high precision and shed light on galactic evolution."
+    },
+    "terms": [
+      {
+        "term": "satellite galaxy",
+        "explanation": "A smaller galaxy that is bound by gravity and orbits a larger parent galaxy."
+      },
+      {
+        "term": "dwarf galaxy",
+        "explanation": "A small galaxy composed of only a few billion stars compared to massive galaxies."
+      },
+      {
+        "term": "gravity",
+        "explanation": "The invisible natural force that attracts objects toward one another in space."
+      },
+      {
+        "term": "nebula",
+        "explanation": "A vast interstellar cloud of gas and dust where new stars are frequently born."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What type of object is the Large Magellanic Cloud?",
+        "options": [
+          "A satellite galaxy orbiting the Milky Way",
+          "A large gas cloud at the edge of the solar system",
+          "A giant nebula located inside the constellation Orion"
+        ],
+        "correct": 0,
+        "fact": "The Large Magellanic Cloud is a dwarf galaxy bound by gravity to our own Milky Way galaxy."
+      },
+      {
+        "q": "How is this galaxy classified structurally?",
+        "options": [
+          "An elliptical galaxy filled with ancient stars",
+          "An irregular galaxy with active star formation",
+          "A barred spiral galaxy with distinct arms"
+        ],
+        "correct": 1,
+        "fact": "This object is classified as an irregular galaxy characterized by intense ongoing star birth."
+      },
+      {
+        "q": "Why is this celestial target so valuable to astronomers?",
+        "options": [
+          "It is the most distant galaxy ever discovered",
+          "Its proximity allows detailed studies of individual stars",
+          "It contains only black holes and no luminous stars"
+        ],
+        "correct": 1,
+        "fact": "Its relatively close distance allows scientists to resolve individual stars and gas clouds in ways impossible in distant galaxies."
+      }
+    ]
+  }
+}

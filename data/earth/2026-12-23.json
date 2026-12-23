@@ -1,0 +1,81 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-23",
+  "title": "Chutes and Fissures in Greenland",
+  "title_sv": "Rännor och sprickor på Grönland",
+  "place": "Grönland, Arktis",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000724/GSFC_20171208_Archive_e000724~medium.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000724/GSFC_20171208_Archive_e000724~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000724/GSFC_20171208_Archive_e000724~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000724",
+  "credit": "NASA Earth Observatory",
+  "source": "Credit: NASA Earth Observatory",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000724",
+  "archive": true,
+  "px": [
+    1280,
+    853
+  ],
+  "w": 640,
+  "h": 426,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAVACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQX/xAAiEAABBAEEAgMAAAAAAAAAAAABAAIDERIEEyExIkFRYcH/xAAXAQEAAwAAAAAAAAAAAAAAAAAAAQID/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AO5GyhSe1t/CXET7oX0iNkkdkPfIL6ef1aKmujBHQUWqhBYbFlXQOki3N/GTI+HFYhSzOaQcnG/tClxHIBVNcQEIQY40OOFHqXENcUIRD//Z",
+  "levels": {
+    "barn": "Bilden visar ett stort hål i isen på Grönland från maj 2015. Hålet är många meter brett och ser ut som en mörk grop på den vita isen. Det är en smältvattenbrunn som forskare kallar moulin. Den bildas när isen smälter på ytan och vattnet rinner ner genom hålet i isen. Forskarna ville ta reda på vart allt vatten tar vägen när det rinner ner i djupet.",
+    "nyborjare": "Den här bilden från den 6 maj 2015 visar en stor smältvattenbrunn på norra Grönlands Ryder-glaciär. Brunnen, som på vetenskapsspråk kallas moulin, är dussintals meter bred och syns som en mörk öppning i ismassorna. Forskare och besättning från NASA:s Operation IceBridge flög över området för att göra årliga mätningar av polarisen. De använde då ett ombyggt forskningsflygplan av typen C-130 Hercules. Genom att mäta samma rutt varje år kan forskarna följa hur landskapet förändras över tid och förstå vad som händer med smältvattnet som leds ner genom isen.",
+    "entusiast": "Fotografiet togs den 6 maj 2015 under en flygning inom ramen för NASA:s Operation IceBridge, som genomförde årliga flygmätningar av polarisarna i Arktis. Våren 2015 började teamet använda ett modifierat C-130 Hercules-flygplan och lade till fyra nya prioriterade mål i nordöstra Grönland. Bilden visar en stor moulin, flera dussin meter i diameter, belägen på Ryder-glaciären i norra Grönland. En moulin är en vertikal brunn i inlandsisen som dränerar smältvatten från ytan och leder det ner mot glaciärens botten eller ut till havet. Forskarna arbetar för att förstå de exakta mekanismerna för vad som händer med vattnet när det når in i dessa djupa strukturer. De upprepade mätningarna ger kontinuitet i förhållande till data från NASA:s satelliter ICESat, där den första uppdragsserien avslutades 2009 och den andra planerades för uppskjutning 2017."
+  },
+  "terms": [
+    {
+      "term": "Operation IceBridge",
+      "explanation": "NASA:s projekt som genomför årliga flygmätningar av polarisarna för att följa deras förändringar över tid."
+    },
+    {
+      "term": "C-130 Hercules",
+      "explanation": "Ett anpassat forskningsflygplan som användes av teamet under våren 2015 för flygningarna."
+    },
+    {
+      "term": "ICESat",
+      "explanation": "NASA:s satellitmissioner för mätning av is, moln och landhöjder vars mätserier upprätthålls av flygmätningarna."
+    },
+    {
+      "term": "Ryder-glaciären",
+      "explanation": "En glaciär i norra Grönland vars yta har mätts upp upprepade gånger av forskare."
+    },
+    {
+      "term": "moulin",
+      "explanation": "Ett stort hål i isen som dränerar smältvatten från inlandsisens yta till botten eller till havet."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "The picture shows a large hole in the ice in Greenland from May 2015. The hole is dozens of meters wide and looks like a dark pit on the white ice. It is a meltwater hole that scientists call a moulin. It forms when the ice melts on the surface and the water runs down through the hole into the ice. Scientists worked to figure out where all the water goes.",
+      "nyborjare": "This photograph from May 6, 2015, shows a large moulin on northern Greenland's Ryder Glacier. The moulin, which is a vertical shaft in the ice sheet, is dozens of meters across and appears as a dark opening on the white surface. Scientists and crew with NASA's Operation IceBridge flew over the area using an adapted C-130 Hercules aircraft. By making measurements over the same path each year, researchers can document how the landscape changes over time and study how meltwater drains from the surface.",
+      "entusiast": "The photograph was captured on May 6, 2015, during an Operation IceBridge flight, part of NASA's annual aerial surveys of polar ice in the Arctic. In spring 2015, the team began using an adapted C-130 Hercules research aircraft and added four new high-priority targets in northeast Greenland. The image shows a large moulin, dozens of meters across, atop northern Greenland's Ryder Glacier. A moulin is a vertical hole in the ice sheet that drains melt water from the surface to the bottom or out to the sea, and scientists are working to understand what happens to this water once it enters. These routine repeat measurements provide continuity with NASA's ICESat missions, linking data collected before 2009 with missions scheduled for launch in 2017."
+    },
+    "terms": [
+      {
+        "term": "Operation IceBridge",
+        "explanation": "NASA program conducting annual aerial surveys of polar ice to provide continuity between satellite missions."
+      },
+      {
+        "term": "C-130 Hercules",
+        "explanation": "An adapted research aircraft used by the team starting in the spring of 2015."
+      },
+      {
+        "term": "ICESat",
+        "explanation": "NASA's Ice, Cloud, and Land Elevation Satellite missions used for measuring landscape changes over time."
+      },
+      {
+        "term": "Ryder Glacier",
+        "explanation": "A glacier in northern Greenland that has been surveyed repeatedly by researchers."
+      },
+      {
+        "term": "moulin",
+        "explanation": "A large hole in the ice sheet that drains melt water from the surface to the bottom."
+      }
+    ],
+    "place": "Greenland, Arctic"
+  }
+}
