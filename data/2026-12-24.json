@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-24",
+  "title": "Christmas in Low Earth Orbit",
+  "title_sv": "Jorden från låg omloppsbana",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
+  "link": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+  "credit": "NASA",
+  "taken": "2026",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+  "px": [
+    960,
+    1200
+  ],
+  "w": 480,
+  "h": 600,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgABoDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAABQMGAAIE/8QAKBAAAgEDAwQCAQUAAAAAAAAAAQIDAAQRBRIhIjFBUQYTMmGBkbHh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERIQL/2gAMAwEAAhEDEQA/ALZLbWl9buItqkH8eRg+vFaW8tyUVrVEBYkFXXBXHvNV2zu2jvbi7hfDOOpB1dQ748UpdvfqsT2M8cMUi7pJMcjyAB7NVNLmuUg+Q6hqEMMk6RRK9mok3EhuDwy/qMf1UkXyiGSFHEe0MoOPoY4zRerX0wSPlhjarFVznP8AgNHGW0z2H8GhhchJp9vIu4LDId3LFRkejzSDaZ96xTC7lRoSrRJnIbGfHvuM0Lpl89uzSySAEqCPddMF3HNIGFwybGLgAYDEnmiis0zWiqiSXe5l2qCmeFYd/wB6GW5jZQWaHcRk5iJOaZv7WCZGYNL1HceTgk96E2yDgR8Dt3q0D//Z",
+  "quiz": [
+    {
+      "q": "Hur snabbt färdas rymdstationen i låg omloppsbana runt jorden?",
+      "options": [
+        "Cirka 28 000 kilometer i timmen",
+        "Cirka 11 000 kilometer i timmen",
+        "Cirka 45 000 kilometer i timmen"
+      ],
+      "correct": 0,
+      "fact": "För att hålla sig kvar i omloppsbana på 400 kilometers höjd krävs en hastighet på nästan åtta kilometer i sekunden."
+    },
+    {
+      "q": "Vilket höjdintervall definierar vanligtvis låg omloppsbana kring jorden?",
+      "options": [
+        "50 till 100 kilometer",
+        "160 till 2 000 kilometer",
+        "5 000 till 10 000 kilometer"
+      ],
+      "correct": 1,
+      "fact": "Låg omloppsbana sträcker sig från rymdens praktiska gräns upp till 2 000 kilometers höjd över havsytan."
+    },
+    {
+      "q": "Hur många soluppgångar ser astronauter i rymdstationen varje jorddygn?",
+      "options": [
+        "4 soluppgångar per dygn",
+        "8 soluppgångar per dygn",
+        "16 soluppgångar per dygn"
+      ],
+      "correct": 2,
+      "fact": "Eftersom stationen rundar jorden på ungefär 90 minuter ser besättningen solen gå upp 16 gånger varje dygn."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att åka i en rymdkarusell som snurrar runt hela jorden på bara en och en halv timme! Från rymden ser vår planet ut som en vacker, lysande kula i det mörka universumet.\n\nAstronauter bor och arbetar här uppe i låg omloppsbana. Eftersom rymdstationen faller fritt runt jorden råder mikrogravitation. Det gör att astronauterna svävar helt tyngdlöst. När det är dags för jul firar de med festmat och tittar ner på jordens tindrande städer genom fönstren.",
+    "nyborjare": "Från låg omloppsbana, på några hundra kilometers höjd, framträder jorden med en tunn och skör atmosfär som skiljer oss från rymdens kyla. Det är här som Internationella rymdstationen kretsar med en svindlande hastighet av 28 000 kilometer i timmen.\n\nVid denna hastighet blir stationens omloppstid bara nittio minuter. Astronauterna ombord upplever därför sexton soluppgångar och solnedgångar under ett enda jorddygn. Även om jordens dragningskraft fortfarande är nästan lika stark här uppe som vid marken, skapar det ständiga fria fallet runt planeten ett tillstånd av mikrogravitation. För rymdfarare långt hemifrån under högtiderna blir utsikten över stadsljusens mönster och polarskenets slöjor en mäktig påminnelse om vår gemensamma hemplanet.",
+    "entusiast": "Låg omloppsbana kring jorden sträcker sig definitionsmässigt mellan cirka 160 och 2 000 kilometers höjd. Detta dynamiska område rymmer merparten av mänsklighetens bemannade rymdfart samt tusentals aktiva satelliter. På den typiska driftshöjden för bemannade stationer, runt 400 kilometer, är rymdfarkoster skyddade djupt inne i jordens magnetosfär mot kosmisk strålning och solstormar.\n\nTrots rymdens vakuum finns det fortfarande spår av jordens atmosfär på dessa höjder. Molekyler i termosfären orsakar ett kontinuerligt aerodynamiskt motstånd som gradvis bromsar farkoster. Detta motstånd kräver återkommande banhöjningar för att förhindra återinträde. Med en omloppstid på ungefär 90 minuter rör sig farkosterna i en hastighet av drygt 7,6 kilometer per sekund i ett permanent fritt fall.\n\nDetta unika fall skapar mikrogravitation, vilket möjliggör banbrytande forskning inom biologi, materialvetenskap och vätskedynamik som är omöjlig under markbundna förhållanden. Från denna observationsplattform avslöjar utsikten nattetid mänsklig infrastruktur genom artificiell belysning, blixtar från åskoväder och exciterade atomer som glöder i nattlysning längs horisonten."
+  },
+  "terms": [
+    {
+      "term": "låg omloppsbana",
+      "explanation": "En bana runt jorden på en höjd mellan 160 och 2 000 kilometer över markytan."
+    },
+    {
+      "term": "mikrogravitation",
+      "explanation": "Ett tillstånd av nästan fullständig tyngdlöshet som uppstår vid kontinuerligt fritt fall i omloppsbana."
+    },
+    {
+      "term": "omloppstid",
+      "explanation": "Den tid det tar för en himlakropp eller rymdfarkost att fullborda ett varv runt en annan kropp."
+    },
+    {
+      "term": "atmosfär",
+      "explanation": "Det gashölje som omger en himlakropp och hålls kvar av dess dragningskraft."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine riding a space carousel that loops around the entire world in just an hour and a half! From space, our planet looks like a gorgeous, glowing marble floating in the dark.\n\nAstronauts live and work up here in low Earth orbit. Because the space station is in constant free fall around Earth, they experience microgravity. That means they float completely weightless. During the holidays, they celebrate with special meals and watch the twinkling city lights through the windows below.",
+      "nyborjare": "From low Earth orbit, several hundred kilometers above the ground, Earth reveals a thin and fragile atmosphere shielding life from the harsh vacuum of space. The International Space Station circles our world here at a staggering speed of 28,000 kilometers per hour.\n\nAt this velocity, the orbital period lasts only ninety minutes, allowing astronauts to witness sixteen sunrises and sunsets every single Earth day. Although Earth's gravity remains nearly as strong at this altitude as on the surface, orbital free fall generates continuous microgravity. For spacefarers far from home during the holidays, gazing down at shimmering cities and vibrant auroras provides a poignant perspective on our shared home.",
+      "entusiast": "Low Earth orbit encompasses altitudes between roughly 160 and 2,000 kilometers. This dynamic orbital regime hosts the vast majority of human spaceflight as well as thousands of active satellites. At the typical operational altitude of 400 kilometers, spacecraft remain shielded deep within Earth's magnetosphere, mitigating exposure to galactic cosmic rays and solar particle events.\n\nDespite the near vacuum, residual gas molecules in the upper atmosphere exert continuous aerodynamic drag on orbiting spacecraft. This drag causes orbital decay, necessitating periodic reboost maneuvers to sustain altitude. Traveling at orbital velocities exceeding 7.6 kilometers per second, the station completes an orbital period roughly every 90 minutes in perpetual free fall.\n\nThis environment provides prolonged microgravity, enabling cutting-edge investigations in fluid physics, materials science, and cellular biology unattainable under terrestrial gravity. From this vantage point, nighttime imagery reveals artificial lighting networks, transient luminous events, and atmospheric airglow caused by excited oxygen and nitrogen atoms along Earth's limb."
+    },
+    "terms": [
+      {
+        "term": "low Earth orbit",
+        "explanation": "An orbital path around Earth situated between roughly 160 and 2,000 kilometers above the surface."
+      },
+      {
+        "term": "microgravity",
+        "explanation": "A condition of near-weightlessness experienced during perpetual free fall while in orbit."
+      },
+      {
+        "term": "orbital period",
+        "explanation": "The time required for an astronomical body or spacecraft to complete one full revolution."
+      },
+      {
+        "term": "atmosphere",
+        "explanation": "The layer of gases bound to a celestial body by the pull of its gravity."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How fast does the space station travel in low Earth orbit?",
+        "options": [
+          "Around 28,000 kilometers per hour",
+          "Around 11,000 kilometers per hour",
+          "Around 45,000 kilometers per hour"
+        ],
+        "correct": 0,
+        "fact": "To maintain an orbit at an altitude of 400 kilometers, a spacecraft must travel nearly eight kilometers per second."
+      },
+      {
+        "q": "What altitude range typically defines low Earth orbit?",
+        "options": [
+          "50 to 100 kilometers",
+          "160 to 2,000 kilometers",
+          "5,000 to 10,000 kilometers"
+        ],
+        "correct": 1,
+        "fact": "Low Earth orbit extends from the practical boundary of space up to an altitude of 2,000 kilometers."
+      },
+      {
+        "q": "How many sunrises do astronauts on the station experience each day?",
+        "options": [
+          "4 sunrises per day",
+          "8 sunrises per day",
+          "16 sunrises per day"
+        ],
+        "correct": 2,
+        "fact": "Because the station circles Earth every 90 minutes, the crew witnesses 16 sunrises and sunsets every 24 hours."
+      }
+    ]
+  }
+}

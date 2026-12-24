@@ -1,0 +1,81 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-24",
+  "title": "Blooms in the Sea of Marmara",
+  "title_sv": "Blomningar i Marmarasjön",
+  "place": "Marmarasjön, Turkiet",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000716/GSFC_20171208_Archive_e000716~medium.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000716/GSFC_20171208_Archive_e000716~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000716/GSFC_20171208_Archive_e000716~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000716",
+  "credit": "NASA Earth Observatory",
+  "source": "Credit: NASA Earth Observatory",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000716",
+  "archive": true,
+  "px": [
+    1280,
+    834
+  ],
+  "w": 640,
+  "h": 417,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAVACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAX/xAAiEAACAwABAwUBAAAAAAAAAAABAgADEQQSITEFEyJRYUL/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAQL/xAAbEQEAAwEAAwAAAAAAAAAAAAABAAIRIQMSMf/aAAwDAQACEQMRAD8A5I57OmE4R5YRa+TYO6uT+MdmV06RgVgvk6JarsOn6jmtM4Qus6B9QtWsEKmYFjUcmu5eiwAMf6yYVDkEL3EtTXrBWrYk+DuCF8nqGM2KS6UK1XTYS2jSR22THGUWkeR+whD2snxmkJVKEGAA4T9xnr9oBVY/LTohCRsp2XOT/9k=",
+  "levels": {
+    "barn": "I det blå havet syns virvlande ränder och slingor i gulgrönt och rödlila. De färgade slingorna består av massor av mikroskopiskt små växtliknande organismer som kallas växtplankton. Bilden togs från rymden år 2015 över Marmarasjön i Turkiet. Sött vatten från floder flyter ovanpå det saltare havsvattnet och ger rikligt med näring till de små liven. Strömmarna i havet rör runt vattnet så att det bildas vackra virvlar, ungefär som när man rör om färg i en skål.",
+    "nyborjare": "Satellitbilden från maj 2015 visar Marmarasjön i Turkiet, där vattnet fylls av virvlande mönster i gulgröna och rödlila nyanser. De färgade slingorna visar kraftiga blomningar av växtplankton, vilka är mikroskopiska växtliknande organismer. Marmarasjön har en ovanlig skiktning där lättare och sötare vatten vilar ovanpå ett betydligt saltare djupvatten. Det näringsrika ytvattnet, som fylls på av floder och inflöde från Svarta havet, skapar perfekta förhållanden för algblomning. De slingrande mönstren avslöjar också havets strömmar och virvlar, som formas när vatten pressas genom trånga sund som Bosporen och Dardanellerna. Forskare identifierade två huvudsakliga arter av dinoflagellater i blomningen. Även om arterna inte är direkt giftiga för människor kan de skada havslivet genom att förbruka syre i vattnet eller sätta igen fiskars gälar.",
+    "entusiast": "Den 17 maj 2015 fångade instrumentet Operational Land Imager ombord på satelliten Landsat 8 denna spektakulära planktonblomning i Marmarasjön. Havet omges helt av Turkiet och förbinder Svarta havet med Egeiska havet. I bilden framträder färgrika filament i gulgrönt och rödlila som följer strömmar och virvlar. Dessa mönster uppstår när vatten strömmar genom de smala sunden Bosporen och Dardanellerna, i samspel med en flikig kustlinje och en tektoniskt uppsprucken havsbotten. Vattenprover som togs av havsforskare visade att blomningen främst utgjordes av två arter av encelliga dinoflagellater: Prorocentrum micans och Noctiluca scintillans. Prorocentrum blommade först, men togs senare över av Noctiluca. Forskare noterade att Noctiluca är fagotrof, vilket innebär att den kan äta andra växtplankton och därmed växla mellan fotosyntes och heterotroft näringsupptag, en process som även påverkar organismens färg. Båda arterna förknippas med vattenmissfärgningar, så kallade röda tidvatten. De producerar inga gifter som skadar människor direkt, men de kan hota det marina livet genom att utsöndra ammoniak, förbruka havets syre eller fastna i fiskars gälar. Forskare vid NASA betonar att satellitdata ger en ovärderlig översiktsbild, men kräver validering genom mätningar direkt på plats vid vattenytan."
+  },
+  "terms": [
+    {
+      "term": "växtplankton",
+      "explanation": "Mikroskopiska vattenlevande organismer med fotosyntes som driver havets primärproduktion och bildar basen i marina näringskedjor."
+    },
+    {
+      "term": "dinoflagellat",
+      "explanation": "En grupp encelliga vattenorganismer med två gissel, kända för att kunna orsaka omfattande och missfärgande algblomningar."
+    },
+    {
+      "term": "fagotrof",
+      "explanation": "En organism som intar fast näring genom att omsluta och smälta andra celler eller organiska partiklar."
+    },
+    {
+      "term": "Operational Land Imager",
+      "explanation": "Ett optiskt fjärranalysinstrument ombord på satelliten Landsat 8 som samlar in högupplösta bilder av jordytan och kustområden."
+    },
+    {
+      "term": "algblomning",
+      "explanation": "En snabb och kraftig massförökning av mikroskopiska alger eller plankton i en sjö eller ett hav."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Looking at the blue sea, you can see swirling ribbons of yellow-green and reddish-purple. These colorful ribbons are made of countless microscopic plant-like creatures called phytoplankton. The picture was taken from space in 2015 over the Sea of Marmara in Turkey. Fresh river water flows over the saltier deep water, feeding the tiny organisms with rich nutrients. Ocean currents push and twist the water into lovely swirling patterns, just like stirring drops of paint in a bowl.",
+      "nyborjare": "This satellite image from May 2015 reveals the Sea of Marmara in Turkey painted with swirling filaments of yellow-green and red-purple. These patterns mark massive blooms of phytoplankton, tiny floating plant-like organisms. The sea has an unusual layered structure, where fresher, nutrient-rich surface water from rivers and the Black Sea rests on top of denser, saltier water. These conditions provide an ideal habitat for microscopic life to thrive. The swirling lines trace the complex currents and eddies created as water surges through the narrow Bosphorus and Dardanelles straits. Scientists identified two main dinoflagellate species in the bloom. While not directly toxic to humans, such intense blooms can harm marine life by clogging fish gills, releasing ammonia, or stripping the water of dissolved oxygen.",
+      "entusiast": "On May 17, 2015, the Operational Land Imager aboard the Landsat 8 satellite captured this dynamic phytoplankton bloom in the Sea of Marmara, an inland sea bordered entirely by Turkey. The vibrant yellow-green and red-purple filaments outline intricate eddies and surface currents shaped by inflows through the Bosphorus and Dardanelles straits, rugged coastlines, and a tectonically fractured seafloor. In situ water sampling by oceanographers revealed that the bloom was dominated by two dinoflagellate species: Prorocentrum micans and Noctiluca scintillans. While Prorocentrum bloomed first, Noctiluca later became dominant. Scientists noted that Noctiluca is phagotrophic, meaning it grazes on other phytoplankton, shifting from photosynthetic to heterotrophic behavior and altering its optical appearance. Both species are dinoflagellates known for causing discolored red tides. Although not directly toxic to humans, they can suffocate marine life by depleting dissolved oxygen, lodging in fish gills, or excreting ammonia. NASA researchers emphasize that while satellite remote sensing captures the macroscopic picture, field validation at the surface remains essential to properly interpret these oceanographic events."
+    },
+    "terms": [
+      {
+        "term": "phytoplankton",
+        "explanation": "Microscopic, plant-like aquatic organisms that drift in water and generate energy through photosynthesis."
+      },
+      {
+        "term": "dinoflagellate",
+        "explanation": "A group of single-celled aquatic organisms equipped with flagella, frequently responsible for discolored algal blooms."
+      },
+      {
+        "term": "phagotrophic",
+        "explanation": "An organism that feeds by engulfing and ingesting other cells or organic food particles."
+      },
+      {
+        "term": "Operational Land Imager",
+        "explanation": "An optical multispectral sensor aboard the Landsat 8 satellite used for detailed surface and coastal observations."
+      },
+      {
+        "term": "red tide",
+        "explanation": "A colloquial term for an algal bloom that discolors coastal waters, often triggered by dinoflagellates."
+      }
+    ],
+    "place": "Sea of Marmara, Turkey"
+  }
+}
