@@ -1,0 +1,81 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-25",
+  "title": "Volcanic Plumes Tower over Mount Etna",
+  "title_sv": "Vulkanplymer reser sig över Etna",
+  "place": "Sicilien, Italien",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001351/GSFC_20171208_Archive_e001351~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001351/GSFC_20171208_Archive_e001351~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001351/GSFC_20171208_Archive_e001351~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001351",
+  "credit": "NASA Earth Observatory image by Jesse Allen and Robert Simmon, using Landsat data from the USGS Earth Explorer",
+  "source": "NASA Earth Observatory image by Jesse Allen and Robert Simmon, using Landsat data from the USGS Earth Explorer.",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e001351",
+  "archive": true,
+  "px": [
+    1920,
+    1507
+  ],
+  "w": 640,
+  "h": 502,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAZACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAgMEBQb/xAApEAACAQIFAQgDAAAAAAAAAAABAgMAEQQFEiExEyIzQWFxgZHBNHLh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgEA/8QAGREBAQEAAwAAAAAAAAAAAAAAAAERAiEx/9oADAMBAAIRAxEAPwDnWjjN+wqi3AoGiRd2PJ2A4FAmIkeTTHhma/uaujwInXqTwrCl+WJsag4znmjik0AqCfenjSSzROzIDbWVt81rQ5blfRbsRSzi+nUSFXzt41GRFhcoCXLvI9yeAoH3VxnWucNlsYTCRwxueb2HzWBjMTNI5Mz6wNhbj2pmK/Ml9fupZuB6GjaWJ4nj6hDgiNjvY72pObYiIIkcCsAVtdmuT5/yj8DUGZd8n60+PdG+P//Z",
+  "levels": {
+    "barn": "Titta på bilden! Den visar en stor vulkan som heter Etna på ön Sicilien. Det som ser ut som moln är egentligen rök och gas som pyser ut från toppen. Den ena pelaren är mörk av sot och den andra är full av gas. Runt omkring syns grön skog och gamla floder av stelnad lava som är mörka. Man kan också se små städer med hus som har tak av röd tegelsten.",
+    "nyborjare": "Den här satellitbilden från den 26 oktober 2013 visar vulkanen Etna på Sicilien under ett utbrott. Två distinkta plymer stiger upp från toppen: en askpelare från Nordostkratern och en gaspelare från den nya Sydostkratern. Den gasrika pelaren kastar en mörk skugga över den lägre askpelaren och vulkanens nordvästra sluttning. I landskapet syns mörkgrå lavaflöden som är mindre än ett sekel gamla, grön vegetation samt bebyggelse i städerna Bronte och Biancavilla som får en ockrafärgad ton från sina takpannor.",
+    "entusiast": "Satellitbilden togs klockan 11.38 lokal tid den 26 oktober 2013 av instrumentet OLI ombord på satelliten Landsat 8. Den visar Etnas första paroxysm på sex månader, dokumenterad av geofysiker vid det italienska institutet INGV Osservatorio Etneo. Vulkanens komplexa inre system skapar ofta flera utbrottskolumner samtidigt. Bilden är tagen i naturliga färger vilket gör att man tydligt kan skilja på de mörka, relativt färska lavaflödena, den gröna vegetationen och städernas terrakottatak. Den höga gaspelaren kastar en skugga som avslöjar dynamiken i utbrottet. Fotot togs av Boris Behncke, med bildbearbetning av Jesse Allen och Robert Simmon via USGS Earth Explorer."
+  },
+  "terms": [
+    {
+      "term": "paroxysm",
+      "explanation": "En plötslig och häftig ökning av vulkanisk aktivitet under ett utbrott."
+    },
+    {
+      "term": "krater",
+      "explanation": "En skålformad sänka på en vulkans topp varifrån utbrottsmaterial kan ta sig ut."
+    },
+    {
+      "term": "lavaflöde",
+      "explanation": "Framrinnande eller stelnad smält lava som har runnit ut från en vulkan."
+    },
+    {
+      "term": "Landsat 8",
+      "explanation": "Den satellit vars instrument OLI samlade in bilddata för detta fotografi från rymden."
+    },
+    {
+      "term": "INGV Osservatorio Etneo",
+      "explanation": "Det nationella institutet för geofysik och vulkanologi på Etna som rapporterade om vulkanens utbrott."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at the picture! It shows a big volcano named Etna on the island of Sicily. What looks like clouds is actually smoke and gas coming out from the top. One column is dark with ash and the other is full of gas. Around it you can see green forests and old dark rivers of cooled lava. You can also see small towns with red tile roofs.",
+      "nyborjare": "This satellite image from October 26, 2013, shows Mount Etna in Sicily during an eruption. Two distinct plumes rise from the summit: an ash column from the Northeast Crater and a gas column from the New Southeast Crater. The gas-rich plume casts a dark shadow over the lower ash plume and the volcano's northwestern flank. The landscape features dark gray lava flows less than a century old, green vegetation, and the towns of Bronte and Biancavilla with an ochre hue from their tile roofs.",
+      "entusiast": "The satellite image was captured at 11:38 a.m. local time on October 26, 2013, by the OLI instrument aboard the Landsat 8 satellite. It shows Etna's first paroxysm in six months, as reported by the INGV Osservatorio Etneo. The volcano's complex plumbing frequently causes multiple eruption columns. Captured in natural color, the image clearly distinguishes dark recent lava flows, green vegetation, and the terracotta roofs of nearby towns. The tall gas plume casts a shadow revealing eruption dynamics, based on Landsat data from USGS Earth Explorer with photographs by Boris Behncke."
+    },
+    "terms": [
+      {
+        "term": "paroxysm",
+        "explanation": "A sudden and violent burst of volcanic activity during an eruption."
+      },
+      {
+        "term": "crater",
+        "explanation": "A bowl-shaped depression at the summit of a volcano through which eruptions occur."
+      },
+      {
+        "term": "lava flow",
+        "explanation": "Outpourings of molten rock that cool and solidify into dark formations."
+      },
+      {
+        "term": "Landsat 8",
+        "explanation": "The satellite carrying the OLI instrument that collected the image data from space."
+      },
+      {
+        "term": "INGV Osservatorio Etneo",
+        "explanation": "The National Institute of Geophysics and Volcanology Etna Observatory that reported on the eruption."
+      }
+    ],
+    "place": "Sicily, Italy"
+  }
+}

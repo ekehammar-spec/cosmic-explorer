@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-25",
+  "title": "Hubble reveals heart of Lagoon Nebula",
+  "title_sv": "Lagunnebulosan",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001955/GSFC_20171208_Archive_e001955~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001955/GSFC_20171208_Archive_e001955~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001955/GSFC_20171208_Archive_e001955~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955",
+  "credit": "NASA/GSFC",
+  "taken": "2017",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e001955",
+  "px": [
+    1920,
+    981
+  ],
+  "w": 640,
+  "h": 327,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAQACADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQUGAv/EACIQAAIBBAIBBQAAAAAAAAAAAAECAwAEERIhQQUTIjFScf/EABYBAQEBAAAAAAAAAAAAAAAAAAMCBf/EABoRAAIDAQEAAAAAAAAAAAAAAAECAAMSMTL/2gAMAwEAAhEDEQA/AGNpFPorOrEj454NZktZJPcSFYcDum0SSyBFDNjHJAwaEkDLFpoqKOAe6z2tc+jGTPRJK7tnEknp4DOvQyAf2lV5FLb6xKyI0vf0FVN2Et0c7Ad4AyTUn5e6D3qGMgRDBFXUC5ivZkT/2Q==",
+  "quiz": [
+    {
+      "q": "Vad är en nebulosa?",
+      "options": [
+        "Ett moln av gas och stoft",
+        "En rest efter en exploderad planet",
+        "En tät samling av främmande planeter"
+      ],
+      "correct": 0,
+      "fact": "Nebulosor är enorma moln av gas och kosmiskt stoft som ofta fungerar som födelseplatser för nya stjärnor."
+    },
+    {
+      "q": "Vad är ett ljusår?",
+      "options": [
+        "Den tid det tar att nå solen",
+        "Den sträcka ljuset hinner på ett år",
+        "Ett mått på en stjärnas ljusstyrka"
+      ],
+      "correct": 1,
+      "fact": "Ett ljusår är en sträcka, nämligen den omåttligt långa väg som ljuset färdas under loppet av ett jordår."
+    },
+    {
+      "q": "Vilken roll spelar ultraviolett strålning här?",
+      "options": [
+        "Den kyler ner gasen till iskalla temperaturer",
+        "Den eroderar och formar gasmolnen",
+        "Den hindrar nya stjärnor från att bildas"
+      ],
+      "correct": 1,
+      "fact": "Energi från heta unga stjärnor sänder ut ultravioletta strålar som skulpterar och skingrar omgivande gas och stoft."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig ett jättestort moln av färgglad gas långt ute i rymden. Det glöder i vackra färger eftersom nya stjärnor föds där inne. Stjärnornas ljus skiner på gasen och bildar spännande former som liknar märkliga landskap.",
+    "nyborjare": "Denna bild från 2010 visar hjärtat av Lagunnebulosan, en enorm region där nya stjärnor bildas. Det är ett jättestort moln av vätgas och stoft som ligger fyra till fem tusen ljusår bort i stjärnbilden Skytten. Stark ultraviolett strålning från heta unga stjärnor lyser upp den omgivande gasen i en röd nyans och skulpterar molnen till märkliga former. Utan ett teleskop ser den svagt ut för blotta ögat som en grå fläck på natthimlen.",
+    "entusiast": "Lagunnebulosan, katalogiserad som Messier 8, sträcker sig över ett hundra ljusår i stjärnbilden Skytten. Bilden, som släpptes 2010 och är tagen med rymdteleskopet Hubble, fångar detaljer i detta enorma stjärnbildningsområde. Här kollapsar vätegasmoln och bildar protostjärnor vars ultravioletta strålning eroderar och skingrar materialet. Astronomer har upptäckt Herbig-Haro-objekt här, vilket är jetstrålar från unga stjärnor omgivna av akretionsskivor, vilket bekräftar teorier om stjärnbildning. Charles Messier upptäckte nebulosan på 1700-talet, men tidiga teleskop kunde bara ana de dramatiska strukturer som Hubble nu avslöjar."
+  },
+  "terms": [
+    {
+      "term": "nebulosa",
+      "explanation": "Ett enormt moln av gas och stoft i rymden där nya stjärnor ofta bildas."
+    },
+    {
+      "term": "ljusår",
+      "explanation": "Den sträcka som ljuset hinner färdas under ett helt jordår."
+    },
+    {
+      "term": "ultraviolett strålning",
+      "explanation": "En typ av energirik osynlig strålning som kommer från heta stjärnor."
+    },
+    {
+      "term": "akretionsskiva",
+      "explanation": "En roterande skiva av gas och stoft som samlas kring en ung stjärna."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a giant cloud of colorful gas far out in space. It glows in beautiful colors because new stars are being born inside. The starlight shines on the gas and creates exciting shapes that look like strange landscapes.",
+      "nyborjare": "This image from 2010 reveals the heart of the Lagoon Nebula, a massive region where new stars are born. It is a huge cloud of hydrogen gas and dust located four to five thousand light-years away in the constellation Sagittarius. Strong ultraviolet radiation from hot young stars lights up the surrounding gas in a red shade and sculpts the clouds into peculiar shapes. Without a telescope, it looks faint to the naked eye as a grey patch in the night sky.",
+      "entusiast": "The Lagoon Nebula, cataloged as Messier 8, spans one hundred light-years in the constellation Sagittarius. The image, released in 2010 and captured by the Hubble Space Telescope, reveals details in this enormous star-forming region. Here, hydrogen gas clouds collapse to form protostars whose ultraviolet radiation erodes and disperses the material. Astronomers have discovered Herbig-Haro objects here, which are jets from young stars surrounded by accretion discs, providing strong support for star formation theories. Charles Messier observed the nebula in the 18th century, but early telescopes could only hint at the dramatic structures now revealed by Hubble."
+    },
+    "terms": [
+      {
+        "term": "nebula",
+        "explanation": "An immense cloud of gas and dust in space where new stars are often born."
+      },
+      {
+        "term": "light-year",
+        "explanation": "The distance that light manages to travel during one full Earth year."
+      },
+      {
+        "term": "ultraviolet radiation",
+        "explanation": "A type of energetic invisible radiation emitted by hot stars."
+      },
+      {
+        "term": "accretion disc",
+        "explanation": "A rotating disk of gas and dust gathered around a young star."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a nebula?",
+        "options": [
+          "A cloud of gas and dust",
+          "The remnant of an exploded planet",
+          "A dense cluster of alien planets"
+        ],
+        "correct": 0,
+        "fact": "Nebulae are immense clouds of gas and cosmic dust that frequently act as nurseries for newborn stars."
+      },
+      {
+        "q": "What is a light-year?",
+        "options": [
+          "The time it takes to reach the Sun",
+          "The distance light travels in one year",
+          "A measure of a star's brightness"
+        ],
+        "correct": 1,
+        "fact": "A light-year is a measure of distance, specifically the immense path light travels during one Earth year."
+      },
+      {
+        "q": "What role does ultraviolet radiation play here?",
+        "options": [
+          "It cools the gas down to freezing temperatures",
+          "It erodes and shapes the gas clouds",
+          "It prevents new stars from forming"
+        ],
+        "correct": 1,
+        "fact": "Energy from hot young stars emits ultraviolet rays that sculpt and disperse the surrounding gas and dust."
+      }
+    ]
+  }
+}
