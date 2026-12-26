@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "Vinterstorm drabbade New England",
+  "title_en": "Nor'easter Pounds New England",
+  "place": "New England, USA",
+  "place_en": "New England, USA",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000811/GSFC_20171208_Archive_e000811~small.jpg",
+  "archive": true
+ },
+ {
   "date": "2026-12-25",
   "title": "Vulkanplymer reser sig över Etna",
   "title_en": "Volcanic Plumes Tower over Mount Etna",

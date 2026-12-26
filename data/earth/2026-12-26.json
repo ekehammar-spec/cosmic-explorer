@@ -1,0 +1,73 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-26",
+  "title": "Nor'easter Pounds New England",
+  "title_sv": "Vinterstorm drabbade New England",
+  "place": "New England, USA",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000811/GSFC_20171208_Archive_e000811~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000811/GSFC_20171208_Archive_e000811~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000811/GSFC_20171208_Archive_e000811~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000811",
+  "credit": "NASA Earth Observatory image by Jesse Allen, using VIIRS data from the Suomi National Polar-orbiting Partnership",
+  "source": "NASA Earth Observatory image by Jesse Allen, using VIIRS data from the Suomi National Polar-orbiting Partnership.",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000811",
+  "archive": true,
+  "px": [
+    1920,
+    1920
+  ],
+  "w": 640,
+  "h": 640,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgACADASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAABAECBQYHA//EACgQAAICAgEBBwUBAAAAAAAAAAECAxEABBIxBRMhIkFRYRQVMoGRsf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBI5ySFYeY9aPhhcEbSrd8V/wByOhoSrfQ5YkKJGtC/asBog7tAB7euCDTk3LPhw+RhsU0e5ry8CUdLDqeqnJDVh8ioPQdffApamo1kYiiMenaoXVMUk68z+FqT+q9RkfDsgERTKXhI6BqIGcdhtQUdcgMpPJieRIroMAX7hNr7cra8jqGBBBN2PnNT7Mm72CM0QWVSf5mU6cH1O4oAscgB85q+siLrDgKUADA//9k=",
+  "levels": {
+    "barn": "Bilden visar en stor och virvlande snöstorm som drabbade USA i januari 2015. Satelliten tog bilden mitt i natten med hjälp av månskenet och städernas lampor som lyser upp molnen. Snön föll i tjocka lager och täckte hela städer. Det blåste också väldigt mycket så att dörrar och gator blockerades. Många människor behövde stanna inomhus i värmen för att vara säkra medan den stora stormen drog förbi.",
+    "nyborjare": "I januari 2015 drog en kraftig och historisk vinterstorm, en så kallad nor'easter, in över nordöstra USA. Bilden är tagen av en satellit på natten och visar molnmassorna som sveper in över kusten. Den översta bilden är tagen i synligt ljus upplyst av månen och städernas ljus vars sken silar genom molntäcket. Den andra bilden visar samma område i långvågigt infrarött ljus där färgerna avslöjar låga temperaturer hos de snöproducerande molnen. Snödjupet nådde upp till sextio centimeter på många platser och vindarna nådde stormstyrka vilket orsakade översvämningar av vatten och is på gatorna i kustområdena.",
+    "entusiast": "Satellitbilden togs den 27 januari 2015 klockan 01:45 lokal tid av instrumentet VIIRS som står för Visible Infrared Imaging Radiometer Suite ombord på Suomi NPP-satelliten. Den övre bilden fångar den nattliga scenen genom svagt månljus och dämpade stadslampor som skyms av det tunga molntäcket från en kraftig nor'easter utanför USA:s östkust. Den nedre bilden visualiserar samma geografiska område med hjälp av långvågig infraröd strålning där ljusare nyanser markerar de lägre temperaturerna hos de moln som genererar stora snömängder. Forskare vid NASA Earth Observatory använder dessa mätningar för att analysera vädersystemets utbredning och intensitet. Händelsen beskrivs som en förlamande snöstorm som gav upphov till orkanliknande vindbyar och stormflod längs kusterna i Massachusetts och angränsande delar av New England."
+  },
+  "terms": [
+    {
+      "term": "nor'easter",
+      "explanation": "En kraftig storm som rör sig längs USA:s östkust med vindar från nordost."
+    },
+    {
+      "term": "Suomi NPP",
+      "explanation": "En satellit som samlar in miljö- och väderdata från rymden."
+    },
+    {
+      "term": "infraröd strålning",
+      "explanation": "Värmestrålning som instrument kan använda för att mäta molnens temperatur."
+    },
+    {
+      "term": "stormflod",
+      "explanation": "När vindar pressar havsvatten upp på land och orsakar översvämningar."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "The picture shows a large and swirling snowstorm that hit the United States in January 2015. The satellite took the picture in the middle of the night using moonlight and city lights to illuminate the clouds. Snow fell in thick layers and covered entire towns with white snow. The wind blew hard and blocked streets. Many people needed to stay indoors to stay safe while the big storm passed.",
+      "nyborjare": "In January 2015 a severe and historic winter blizzard called a nor'easter struck the northeastern United States. The satellite image was captured at night and shows the cloud masses sweeping over the coast. The top image is taken in visible light illuminated by the moon and city lights shining through the cloud cover. The second image shows the same scene in longwave infrared radiation where colors reveal the cold temperatures of the snow-producing clouds. Snow depth reached up to sixty centimeters in many areas and winds reached gale force causing floods of water and ice in coastal streets.",
+      "entusiast": "The satellite image was acquired on January 27, 2015, at 1:45 am local time by the VIIRS instrument which stands for Visible Infrared Imaging Radiometer Suite aboard the Suomi NPP satellite. The upper image captures the nocturnal scene using faint moonlight and muted city lights obscured by the heavy cloud cover of a powerful nor'easter off the East Coast of the United States. The lower image visualizes the same geographic area using longwave infrared radiation where brighter shades highlight the colder temperatures of the clouds generating massive snowfalls. Researchers at NASA Earth Observatory use these measurements to analyze the extent and intensity of the weather system. The event is described as a crippling winter blizzard that produced hurricane-force gusts and severe storm surges along the coastlines of Massachusetts and neighboring parts of New England."
+    },
+    "terms": [
+      {
+        "term": "Nor'easter",
+        "explanation": "A strong storm moving along the East Coast of the United States with winds from the northeast."
+      },
+      {
+        "term": "Suomi NPP",
+        "explanation": "A satellite that collects environmental and weather data from space."
+      },
+      {
+        "term": "Infrared radiation",
+        "explanation": "Thermal radiation that instruments can use to measure the temperature of clouds."
+      },
+      {
+        "term": "Storm surge",
+        "explanation": "When winds push ocean water onto land and cause coastal flooding."
+      }
+    ],
+    "place": "New England, USA"
+  }
+}
