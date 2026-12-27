@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "Tropiska stormen Isaac på natten",
+  "title_en": "Tropical Storm Isaac by Night",
+  "place": "Mexikanska golfen, USA",
+  "place_en": "Gulf Coast, United States",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001680/GSFC_20171208_Archive_e001680~small.jpg",
+  "archive": true
+ },
+ {
   "date": "2026-12-26",
   "title": "Vinterstorm drabbade New England",
   "title_en": "Nor'easter Pounds New England",

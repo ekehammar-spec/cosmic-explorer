@@ -1,0 +1,143 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-27",
+  "title": "Hubble views a spectacular supernova with interstellar material over 160,000 light-years away",
+  "title_sv": "Supernovaresten DEM L316A i Stora magellanska molnet",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000259/GSFC_20171208_Archive_e000259~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000259/GSFC_20171208_Archive_e000259~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000259/GSFC_20171208_Archive_e000259~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000259",
+  "credit": "NASA/GSFC",
+  "taken": "2017",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e000259",
+  "px": [
+    1920,
+    1811
+  ],
+  "w": 640,
+  "h": 603,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAeACADASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAwECBAb/xAAlEAACAgICAQIHAAAAAAAAAAABAgARAyESMUFRYQQTIkJxgaH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAYEQEAAwEAAAAAAAAAAAAAAAAAARESIf/aAAwDAQACEQMRAD8A4wYXdWscd0xED5R3YNDuMGYnmWMYKjYmOVjbHQFaPv8AqRuolkOJaq+vNaENlAB1ZB79ZsZVocbK2LAlcqDIjMBTD+blTKQyihfZvUjlzvdlfeVyfEMEKA0pINepGrhrmJvmAwHWtwW0Y8n0kNRFHzK5cjEBQ1igB+IYzgqRw2Pu8wmfY7qDXH//2Q==",
+  "quiz": [
+    {
+      "q": "Vad är en supernova?",
+      "options": [
+        "En stjärnas våldsamma och ljusstarka dödsexplosion",
+        "När en planet kolliderar med en måne",
+        "En ny stjärna som föds i ett gasmoln"
+      ],
+      "correct": 0,
+      "fact": "En supernova inträffar när en stjärna når slutet av sitt liv och exploderar med enorm kraft."
+    },
+    {
+      "q": "Vad är en vit dvärg?",
+      "options": [
+        "En ung stjärna som just har tänts",
+        "En tät rest av en död stjärna",
+        "En planet som kretsar kring en jättestjärna"
+      ],
+      "correct": 1,
+      "fact": "En vit dvärg är den tunga och kompakta rest som blir kvar när en medelstor stjärna dör."
+    },
+    {
+      "q": "Vad är Stora magellanska molnet?",
+      "options": [
+        "En nebulosa i Vintergatan",
+        "En komet på väg mot jorden",
+        "En galax som kretsar kring Vintergatan"
+      ],
+      "correct": 2,
+      "fact": "Stora magellanska molnet är en mindre satellitgalax som ligger som en nära granne till Vintergatan."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att en jättestor stjärna exploderar som ett jättestort fyrverkeri i rymden. Kvar blir glittrande moln av färgglad gas som sprider sig åt alla håll. Det ser ut som en vacker dimma som lyser i mörkret långt borta i en annan galax.",
+    "nyborjare": "Bilden visar resterna av en död stjärna som exploderade för länge sedan. Explosionen kallas en supernova och skickade ut varma gaser i rymden. Gasen bildar vackra moln som kallas nebulosor när den lyser upp. Det här objektet ligger omkring 160 000 ljusår bort i en galax som heter Stora magellanska molnet.",
+    "entusiast": "Denna observation från rymdteleskopet Hubble visar supernovaresten DEM L316A belägen i Stora magellanska molnet på ett avstånd av cirka 160 000 ljusår. Explosionen som gav upphov till resterna var av typen typ Ia, vilken uppstår när en vit dvärg drar till sig materia från en följeslagare tills den blir instabil. Det resulterande våldsamma energisläppet slungar ut stjärnans yttre lager i den omgivande interstellära materien i enorma hastigheter. När gasen rör sig genom rymden hettas den upp och joniseras, vilket skapar det svaga sken som Wide Field Camera 3 har fångat på bild."
+  },
+  "terms": [
+    {
+      "term": "supernova",
+      "explanation": "En extremt kraftsam och ljusstark explosion som inträffar när en stjärna dör."
+    },
+    {
+      "term": "nebulosa",
+      "explanation": "Ett stort moln av gas och stoft som svävar ute i rymden mellan stjärnorna."
+    },
+    {
+      "term": "vit dvärg",
+      "explanation": "En mycket kompakt och tät rest av en stjärna som har bränslet slut."
+    },
+    {
+      "term": "interstellär",
+      "explanation": "Det utrymme och den materia som finns beläget mellan stjärnorna i en galax."
+    },
+    {
+      "term": "joniserad",
+      "explanation": "Atomer eller molekyler som har förlorat eller tagit upp elektroner så de blivit laddade."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a giant star exploding like a huge firework out in space. It leaves behind glowing clouds of colorful gas that spread out in every direction. It looks like a beautiful fog shining in the dark far away in another galaxy.",
+      "nyborjare": "The image shows the remnants of a dead star that exploded a long time ago. This explosion is called a supernova, which sent hot gases rushing out into space. The gas forms glowing clouds known as nebulae. This object is located about 160,000 light-years away in a galaxy called the Large Magellanic Cloud.",
+      "entusiast": "This observation from the Hubble Space Telescope reveals the supernova remnant DEM L316A located within the Large Magellanic Cloud at a distance of roughly 160,000 light-years. The explosion that formed it was a Type Ia supernova, occurring when a white dwarf accretes enough material from a companion star to become unstable. The resulting violent energy release ejects the star's outer layers into the surrounding interstellar medium at immense speeds. As the expelled gas travels through space, it heats up and becomes ionized, producing the faint glow captured here by Wide Field Camera 3."
+    },
+    "terms": [
+      {
+        "term": "supernova",
+        "explanation": "An extremely powerful and luminous stellar explosion that occurs when a star dies."
+      },
+      {
+        "term": "nebula",
+        "explanation": "A vast cloud of gas and dust drifting in the space between stars."
+      },
+      {
+        "term": "white dwarf",
+        "explanation": "A very compact and dense remnant core left behind by a dead star."
+      },
+      {
+        "term": "interstellar",
+        "explanation": "The physical space and matter that exists between the stars within a galaxy."
+      },
+      {
+        "term": "ionized",
+        "explanation": "Atoms or molecules that have gained or lost electrons, acquiring an electrical charge."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a supernova?",
+        "options": [
+          "A star's violent and luminous death explosion",
+          "When a planet collides with a moon",
+          "A new star being born inside a gas cloud"
+        ],
+        "correct": 0,
+        "fact": "A supernova occurs when a star reaches the end of its life and explodes with immense power."
+      },
+      {
+        "q": "What is a white dwarf?",
+        "options": [
+          "A young star that has just ignited",
+          "The dense remnant of a dead star",
+          "A planet orbiting a giant star"
+        ],
+        "correct": 1,
+        "fact": "A white dwarf is the dense and compact core left behind when a medium-sized star dies."
+      },
+      {
+        "q": "What is the Large Magellanic Cloud?",
+        "options": [
+          "A nebula located inside the Milky Way",
+          "A comet heading towards Earth",
+          "A galaxy orbiting the Milky Way"
+        ],
+        "correct": 2,
+        "fact": "The Large Magellanic Cloud is a smaller satellite galaxy that orbits as a close neighbor to the Milky Way."
+      }
+    ]
+  }
+}

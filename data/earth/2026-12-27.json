@@ -1,0 +1,73 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-27",
+  "title": "Tropical Storm Isaac by Night",
+  "title_sv": "Tropiska stormen Isaac på natten",
+  "place": "Mexikanska golfen, USA",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001680/GSFC_20171208_Archive_e001680~large.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001680/GSFC_20171208_Archive_e001680~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001680/GSFC_20171208_Archive_e001680~orig.jpg",
+  "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001680",
+  "credit": "NASA Earth Observatory",
+  "source": "Credit: NASA Earth Observatory",
+  "src": "library",
+  "id": "GSFC_20171208_Archive_e001680",
+  "archive": true,
+  "px": [
+    1920,
+    1440
+  ],
+  "w": 640,
+  "h": 480,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAYACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCBAYD/8QAJhAAAgECBQQCAwAAAAAAAAAAAQIDABEEEhMhUQUGMYEiMkFhof/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBb27A0fQkYEDOxc7+ht6qci2ksMzMSbFth6phhIol6ZHhY9PVVAtiePJH7oxkDJBmTKmVfKjzQIsZDpo7u2ZlJAsdqzhvqG4sb3rSyK0kRYsGdfvxa9qRSRfMkD82oL69xrq5zhzGeFa4/tW37ggnitqlDwwNFFBzjMMq3SZbkgbON/VV8RHplywuVBJNFFB//2Q==",
+  "levels": {
+    "barn": "Bilden visar den stora stormen Isaac som snurrar över jorden på natten år 2012. Molnen lyser svagt eftersom månen skiner på dem från himlen. Man kan också se ljus från städerna som ligger nära vattnet. Satelliten tog bilden i mörkret för att hjälpa forskarna att se hur stormen rörde sig.",
+    "nyborjare": "År 2012 tog satelliten Suomi-NPP denna nattliga bild av den tropiska stormen Isaac och städerna längs USA:s kust mot Mexikanska golfen. Bilden togs strax efter midnatt med en speciell ljusförstärkande teknik som kallas dag-natt-band. Den kan fånga upp mycket svaga ljussignaler i våglängder från grönt till nära infrarött. Det gör att molnen syns tydligt i mörkret eftersom månens ljus speglas i dem.",
+    "entusiast": "Den 28 augusti 2012 fångade instrumentet Visible Infrared Imaging Radiometer Suite ombord på Suomi-NPP-satelliten denna bild av den tropiska stormen Isaac. Bilden togs strax efter lokal midnatt med hjälp av instrumentets så kallade dag-natt-band. Detta band är konstruerat för att upptäcka ljus i våglängder som sträcker sig från det gröna spektrumet till nära infrarött. Genom att använda ljusförstärkning kan instrumentet detektera svaga signaler i mörker, vilket i detta fall möjliggjorde att månskenet som belyste Isaacs moln kunde registreras tillsammans med ljuset från städerna vid Mexikanska golfen. Observationerna bidrar till det bredare vetenskapliga uppdraget vid NASA Goddard Space Flight Center, där forskning inom områden som geovetenskap och rymdfysik bedrivs för att främja kunskapen om vår planet och rymden."
+  },
+  "terms": [
+    {
+      "term": "Suomi-NPP",
+      "explanation": "En satellit som bar instrumentet för att fånga bilden av stormen."
+    },
+    {
+      "term": "Visible Infrared Imaging Radiometer Suite",
+      "explanation": "Ett instrument på satelliten som användes för att ta bilden."
+    },
+    {
+      "term": "NASA Goddard Space Flight Center",
+      "explanation": "Ett rymdforskningscenter som möjliggör NASA:s vetenskapliga uppdrag."
+    },
+    {
+      "term": "dag-natt-band",
+      "explanation": "En funktion på instrumentet som upptäcker svagt ljus i mörker."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This picture shows Tropical Storm Isaac swirling over Earth at night in the year 2012. The clouds glow softly because the moon is shining on them. You can also see the lights from cities near the water. A satellite took the picture in the dark to help scientists see how the storm moved at night.",
+      "nyborjare": "In 2012, the Suomi-NPP satellite captured this nighttime view of Tropical Storm Isaac and the cities along the United States Gulf Coast. The image was taken shortly after midnight using a special light-intensifying technology called the day-night band. It can detect very dim signals of light in wavelengths ranging from green to near-infrared, which makes the clouds visible in the dark by reflecting moonlight.",
+      "entusiast": "On August 28, 2012, the Visible Infrared Imaging Radiometer Suite aboard the Suomi-NPP satellite captured this image of Tropical Storm Isaac. The image was acquired shortly after local midnight using the instrument's day-night band, which detects light in wavelengths ranging from green to near-infrared. By using light intensification, the instrument can detect dim signals in the dark, in this case allowing moonlight illuminating Isaac's clouds to be recorded alongside city lights near the Gulf Coast. These observations contribute to the broader scientific mission conducted at the NASA Goddard Space Flight Center, where research within fields like Earth science advances our knowledge of the planet."
+    },
+    "terms": [
+      {
+        "term": "Suomi-NPP",
+        "explanation": "A satellite that carried the instrument used to capture the image."
+      },
+      {
+        "term": "Visible Infrared Imaging Radiometer Suite",
+        "explanation": "An instrument on the satellite used to take the picture."
+      },
+      {
+        "term": "NASA Goddard Space Flight Center",
+        "explanation": "A space flight center that enables NASA's scientific mission."
+      },
+      {
+        "term": "day-night band",
+        "explanation": "A band on the instrument that detects dim light in the dark."
+      }
+    ],
+    "place": "Gulf Coast, United States"
+  }
+}
