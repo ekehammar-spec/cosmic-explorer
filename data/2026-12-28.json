@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-28",
+  "title": "Starburst galaxy Messier 94",
+  "title_sv": "Stjärnbildande galaxen Messier 94",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/a-hubble-view-of-starburst-galaxy-messier-94_22411319925_o/a-hubble-view-of-starburst-galaxy-messier-94_22411319925_o~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/a-hubble-view-of-starburst-galaxy-messier-94_22411319925_o/a-hubble-view-of-starburst-galaxy-messier-94_22411319925_o~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/a-hubble-view-of-starburst-galaxy-messier-94_22411319925_o/a-hubble-view-of-starburst-galaxy-messier-94_22411319925_o~orig.jpg",
+  "link": "https://images.nasa.gov/details/a-hubble-view-of-starburst-galaxy-messier-94_22411319925_o",
+  "credit": "NASA/GSFC",
+  "taken": "2015",
+  "src": "library",
+  "id": "a-hubble-view-of-starburst-galaxy-messier-94_22411319925_o",
+  "px": [
+    1280,
+    1253
+  ],
+  "w": 640,
+  "h": 626,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAfACADASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAABQYCAwT/xAAkEAABBAEEAgIDAAAAAAAAAAABAAIEEQMSITFRBSJBYVJikf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABkRAQEAAwEAAAAAAAAAAAAAAAEAAhExIf/aAAwDAQACEQMRAD8AOwYXEepAv6C62xKZWqz+yziMGqulQRoOPJhJedgjkjUN0dKhndzWhpB3FoGZi0OfY2BVx5DC1upp3uwCpjyuABg7PKd9nGViyfZlXfQTGLyDgNLQHD8rpRcaURSUZLtvzZN30p2b1KSMrsr9ThZ+uAhJ7tdWNm/Pa35Jnrwf6ipUovFcNHAWgCirf//Z",
+  "quiz": [
+    {
+      "q": "Vad är en stjärnbildande ring i en galax?",
+      "options": [
+        "Ett område där nya stjärnor föds i snabb takt",
+        "En ring av gamla svarta hål runt kärnan",
+        "En skugga från en förbipasserande dvärggalax"
+      ],
+      "correct": 0,
+      "fact": "En stjärnbildande ring uppstår när tryckvågor komprimerar gas och damm så att nya stjärnor skapas i hög takt."
+    },
+    {
+      "q": "Hur långt bort ligger galaxen Messier 94?",
+      "options": [
+        "16 000 ljusår",
+        "16 miljoner ljusår",
+        "16 miljarder ljusår"
+      ],
+      "correct": 1,
+      "fact": "Messier 94 ligger på ett avstånd av ungefär 16 miljoner ljusår från jorden."
+    },
+    {
+      "q": "Vad är det som sätter igång stjärnbildningen i ringen?",
+      "options": [
+        "Strålning från supermassiva svarta hål",
+        "Tryckvågor som drar fram genom gasen",
+        "Kollisioner med närliggande spiralgalaxer"
+      ],
+      "correct": 1,
+      "fact": "En tryckvåg som rör sig utåt från galaxens centrum pressar samman gas och damm så stjärnor kan bildas."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig en jättestor snurra i rymden som lyser av miljarder solar. Det här är galaxen Messier 94, och den ser ut som en lysande ring av glitter. I den ringen föds massor av nya, pigga stjärnor hela tiden. Det är som ett jättestort fyrverkeri som aldrig tar slut, där gas och stoft klumpar ihop sig tills det tänds nya små solar.",
+    "nyborjare": "Bilden visar galaxen Messier 94, som befinner sig omkring sexton miljoner ljusår bort i stjärnbilden Jakthundarna. Runt galaxens mitt syns en ljusstark ring där stjärnor bildas i mycket hög takt. Denna så kallade stjärnbildande ring uppstår troligen på grund av en tryckvåg som rör sig utåt från galaxens centrum. När tryckvågen drar fram pressas gas och stoft samman i tätare moln, vilket gör att tyngdkraften kan dra ihop materialet tills temperaturen blir tillräckligt hög för att nya stjärnor ska födas.",
+    "entusiast": "Messier 94 är ett fascinerande objekt beläget cirka sexton miljoner ljusår från jorden i stjärnbilden Jakthundarna. Galaxen kännetecknas av en distinkt och ljusstark stjärnbildande ring som omger en lugnare central region. Denna ring karaktäriseras av en extremt hög stjärnbildningshastighet och rymmer en stor population unga, massiva stjärnor. Den dynamiska processen bakom denna struktur anses vara en tryckvåg som fortplantar sig radiellt utåt från det galaktiska centrumet. Denna chockvåg komprimerar det interstellära medium som består av gas och damm, vilket ökar det lokala trycket och densiteten. När densiteten i molnen når ett tröskelvärde övervinner gravitationen det inre trycket, vilket leder till kollaps och stjärnbildning."
+  },
+  "terms": [
+    {
+      "term": "galax",
+      "explanation": "Ett enormt system i rymden som binder samman miljarder stjärnor, gas, damm och mörk materia med hjälp av gravitation."
+    },
+    {
+      "term": "ljusår",
+      "explanation": "Det avstånd som ljuset färdas på ett helt år, vilket motsvarar nästan tio biljoner kilometer."
+    },
+    {
+      "term": "tryckvåg",
+      "explanation": "En snabb och kraftig tryckförändring som rör sig genom ett medium och komprimerar det."
+    },
+    {
+      "term": "tyngdkraft",
+      "explanation": "En attraherande kraft som drar mot varandra föremål som har massa."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a giant spinning wheel in space that glows with billions of suns. This is the galaxy Messier 94, and it features a bright ring of glitter. In that ring, lots of new and lively stars are born all the time. It is like a giant, never-ending fireworks show where gas and dust clump together until brand new little suns light up.",
+      "nyborjare": "The image shows the galaxy Messier 94, located about sixteen million light-years away in the small northern constellation of the Hunting Dogs. Around the bright center lies a luminous ring where stars are forming at a high rate. This ring is likely caused by a pressure wave moving outward from the galactic center. As the wave travels, it compresses gas and dust into denser clouds, allowing gravity to pull the material together until temperatures become high enough for new stars to be born.",
+      "entusiast": "Messier 94 is a fascinating galaxy situated approximately sixteen million light-years from Earth within the constellation Canes Venatici. The galaxy is distinguished by a bright starburst ring encircling its inner region, characterized by a remarkably high rate of star formation and a large population of young, massive stars. The physical mechanism driving this morphology is believed to be a pressure wave propagating outward from the galactic center. This disturbance compresses the surrounding interstellar medium, increasing local density until gravitational forces overcome thermal pressure and trigger widespread stellar collapse."
+    },
+    "terms": [
+      {
+        "term": "galaxy",
+        "explanation": "A massive system bound together by gravity containing billions of stars, gas, dust, and dark matter."
+      },
+      {
+        "term": "light-year",
+        "explanation": "The distance that light travels in one Earth year, measuring nearly ten trillion kilometers."
+      },
+      {
+        "term": "pressure wave",
+        "explanation": "A rapid disturbance that travels through a medium, compressing the material in its path."
+      },
+      {
+        "term": "gravity",
+        "explanation": "A natural phenomenon by which all things with mass are brought toward one another."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a starburst ring in a galaxy?",
+        "options": [
+          "An area where new stars form rapidly",
+          "A ring of old black holes",
+          "A shadow from a passing dwarf galaxy"
+        ],
+        "correct": 0,
+        "fact": "A starburst ring forms when pressure waves compress gas and dust, creating new stars at a high rate."
+      },
+      {
+        "q": "How far away is the galaxy Messier 94?",
+        "options": [
+          "16,000 light-years",
+          "16 million light-years",
+          "16 billion light-years"
+        ],
+        "correct": 1,
+        "fact": "Messier 94 is located at a distance of about 16 million light-years from Earth."
+      },
+      {
+        "q": "What triggers star formation in the ring?",
+        "options": [
+          "Radiation from supermassive black holes",
+          "Pressure waves moving through the gas",
+          "Collisions with nearby spiral galaxies"
+        ],
+        "correct": 1,
+        "fact": "A pressure wave moving outward from the galactic center compresses gas and dust to form stars."
+      }
+    ]
+  }
+}

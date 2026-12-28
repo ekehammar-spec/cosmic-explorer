@@ -1,0 +1,68 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-28",
+  "title": "Counting Down to 2027: Four",
+  "title_sv": "Nedräkning till 2027: Fyra",
+  "place": "Utah, USA",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+  "credit": "NASA Earth Observatory",
+  "source": "NASA Earth Observatory images by Michala Garrison, using Landsat data from the U.S. Geological Survey .",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+  "w": 432,
+  "h": 480,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgAB0DASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EACMQAAICAQQCAgMAAAAAAAAAAAECABEhAxIxUQRhIkFCcZH/xAAYAQADAQEAAAAAAAAAAAAAAAABAgMABf/EABoRAAMAAwEAAAAAAAAAAAAAAAABEQIDMTL/2gAMAwEAAhEDEQA/ACDgHbggfUaoeyUz6iSgLE5oepXpso03/IigRU541jpP5Kk1+v5Equ27Alvkg7Plm88yApZJJ56gfCW2tVFDDaxrk8EwxqoVYtg9mC7rm6Y9QFWwtg9iF8KZeWUli6EgY+pleTrkapUE49zQd12nPGJnPQcmwL9czITbVikf/9k=",
+  "levels": {
+    "barn": "Titta på den här roliga bilden som liknar siffran fyra. Det är en flod som slingrar sig genom landskapet i USA. De gröna fälten visar växter som växer nära vattnet. Floden heter Bear River och den gör en stor sväng för att sedan rinna vidare genom dalar och skogar. Det ser lite ut som en grön och brun karta från ett äventyrsspel.",
+    "nyborjare": "Bilden visar en del av floden Bear River i västra USA, där den rinner genom Utah och Wyoming. Satellitbilden är tagen med en falsk färgteknik där vegetation framträder i klargrönt, medan bar mark och sparsamt bevuxna områden syns i ljusbrunt. Floden syns som en tunn blå linje som slingrar sig fram i dalgången. Vattendraget omges av jordbruksmark och våtmarker där det odlas grödor som alfalfa och hö. Floden gör en stor U-sväng eftersom lavaflöden i sydöstra Idaho för länge sedan tvingade vattnet att ändra riktning.",
+    "entusiast": "Denna falskfärgade bild är fångad den 25 september 2026 med instrumentet OLI på satelliten Landsat 9. Genom att använda bandkombinationen 7-5-4 framhävs vegetation i klargrönt medan bar sten och gles vegetation framstår som ljusbrun. Dalgången tillhör övre Bear River i Utah och Wyoming, där floden fyller Woodruff Narrows Reservoir i Wyoming innan den gör en tvär sväng in i Utah. Bear River kännetecknas av ett flodplan med intensiv jordbruksaktivitet, inklusive översvämningsbevattning för odling av alfalfa och hö, vilket registreras i jordbruksdepartementets årliga karteringar. Historiskt sett rann floden vidare till Snake River och Stilla havet, men vulkaniska utbrott för omkring 55 000 år sedan skapade lavaflöden som blockerade vägen. Detta tvingade floden att vända söderut in i Bonneville-bäckenet, vilket gör den till Nordamerikas längsta oavbrutet rinnande flod som inte når något hav."
+  },
+  "terms": [
+    {
+      "term": "Landsat 9",
+      "explanation": "En jordobservationssatellit som används för att samla in data om planetens yta och miljöförändringar."
+    },
+    {
+      "term": "Woodruff Narrows Reservoir",
+      "explanation": "En reservoar i Wyoming som fylls på av det norrut rinnande vattnet i Bear River."
+    },
+    {
+      "term": "Operational Land Imager",
+      "explanation": "Ett instrument ombord på Landsat 9 som skapar detaljerade bilder av jorden i flera våglängdsband."
+    },
+    {
+      "term": "Bonneville-bäckenet",
+      "explanation": "Ett geologiskt område dit Bear River leddes efter vulkaniska utbrott och som idag inrymmer Great Salt Lake."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at this fun picture that looks like the number four. It is a river winding through the landscape in the United States. The green fields show plants growing near the water. The river is called Bear River and it makes a big turn before flowing further through valleys.",
+      "nyborjare": "The image shows a portion of the Bear River in the western United States as it flows through Utah and Wyoming. The satellite image uses a false-color technique where vegetation appears bright green, while bare rock and sparsely vegetated land look light brown. The river appears as a thin blue line meandering through the valley bottom, surrounded by agricultural land and wetlands where crops like alfalfa and hay are grown.",
+      "entusiast": "This false-color image was acquired on September 25, 2026, using the OLI instrument on Landsat 9. By using band combination 7-5-4, vegetation is highlighted in bright green while bare rock and sparse land appear light brown. The upper Bear River valley features extensive agricultural land utilizing flood irrigation for crops such as alfalfa. Historically, the river drained toward the Pacific Ocean until volcanic eruptions and lava flows around 55,000 years ago diverted it into the Bonneville Basin, making it North America's longest continuously flowing river that does not reach an ocean."
+    },
+    "terms": [
+      {
+        "term": "Landsat 9",
+        "explanation": "An Earth observation satellite used to collect data regarding the planet's surface and environmental changes."
+      },
+      {
+        "term": "Woodruff Narrows Reservoir",
+        "explanation": "A reservoir in Wyoming that is filled by the northward-flowing waters of the Bear River."
+      },
+      {
+        "term": "Operational Land Imager",
+        "explanation": "An instrument aboard Landsat 9 that captures detailed images of the Earth across multiple spectral bands."
+      },
+      {
+        "term": "Bonneville Basin",
+        "explanation": "A geological basin where the Bear River was diverted following volcanic activity, eventually feeding the Great Salt Lake."
+      }
+    ],
+    "place": "Utah, USA"
+  }
+}
