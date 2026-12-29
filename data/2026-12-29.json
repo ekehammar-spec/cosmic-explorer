@@ -1,0 +1,139 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-29",
+  "title": "The Rings and Moons of Uranus",
+  "title_sv": "Uranus ringar och månar",
+  "media_type": "image",
+  "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/uranus.jpg",
+  "thumb": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/uranus.jpg",
+  "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/uranus.jpg",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+  "credit": "NASA, ESA, CSA, STScI",
+  "taken": "2023",
+  "src": "apod",
+  "id": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+  "w": 1280,
+  "h": 925,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAXACADASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAUHAQIG/8QAJhAAAQMDBAEEAwAAAAAAAAAAAQACAwURIQQSE1FBBhQiYTFigf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABgRAQEBAQEAAAAAAAAAAAAAAAEAAhEx/9oADAMBAAIRAxEAPwCfbD4Tuj0OXWxmZ7mww3tvecE9DtJY3HcPOVS6Jxe20RI+HG38eMndb7vZbxk1FuOqnp+XQsEocyWEmwew4v0ekmeA02VN9SHTey13CRx8bc/vfH9spnKDuWdHIWGANNynVMr8ujjMTmMlhJvseL57HSEKClbWsVubXMZGA2KJuRGwWF+/tJtxKEK96zy//9k=",
+  "quiz": [
+    {
+      "q": "Vad är unikt med planeten Uranus rotation kring sin axel?",
+      "options": [
+        "Den snurrar snabbare än alla andra planeter.",
+        "Den rullar fram nästan helt på sidan.",
+        "Den har stannat och roterar inte alls."
+      ],
+      "correct": 1,
+      "fact": "Uranus har en extrem axellutning på 98 grader och roterar därför nästan helt på sidan jämfört med banplanet."
+    },
+    {
+      "q": "Varifrån kommer namnen på de flesta av Uranus månar?",
+      "options": [
+        "Från figurer i verk av William Shakespeare.",
+        "Från grekiska och romerska havsgudar.",
+        "Från berömda astronomer och vetenskapsmän."
+      ],
+      "correct": 0,
+      "fact": "Till skillnad från andra planeters månar är Uranus månar döpta efter litterära figurer skapade av Shakespeare och Alexander Pope."
+    },
+    {
+      "q": "Vilken sorts planet klassas Uranus som i vårt solsystem?",
+      "options": [
+        "En stenig markplanet.",
+        "En ren gasjätte utan is.",
+        "En isjätte rik på tunga gaser."
+      ],
+      "correct": 2,
+      "fact": "Uranus och Neptunus kallas isjättar eftersom deras inre till stor del består av tyngre ämnen som vatten, ammoniak och metanis."
+    }
+  ],
+  "levels": {
+    "barn": "Titta på den här häftiga bilden på planeten Uranus! Den ser ut som ett glödande klot med tunna ringar runt sig, nästan som en skimrande rockring på en gymnast. Runt planeten svävar också flera små månar som glittrande prickar. Uranus är en riktigt iskall jätte långt ute i rymden. Dessutom är den lite knasig, för den snurrar inte upprätt som jorden utan rullar fram på sidan som en bowlingklot längs sin bana.",
+    "nyborjare": "Den här bilden togs år 2023 av det kraftfulla James Webb-teleskopet i osynligt infrarött ljus. Planeten Uranus framträder här med sina dammiga, vertikala ringar och flera av sina tjugonio kända månar. Uranus skiljer sig från solsystemets övriga planeter genom sin extrema lutning. Dess rotationsaxel lutar hela 98 grader, vilket gör att den i praktiken rullar fram på sidan längs sin bana runt solen. Uranus klassas som en isjätte eftersom dess inre främst består av en tät blandning av vatten, metan och ammoniak ovanpå en stenig kärna. Det metanrika molntäcket ger planeten dess karakteristiska utseende.",
+    "entusiast": "År 2023 fångade rymdteleskopet James Webb denna detaljrika vy av Uranus med kameran NIRCam. Genom observationer i nära infrarött ljus framträder detaljer som är omöjliga att se med blotta ögat. Uranus har tretton kända ringar, och här syns den extremt ljussvaga inre Zetaringen tillsammans med de ljusare huvudringarna och flera mindre månar. Uranus extrema banlutning på 97,8 grader tros vara resultatet av en våldsam kollision med en protoplanet under solsystemets tidiga bildningsskede. Denna unika geometri leder till extrema årstider som varar i över två decennier vardera, eftersom varje pol pekar direkt mot solen under delar av planetens 84 år långa omloppsbana. Uranus klassas tillsammans med Neptunus som en isjätte, karakteriserad av en mantel med flyktiga ämnen som vatten, ammoniak och metan under högt tryck snarare än det väte- och heliumdominerade djupet hos Jupiter och Saturnus. Webb-teleskopets känslighet öppnar nya möjligheter att kartlägga atmosfärens dynamik och de komplexa gravitationsväxlingarna bland månarna, vilka följer Keplers rörelselagar med stor precision."
+  },
+  "terms": [
+    {
+      "term": "isjätte",
+      "explanation": "En typ av jätteplanet som huvudsakligen består av tyngre flyktiga ämnen som vatten, ammoniak och metanis snarare än ren vätgas."
+    },
+    {
+      "term": "infrarött ljus",
+      "explanation": "Elektromagnetisk strålning med längre våglängd än synligt ljus, som ofta uppfattas som värme och kan tränga igenom kosmiskt stoft."
+    },
+    {
+      "term": "rotationsaxel",
+      "explanation": "Den tänkta linje genom en himlakropps mittpunkt kring vilken kroppen roterar ett varv per dygn."
+    },
+    {
+      "term": "ringar",
+      "explanation": "Tunna skivor av stoft, grus och isblock som kretsar i en samlad bana runt en planet."
+    },
+    {
+      "term": "James Webb-teleskopet",
+      "explanation": "Ett avancerat rymdteleskop uppskjutet 2021 som är specialiserat på att observera universum i infraröda våglängder."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at this amazing photo of the planet Uranus! It looks like a glowing ball surrounded by narrow rings, just like a shiny hula hoop. Several little moons float around the planet like bright dots. Uranus is a super cold giant out in deep space. It is also quite funny, because it does not spin upright like Earth. Instead, it rolls along on its side like a bowling ball traveling around the Sun.",
+      "nyborjare": "Captured in 2023 by the James Webb Space Telescope, this view reveals Uranus in invisible infrared light. The image shows the planet with its dusty, vertical rings and several of its twenty-nine known moons. Uranus stands out because of its extreme tilt. Its rotational axis is tilted by 98 degrees, meaning it essentially rolls on its side along its orbital path. Uranus is classified as an ice giant because most of its mass consists of dense fluid materials like water, methane, and ammonia surrounding a rocky core. High-altitude clouds and atmospheric bands become visible through infrared observations.",
+      "entusiast": "In 2023, the James Webb Space Telescope utilized its NIRCam instrument to produce this remarkable view of Uranus in near-infrared light. The image clearly resolves eleven of the planet's thirteen rings, including the elusive, diffuse Zeta ring, alongside several inner moons. Uranus's dramatic 97.8-degree axial tilt is widely hypothesized to stem from a colossal impact with an Earth-sized protoplanet during the late accretion phase of the Solar System. This sideways orientation yields extreme 42-year seasons of continuous sunlight or darkness across each pole during its 84-year orbit. As an ice giant, Uranus differs markedly from gas giants like Jupiter and Saturn, hosting a mantle rich in volatile compounds under extreme pressure. Webb's spectral sensitivity allows astronomers to observe storm systems and test gravitational interactions among the moons, which strictly follow Keplerian orbital mechanics."
+    },
+    "terms": [
+      {
+        "term": "ice giant",
+        "explanation": "A massive planet composed mostly of elements heavier than hydrogen and helium, such as water, ammonia, and methane."
+      },
+      {
+        "term": "infrared light",
+        "explanation": "Electromagnetic radiation with wavelengths longer than visible red light, ideal for detecting cooler objects and dust structures."
+      },
+      {
+        "term": "rotational axis",
+        "explanation": "The imaginary line through the center of a celestial body around which that body rotates."
+      },
+      {
+        "term": "rings",
+        "explanation": "Thin orbital disks of dust, rock fragments, and ice orbiting around a planet."
+      },
+      {
+        "term": "James Webb Space Telescope",
+        "explanation": "A premier space observatory launched in 2021 designed to observe the universe primarily in infrared wavelengths."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is unique about Uranus's rotation compared to other planets?",
+        "options": [
+          "It spins faster than all other planets.",
+          "It rolls almost entirely on its side.",
+          "It has stopped and does not spin."
+        ],
+        "correct": 1,
+        "fact": "Uranus has an extreme axial tilt of 98 degrees, causing it to orbit the Sun on its side."
+      },
+      {
+        "q": "Where do the names of most of Uranus's moons come from?",
+        "options": [
+          "From characters in works by William Shakespeare.",
+          "From Greek and Roman gods of the sea.",
+          "From famous astronomers and historical scientists."
+        ],
+        "correct": 0,
+        "fact": "Unlike other planetary moons, those of Uranus are named after literary figures created by Shakespeare and Alexander Pope."
+      },
+      {
+        "q": "What type of planet is Uranus categorized as?",
+        "options": [
+          "A rocky terrestrial planet.",
+          "A gas giant lacking heavy elements.",
+          "An ice giant rich in heavier materials."
+        ],
+        "correct": 2,
+        "fact": "Uranus and Neptune are classified as ice giants because their interiors are dominated by water, ammonia, and methane ices."
+      }
+    ]
+  }
+}

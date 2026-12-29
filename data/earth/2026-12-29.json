@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-29",
+  "title": "Counting Down to 2027: Three",
+  "title_sv": "Nedräkning till 2027: Siffran tre vid Holuhraun",
+  "place": "Island",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+  "credit": "NASA Earth Observatory/Jesse Allen",
+  "source": "NASA Earth Observatory images by Jesse Allen, using Landsat data from the U.S. Geological Survey , and adapted for this publication by Michala Garrison.",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+  "w": 432,
+  "h": 480,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgAB0DASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQQGA//EACYQAAICAQMCBgMAAAAAAAAAAAECAxEABAUhEjETFCIyQVFhkcH/xAAWAQEBAQAAAAAAAAAAAAAAAAAFBAb/xAAfEQACAwABBQEAAAAAAAAAAAABAgADERIEBSFBYaH/2gAMAwEAAhEDEQA/ANIXNVkm4kDRSdTBQRVkXWUNweeMA3fUGRXQzOEjamIAA/fziLnFMx3TKXtHwy6BhFpwxAUyU1jnEBUgBZQfzWZzSahvIxCRwengD7F1ljbl00EXj6rthG5Nvx3yI7rI/G0LtGoL3XSeLzJa1XSJ0MVxE0CB/Mb3J544y8DEEgggfOEpNJKPca9pBHOWXuyHIF26mu9eXv8AdnTbNBFqdtngk9MzJUbdug98mj0svhgO4BHF/eNbarAHtx8VnCLTREMS5jJY+leKyQqCNjquRqz/2Q==",
+  "levels": {
+    "barn": "Här ser du en satellitbild tagen från rymden över Island. I bilden syns en mörk form som påminner om siffran tre.\n\nDet svarta området är ett stort fält av stelnad lava från ett vulkanutbrott. Runt omkring ligger vit och ljusblå snö. Även om vintern kom med mycket snö så höll sig lavan fortfarande så varm att snön smälte bort från den. Förut rann glödande orange lava här, men nu har den svalnat och blivit till hård svart sten.",
+    "nyborjare": "Satellitbilden visar lavafältet Holuhraun på Island. Bilden är tagen i falska färger med infrarött ljus för att göra temperaturskillnader tydliga.\n\nDet mörka, slingrande mönstret består av stelnad basaltisk bergart från ett utbrott som pågick mellan augusti 2014 och februari 2015. Runt omkring ligger snötäckt mark. Fastän snön bäddade in landskapet var lavan fortfarande tillräckligt varm under våren 2015 för att snön inte skulle kunna lägga sig på fältet.\n\nUtbrottet matades av magmakammaren under vulkanen Bardarbunga och spred ut omkring 1,4 kubikkilometer lava över en yta på 85 kvadratkilometer. Det nyskapade fältet är mellan 10 och 14 meter tjockt och gav upphov till flera nya kratrar.",
+    "entusiast": "Satellitbilden fångades av instrumentet Operational Land Imager (OLI) ombord på Landsat 8 den 2 april 2015. Bilden är en färgkomposit som kombinerar kortvågigt infrarött, nära infrarött och synligt rött ljus (OLI-band 6, 5 och 4). Denna våglängdskombination gör det möjligt att se genom plymer av ånga och gas, samtidigt som den framhäver termiska variationer i lavan.\n\nDen 28 februari 2015 förklarade isländska myndigheter att utbrottet vid Holuhraun var över. Under de sex månader som aktiviteten pågick vällde nästan 1,4 kubikkilometer lava ut ur sprickan. Det resulterande lavafältet täcker en yta på 85 kvadratkilometer och har en genomsnittlig tjocklek på 10 till 14 meter.\n\nPå bilden syns det kalla omgivande landskapet täckt av snö, medan det mörka basaltfältet fortfarande avstrålade tillräckligt med restvärme för att förhindra snöackumulation. Holuhraun matades från magmakammaren under vulkanen Bardarbunga. Mätningar visade att Bardarbungas kaldera började höja sig igen efter utbrottet, vilket tyder på att magma åter kan samlas på djupet och att framtida vulkanisk aktivitet inte kan uteslutas."
+  },
+  "terms": [
+    {
+      "term": "falska färger",
+      "explanation": "En metod där osynliga våglängder som infrarött ljus visas med synliga färger för att framhäva detaljer."
+    },
+    {
+      "term": "Operational Land Imager",
+      "explanation": "Ett optiskt instrument på satelliten Landsat 8 som samlar in bilder i synligt och infrarött ljus."
+    },
+    {
+      "term": "basaltisk",
+      "explanation": "Beskriver en mörk, finkornig bergart som bildas när het och lättflytande lava från vulkaner stelnar."
+    },
+    {
+      "term": "kaldera",
+      "explanation": "En stor kittelformad fördjupning i marken som uppstår när en vulkan faller samman ovanför en tömd magmakammare."
+    },
+    {
+      "term": "magmakammare",
+      "explanation": "Ett stort underjordiskt hålrum där smält sten samlas innan den når jordytan genom ett vulkanutbrott."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "This satellite image from space shows part of Iceland. You can see a dark shape that looks just like the number three.\n\nThe black area is hardened lava from a recent volcanic eruption. All around it, the ground is covered in cold white snow. Even though winter brought lots of snow, the dark lava rocks stayed warm enough to melt it away. Not long before this picture was taken, glowing orange lava flowed across the ground.",
+      "nyborjare": "This satellite view shows the Holuhraun lava field in Iceland. The scene uses false colors based on infrared light to clearly highlight differences in temperature.\n\nThe dark shapes represent cooled basaltic rock from an eruption that lasted from August 2014 until February 2015. While snow covers the surrounding landscape, the newly formed lava field remained warm enough months later to prevent significant snow from accumulating.\n\nThe eruption was fed by magma beneath the Bardarbunga volcano. It extruded nearly 1.4 cubic kilometers of lava over an area of 85 square kilometers, creating a rock layer 10 to 14 meters thick along with several new craters.",
+      "entusiast": "Captured by the Operational Land Imager (OLI) aboard the Landsat 8 satellite on April 2, 2015, this false-color scene combines shortwave infrared, near infrared, and red light (OLI bands 6-5-4). This spectral combination easily penetrates plumes of steam and volcanic gas while delineating subtle temperature signatures.\n\nIcelandic authorities declared the Holuhraun eruption officially over on February 28, 2015. During its active phase, the fissure system extruded approximately 1.4 cubic kilometers of lava, blanketing 85 square kilometers with a layer averaging 10 to 14 meters in thickness.\n\nIn this spring scene, snow blankets the cold Icelandic landscape, but residual heat radiating from the freshly formed basaltic lava field prevented snow accumulation, leaving the dark formation exposed. The eruption was fed by magma from the Bardarbunga caldera, where post-eruption inflation indicated that magma was accumulating in the subsurface chamber once again."
+    },
+    "terms": [
+      {
+        "term": "false-color",
+        "explanation": "An image processing technique displaying non-visible wavelengths, like infrared, as visible colors to emphasize surface features."
+      },
+      {
+        "term": "Operational Land Imager",
+        "explanation": "An imaging sensor on the Landsat 8 satellite that measures Earth's surface across visible and infrared bands."
+      },
+      {
+        "term": "basaltic",
+        "explanation": "Referring to dark, dense igneous rock formed by the cooling of low-viscosity lava on the surface."
+      },
+      {
+        "term": "caldera",
+        "explanation": "A large depression created when the ground collapses above an emptying subterranean magma chamber during volcanic activity."
+      },
+      {
+        "term": "magma chamber",
+        "explanation": "A reservoir beneath Earth's crust where molten rock collects before it erupts onto the surface."
+      }
+    ],
+    "place": "Iceland"
+  }
+}
