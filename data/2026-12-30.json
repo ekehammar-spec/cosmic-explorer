@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-30",
+  "title": "Webb Telescope Brings Hidden Stars to Light",
+  "title_sv": "Webbteleskopet avslöjar dolda stjärnor",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
+  "link": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+  "credit": "NASA",
+  "taken": "",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+  "px": [
+    1600,
+    1050
+  ],
+  "w": 480,
+  "h": 315,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAVACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgP/xAAiEAACAQMFAAMBAAAAAAAAAAABAgMABBEFEiExQSJRYeH/xAAYAQACAwAAAAAAAAAAAAAAAAACBAABA//EABwRAAICAwEBAAAAAAAAAAAAAAECAAMRITEEIv/aAAwDAQACEQMRAD8AyFvERIBnex4xVK5smjs2YMRuK/HHY/lJ2VxGsokcZGfDjFaWMxT2alAXDMSVPYA6qWkquRuHSA7hScSJp9pwQY1c4IUseBjk0neQxMpzwyngeGn5WaKYAlo8H6wQK4wrFPdsJshDnA7yfKClmbs19SIp+JIUbVBB/ar6bqEuxYW5Ung+iiimK9nBij8zGdVAKxNjtdx9qUblkfcFGQMUUVTAKdQkJYbn/9k=",
+  "quiz": [
+    {
+      "q": "Varför kan infraröda teleskop som Webb se stjärnor inuti stoftmoln?",
+      "options": [
+        "Infrarött ljus tränger genom stoftet bättre.",
+        "Stoftet reflekterar bara ultraviolett strålning.",
+        "Infraröda kameror tar bort gasen digitalt."
+      ],
+      "correct": 0,
+      "fact": "Infraröd strålning har längre våglängder som inte sprids lika lätt av kosmiska stoftkorn, vilket gör stoftet genomskinligt."
+    },
+    {
+      "q": "Vad kallas ett stort kosmiskt moln av gas och stoft?",
+      "options": [
+        "En kvasar.",
+        "En nebulosa.",
+        "En pulsar."
+      ],
+      "correct": 1,
+      "fact": "En nebulosa är en interstellär ansamling av gas och stoft där nya stjärnor ofta bildas."
+    },
+    {
+      "q": "Vad kallas en stjärna under sitt allra tidigaste utvecklingsskede?",
+      "options": [
+        "Vit dvärg",
+        "Supernova",
+        "Protostjärna"
+      ],
+      "correct": 2,
+      "fact": "En protostjärna är ett tätt gasklot som dras samman av gravitationen innan kärnfusionen har startat i centrum."
+    }
+  ],
+  "levels": {
+    "barn": "Titta på det glödande rymdmolnet! Det kallas för en nebulosa. Den fungerar som en gigantisk vagga för nyfödda stjärnor.\n\nMolnet ligger ungefär 200 000 ljusår bort från oss, i en liten granngalax. Där inne gömmer sig massor av rymdbebisar, som kallas protostjärnor. Vanligtvis döljs de bakom tjockt kosmiskt damm, precis som när man gömmer sig under ett täcke. Men med Webbteleskopet kan vi kika rakt igenom täcket och se stjärnorna tändas.",
+    "nyborjare": "Bilden visar ett praktfullt gas- och stoftmoln på 200 000 ljusårs avstånd, beläget i en av Vintergatans mindre satellitgalaxer. Sådana moln kallas nebulosor och är universums barnkammare. Här dras gas samman av gravitationen tills trycket och temperaturen blir så höga att nya solar tänds.\n\nTidigare har det varit svårt att studera dessa områden eftersom täta stoftslöjor blockerar det synliga ljuset. Rymdteleskopet James Webb använder i stället infrarött ljus, vilket har längre våglängder som tar sig igenom stoftet. Det gör att astronomer kan se hur en protostjärna tar form djupt inne i molnet. Genom att studera dessa tidiga skeden lär vi oss mer om hur vårt eget solsystem en gång uppstod.",
+    "entusiast": "Denna observation från rymdteleskopet James Webb fångar en dynamisk stjärnbildningsregion på cirka 200 000 ljusårs avstånd i Lilla magellanska molnet. Denna närbelägna dvärggalax har en betydligt lägre metallicitet än Vintergatan. Halterna av grundämnen tyngre än väte och helium är låga, vilket gör miljön snarlik förhållandena i det tidiga universum under den så kallade kosmiska middagen.\n\nBilden demonstrerar kraften hos Webbs känsliga instrument för infrarött ljus, särskilt NIRCam och MIRI. Där optiska teleskop bara ser ogenomträngliga stoftpelare förmår den infraröda strålningen tränga rakt igenom stoftkornen. Det avslöjar ett myller av unga stjärnor, där varje protostjärna fortfarande ackreterar massa från sin omgivande gasskiva.\n\nDen intensiva ultravioletta strålningen från de nybildade, massiva stjärnorna eroderar samtidigt den omgivande molekylära gasen genom fotoavdunstning. Detta skapar de dramatiska åsarna, håligheterna och filamenten som syns i denna nebulosa. Genom att kartlägga stoftets sammansättning och stjärnbildningstakten i en metallfattig miljö kan astrofysiker testa modeller för hur de tidigaste stjärngenerationerna formades."
+  },
+  "terms": [
+    {
+      "term": "nebulosa",
+      "explanation": "Ett vidsträckt moln av gas och rymdstoft där nya stjärnor ofta bildas."
+    },
+    {
+      "term": "protostjärna",
+      "explanation": "En stjärna i sitt tidigaste skede, innan den stabila kärnfusionen har inletts."
+    },
+    {
+      "term": "ljusår",
+      "explanation": "Den sträcka en ljusstråle färdas i rymdens vakuum under ett helt år."
+    },
+    {
+      "term": "infrarött ljus",
+      "explanation": "Ljus med längre våglängder än vad människans ögon kan uppfatta."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at this glowing cosmic cloud! It is called a nebula, and it acts like a giant nursery for newborn stars.\n\nThis cloud is about 200,000 light-years away from us in a small neighbor galaxy. Deep inside, lots of baby stars called protostars are hiding. Cosmic dust usually hides them like a thick blanket. But the Webb telescope uses infrared light to peek right through the dust and watch the stars switch on one by one.",
+      "nyborjare": "This image captures a luminous cloud of gas and dust located 200,000 light-years away in a satellite galaxy of our Milky Way. Such clouds are known as nebulae, functioning as stellar nurseries. Inside them, gravity pulls gas together until the core heats up and a new sun is born.\n\nDense dust usually blocks visible light, hiding this process from traditional telescopes. The James Webb Space Telescope uses infrared light, whose longer wavelengths easily pass through the dust barrier. This reveals a forming protostar hidden deep within the nebula. By observing these glowing regions, astronomers can piece together how our own solar system originated.",
+      "entusiast": "This observation by the James Webb Space Telescope highlights an active star-forming region 200,000 light-years away in the Small Magellanic Cloud. This neighboring dwarf galaxy possesses low metallicity, meaning it has fewer elements heavier than hydrogen and helium compared to our Milky Way. Consequently, it closely mimics the pristine chemical conditions found during the cosmic noon of the early universe.\n\nWebb utilizes infrared light to peer through obscuring dust grains that scatter optical wavelengths. Instruments like NIRCam and MIRI unveil hundreds of embedded stellar candidates, where each protostar actively accretes matter from its surrounding envelope.\n\nVigorous stellar winds and extreme ultraviolet radiation from massive young stars carve out cavities and sculpt glowing ridges across the nebula via photoevaporation. Studying these dynamic environments helps astrophysicists calibrate models of star formation and dust evolution in low-metallicity regimes, shedding light on how ancient stellar populations shaped the cosmos."
+    },
+    "terms": [
+      {
+        "term": "nebula",
+        "explanation": "A vast interstellar cloud of gas and dust where new stars often form."
+      },
+      {
+        "term": "protostar",
+        "explanation": "An early phase of stellar evolution before full nuclear fusion ignites."
+      },
+      {
+        "term": "light-years",
+        "explanation": "The astronomical distance light travels across the vacuum of space in one year."
+      },
+      {
+        "term": "infrared light",
+        "explanation": "Electromagnetic radiation with longer wavelengths than visible light, capable of passing through dust."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why can infrared telescopes see stars inside dust clouds?",
+        "options": [
+          "Infrared light penetrates dust more easily.",
+          "Dust only reflects ultraviolet radiation.",
+          "Infrared cameras digitally delete the dust."
+        ],
+        "correct": 0,
+        "fact": "Infrared radiation has longer wavelengths that scatter far less off interstellar dust grains, rendering clouds transparent."
+      },
+      {
+        "q": "What is a vast cosmic cloud of gas and dust called?",
+        "options": [
+          "A quasar.",
+          "A nebula.",
+          "A pulsar."
+        ],
+        "correct": 1,
+        "fact": "A nebula is an interstellar cloud where new stars condense and take shape under gravity."
+      },
+      {
+        "q": "What is a star called during its earliest developmental stage?",
+        "options": [
+          "White dwarf",
+          "Supernova",
+          "Protostar"
+        ],
+        "correct": 2,
+        "fact": "A protostar is an early contracting mass of gas that has not yet ignited sustained nuclear fusion."
+      }
+    ]
+  }
+}

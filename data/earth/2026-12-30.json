@@ -1,0 +1,76 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2026-12-30",
+  "title": "Counting Down to 2027: Two",
+  "title_sv": "Nedräkning till 2027: Två",
+  "place": "Montenegro och Albanien",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+  "credit": "NASA",
+  "source": "",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+  "w": 432,
+  "h": 480,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgAB0DASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAgMEBQb/xAAmEAACAgEDAwMFAAAAAAAAAAABAgMRAAQSIQUxUSJhoRNBYnGx/8QAFwEBAQEBAAAAAAAAAAAAAAAAAwUBAv/EAB0RAAIBBQEBAAAAAAAAAAAAAAABAgMEESExEkH/2gAMAwEAAhEDEQA/AMuMPW0ccVQNAD3wgUiPpG5h3Y5TMoWPbGOP7k8MZaStt157D3xo4wRqtSUpbGLq+3pU4U86WGQUpHjF6gIZrjFKPnEM5Q8GrzVFdC9vmTR+pEvLbj+hlEMkDrSxsEAslhQw00ilgVC9+fviNTomaV0MzmIGioPxgeosoK3qLejN6hqoTMw0wL13IHGSpFPMSa2V5zpo9EiRqoRdteMXqunM8loTGPxHfEVZLR07P6un/9k=",
+  "levels": {
+    "barn": "Titta noga i mitten av sjön på bilden! Där bildar det virvlande vattnet en ljus och mörk snurra som nästan ser ut som siffran två.\n\nDet mörka och ljusa i vattnet är lera och sand som kallas sediment. Vattnet kommer från snö som smält uppe i bergen och runnit ner i sjön via floder. Runt sjön syns också höga berg som liknar en knotig ryggrad. Här lever många fåglar och fiskar som trivs i det svala vattnet.",
+    "nyborjare": "Från rymden syns Skadarsjön på Balkanhalvön, vars vatten delas mellan länderna Montenegro och Albanien. I sjöns mitt avtecknar sig ljusa och mörka virvlar i vattnet. Mönstret består av sediment, alltså finkornig lera och sand, som har förts ut i sjön med smältvatten från snö och regn uppe i bergen. En stor del av materialet spolas ut via floden Moračas breda delta.\n\nSkadarsjön är en karstsjö och ett exempel på en kryptodepression, vilket innebär att delar av sjöns botten faktiskt ligger under havsnivån. Längs den södra stranden reser sig Dinariska alpernas långsträckta ryggar av lättvittrad kalksten och dolomit. Båda länderna har inrättat nationalpark och naturreservat här för att skydda sjöns rika växt- och djurliv, som omfattar både fåglar och unika fiskarter.",
+    "entusiast": "Fotografiet togs den 21 februari 2020 av en astronaut i besättningen på Expedition 62 ombord på Internationella rymdstationen (ISS). Bilden togs med en handhållen digital spegelreflexkamera, Nikon D5, försedd med ett 400 millimeters teleobjektiv. Efteråt har bilden beskurits, kontrastjusterats och rensats från linsartefakter inom ramen för ISS Crew Earth Observations Facility.\n\nFokus ligger på Skadarsjön, den största sjön på Balkanhalvön, som breder ut sig över gränsen mellan Montenegro och Albanien. Det iögonfallande virvelmönstret i sjöns centrum skapas av att vattenmassor med olika sedimenthalter möts. Det finkorniga materialet transporteras från högre höjder av snösmältning och bergsavrinning. Det huvudsakliga tillflödet sker via Moračaflodens delta vid sjöns västra ände, men även mindre deltan i norr bidrar. Vattnet lämnar slutligen sjön via floderna Bojana och Drin för att nå Adriatiska havet.\n\nOmrådet är geologiskt fascinerande. De ryggradsliknande formationerna söder om sjön utgörs av Dinariska alperna, som främst består av karbonatstenar såsom kalksten och dolomit. Den kemiska vittringen av dessa bergarter har skapat ett karstlandskap med en kryptodepression, där sjöbädden ställvis sträcker sig under havsnivån. Genom sådana här astronautfotografier kan forskare studera sedimenttransport, hydrologiska processer och förändringar i känsliga våtmarksekosystem."
+  },
+  "terms": [
+    {
+      "term": "sediment",
+      "explanation": "Lösa partiklar av sand, lera eller organiskt material som transporteras med vatten eller vind och avlagras."
+    },
+    {
+      "term": "karstsjö",
+      "explanation": "En sjö som har bildats i ett landskap där berggrunden består av lättlösliga bergarter som kalksten."
+    },
+    {
+      "term": "kryptodepression",
+      "explanation": "En sänka i landskapet där sjöns botten når under havets nivå medan vattenytan ligger ovanför."
+    },
+    {
+      "term": "delta",
+      "explanation": "Ett låglänt avlagringsområde vid en flodmynning där strömmande vatten förgrenar sig och lämnar ifrån sig sediment."
+    },
+    {
+      "term": "Dinariska alperna",
+      "explanation": "En bergskedja på västra Balkanhalvön som huvudsakligen är uppbyggd av kalksten, dolomit och andra karbonatstenar."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look closely at the swirling water in the middle of the lake! The dark and light patterns curve into a shape that looks just like the number two.\n\nThose swirls are made of sediment, which is fine mud and sand carried down from the mountains by melting snow. The lake is surrounded by rocky mountain ridges that look like a curved backbone. Many birds and unique fish make their home here in the calm, fresh water.",
+      "nyborjare": "Seen from orbit, Lake Skadar spans the border between Montenegro and Albania on the Balkan Peninsula. In the lake's center, light and dark swirls create an eye-catching pattern. This plume is made of sediment, consisting of fine sand and soil washed down from the mountains by snowmelt and runoff, largely entering through the wide Morača River delta.\n\nLake Skadar is a karst lake and an example of a cryptodepression, meaning sections of the lakebed plunge below sea level. Along the southern shore, the curved ridges of the Dinaric Alps rise with slopes made of easily eroded limestone and dolomite. Both nations have designated national park and reserve areas here to protect native wildlife, including birds, water snails, and endemic fish.",
+      "entusiast": "Astronaut photograph ISS062-E-40353 was acquired on February 21, 2020, by an Expedition 62 crew member aboard the International Space Station (ISS). The image was captured using a digital Nikon D5 camera with a 400-millimeter lens, and was later cropped, contrast-enhanced, and cleared of lens artifacts through the ISS Crew Earth Observations Facility.\n\nThe view focuses on Lake Skadar, the largest freshwater body on the Balkan Peninsula. The swirling plume in the center highlights the mixing of suspended sediment transported from higher elevations via mountain runoff and melting snow. A significant source of sediment enters through the expansive delta of the Morača River along the Montenegrin shore. The lake system drains through the Bojana and Drin rivers into the Adriatic Sea.\n\nGeologically, Lake Skadar is a karst lake occupying a cryptodepression, with portions of its bed descending below sea level. The spine-like ridges along the southern shore belong to the Dinaric Alps, composed mostly of carbonate rocks like limestone and dolomite. Orbital imagery like this allows researchers to observe sediment dynamics and watershed runoff that directly influence vulnerable wetland ecosystems."
+    },
+    "terms": [
+      {
+        "term": "sediment",
+        "explanation": "Solid mineral or organic particles transported by water or wind and eventually deposited on the bed of a waterbody."
+      },
+      {
+        "term": "karst lake",
+        "explanation": "A lake formed in a landscape shaped by the dissolution of soluble bedrock such as limestone."
+      },
+      {
+        "term": "cryptodepression",
+        "explanation": "A lake basin whose surface lies above sea level but whose floor extends below sea level."
+      },
+      {
+        "term": "delta",
+        "explanation": "A landform created at a river mouth where flowing water slows down and deposits carried sediment."
+      },
+      {
+        "term": "Dinaric Alps",
+        "explanation": "A mountain range across the western Balkan Peninsula composed largely of easily erodible carbonate rocks."
+      }
+    ],
+    "place": "Montenegro and Albania"
+  }
+}
