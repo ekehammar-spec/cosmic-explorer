@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-31",
+  "title": "Snowy Chicago",
+  "title_sv": "Snöigt Chicago",
+  "media_type": "image",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=1600",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=480",
+  "hdurl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+  "link": "https://www.nasa.gov/image-detail/iss075e0327335/",
+  "credit": "NASA",
+  "taken": "",
+  "src": "iotd",
+  "id": "https://www.nasa.gov/image-detail/iss075e0327335/",
+  "px": [
+    1600,
+    1200
+  ],
+  "w": 480,
+  "h": 360,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAYACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMFBgcC/8QAJhAAAgEDAwMEAwAAAAAAAAAAAQIDAAQRBRIhIkFREzEycYGRsf/EABUBAQEAAAAAAAAAAAAAAAAAAAME/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAIBESEDMf/aAAwDAQACEQMRAD8A7s9XEvSjBlJ5QjnH3U0k9rIqo+NxONrDBHisyjkKkEHFWXR9RLARSBXyOCwzinZK2AF6XklkNoscjNv2q5/XHFPWyRnL7OrzSrS4aQiNQnp9waeiGOVWf4xk4Y570YplAqX0lGDBzwo/tFFUv4SpFsWS0uCkgZn2hfzU1dXMbwkM5OBn34ooqeSo/9k=",
+  "quiz": [
+    {
+      "q": "Varför ser städer ofta vitare ut från rymden på vintern?",
+      "options": [
+        "Pga snötäcke på marken och frysta tak",
+        "Eftersom gatlyktorna lyser mycket starkare",
+        "Fukten i luften bildar permanenta ismoln"
+      ],
+      "correct": 0,
+      "fact": "Ett snötäcke reflekterar solljus mycket mer effektivt än mörk mark och grönska."
+    },
+    {
+      "q": "Hur hög är typiskt omloppsbanan för rymdstationen ISS?",
+      "options": [
+        "Ungefär 40 mil upp i atmosfären",
+        "Cirka 3 800 mil ovanför ekvatorn",
+        "Runt 1 miljon kilometer bort i rymden"
+      ],
+      "correct": 0,
+      "fact": "Internationella rymdstationen kretsar på låg omloppsbana omkring 400 kilometer över jordytan."
+    },
+    {
+      "q": "Vad är den huvudsakliga källan till snöfall runt stora sjöar?",
+      "options": [
+        "Varm luft som kyls snabbt av skogar",
+        "Kall luft som drar fukt från relativt öppet vatten",
+        "Stora vulkanutbrott under sjöarnas bottnar"
+      ],
+      "correct": 1,
+      "fact": "Sjöar med öppet vatten avger fukt och värme som kyls ner av kall vind och skapar snö."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig att titta ner på ett jättestort pepparkakshus som har fått ett tjockt lager florsocker på taket. Så kan städer se ut när vintern kommer och snön lägger sig vit och fin över gator och hus. Från rymden ser allt ut som en glittrande saga där sjön ligger bredvid som ett mörkt spegelblankt hav.",
+    "nyborjare": "Det här vinterlandskapet visar staden Chicago vid Michigansjöns södra strand. Bilden är tagen av en astronaut ombord på Internationella rymdstationen, som kretsar i omloppsbana runt jorden. Från det stora avståndet syns tydligt hur snön täcker både bebyggelse och omgivande mark. Stora sjöar spelar en viktig roll för vädret och skapar ofta rikligt med snö när kall luft drar fram över det öppna vattnet.",
+    "entusiast": "Fotografiet fångar Chicagoregionen vid Michigansjöns södra strand från Internationella rymdstationens omloppsbana på omkring 400 kilometers höjd. Den vita beläggningen utgörs av ett omfattande snötäcke som framhäver stadens urbana struktur mot vattenmassorna. Så kallad sjöbuvande snö uppstår när kalla nordvästliga vindar passerar över det ännu relativt varma sjövattnet, tar upp fukt och fälls ut som intensiva snöfall över kustområdena."
+  },
+  "terms": [
+    {
+      "term": "omloppsbana",
+      "explanation": "Den krökta bana som en himlakropp eller farkost följer på grund av gravitationen."
+    },
+    {
+      "term": "astronaut",
+      "explanation": "En person som är tränad för att resa och arbeta ute i rymden."
+    },
+    {
+      "term": "atmosfär",
+      "explanation": "Det lager av gaser som omger en planet och hålls kvar av dess tyngdkraft."
+    },
+    {
+      "term": "gravitation",
+      "explanation": "Den dragningskraft som massor utövar på varandra och som håller ihop himlakroppar."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine looking down at a giant gingerbread house covered in a thick layer of powdered sugar. That is what cities can look like when winter arrives and snow settles nicely over streets and houses. From space, everything looks like a glittering fairy tale right next to a dark mirror-like lake.",
+      "nyborjare": "This winter landscape shows the city of Chicago along the southern shoreline of Lake Michigan. The photograph was captured by an astronaut aboard the International Space Station while orbiting Earth. From this high altitude, the snow covering both buildings and surrounding land is clearly visible. Large lakes play a major role in local weather and often produce heavy snow when cold air moves across open water.",
+      "entusiast": "The photograph captures the Chicago region along the southern shore of Lake Michigan from the orbital altitude of the International Space Station at approximately 400 kilometers. The white coating consists of extensive snow cover that highlights the urban structure against the water bodies. Lake-effect snow forms when cold winds pass over relatively warm lake water, absorb moisture, and precipitate as intense snowfall over coastal areas."
+    },
+    "terms": [
+      {
+        "term": "orbit",
+        "explanation": "The curved path that a celestial body or spacecraft follows due to gravity."
+      },
+      {
+        "term": "astronaut",
+        "explanation": "A person trained to travel and work in outer space."
+      },
+      {
+        "term": "atmosphere",
+        "explanation": "The layer of gases surrounding a planet retained by its gravity."
+      },
+      {
+        "term": "gravity",
+        "explanation": "The natural phenomenon by which all things with mass are brought toward one another."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why do cities often appear whiter from space during winter?",
+        "options": [
+          "Due to snow cover on ground and rooftops",
+          "Because streetlights shine much brighter at night",
+          "Moisture in the air forms permanent ice clouds"
+        ],
+        "correct": 0,
+        "fact": "A blanket of snow reflects sunlight much more effectively than dark ground and vegetation."
+      },
+      {
+        "q": "At what altitude does the ISS typically orbit?",
+        "options": [
+          "Around 400 kilometers up in the atmosphere",
+          "About 38,000 kilometers above the equator",
+          "Roughly 1 million kilometers out in space"
+        ],
+        "correct": 0,
+        "fact": "The International Space Station orbits in low Earth orbit at roughly 400 kilometers above the surface."
+      },
+      {
+        "q": "What is the main source of heavy snowfall near large lakes?",
+        "options": [
+          "Warm air cooling rapidly over inland forests",
+          "Cold air picking up moisture from relatively open water",
+          "Large volcanic eruptions underneath the lake beds"
+        ],
+        "correct": 1,
+        "fact": "Lakes with open water release moisture and heat that are chilled by cold wind, creating heavy snowfall."
+      }
+    ]
+  }
+}

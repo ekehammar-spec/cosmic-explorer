@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-31",
+  "media_type": "image",
+  "title": "Snöigt Chicago",
+  "title_en": "Snowy Chicago",
+  "thumb": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=480"
+ },
+ {
   "date": "2026-12-30",
   "media_type": "image",
   "title": "Webbteleskopet avslöjar dolda stjärnor",

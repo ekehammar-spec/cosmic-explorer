@@ -1,0 +1,68 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-31",
+  "title": "Counting Down to 2027: One",
+  "title_sv": "Räkna ner till 2027: Ett",
+  "place": "Sydön, Nya Zeeland",
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1600&h=1600&fit=clip",
+  "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=480&h=480&fit=clip",
+  "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg",
+  "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+  "credit": "NASA Earth Observatory/Lauren Dauphin",
+  "source": "NASA Earth Observatory image by Lauren Dauphin, using Landsat data from the U.S. Geological Survey .",
+  "src": "eo",
+  "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+  "w": 432,
+  "h": 480,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAgAB0DASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAQIDBQYA/8QAJxAAAgIBAgUDBQAAAAAAAAAAAQIDEQAEIQUSIjFRBmGBE0JxkdH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAQAE/8QAGxEAAgMAAwAAAAAAAAAAAAAAAAECETEiQVH/2gAMAwEAAhEDEQA/AM8bPcn+Y8MDTsVRGZgCRQ8DfFBbmr3zRel4UfXzB9h9FgPk0c50rdCj6ZhdQHYgSFqNbHFmiikYM45zX3NVZPNpIDMHUdYJF1QP5xmiVDVX75rSwTvsaMAN1Vd9h4y14NPHDxdi5pW00lfFHK0DqG11teR60SmfTSREqykhqNbEb5E+Q8gF72o4AX5iK2HjOILNvXbDGoPMWP7yBif/2Q==",
+  "levels": {
+    "barn": "Titta på bilden! Ser du det konstiga molnet som ser ut som en siffra? Det är ett långt och slätt moln som hänger över bergen på Nya Zeeland. Molnet kallas för Taieri-djuret och det rör sig inte ur fläcken fast det blåser mycket. Det ser ut som en jättestor stapel med pannkakor eller tallrikar som ligger på varandra uppe i himlen.",
+    "nyborjare": "Bilden visar ett långsmalt och vågformat moln som kallas Taieri-djuret och som ofta bildas över Otago-regionen på Nya Zeeland. Molnet uppstår när starka vindar från nordväst möter en brant och platttoppad bergskedja. När luften tvingas upp över bergen bildas en våg i atmosfären. Vattenångan i luften kyls ner och kondenserar till ett moln på vågens topp. Eftersom molnet bildas exakt på krönet av denna våg ser det ut att sväva helt stilla i himlen, trots att det blåser kraftigt genom det. Sådana moln har ofta skarpa kanter och kan liknas vid en hög med tallrikar, och de visar att det blåser mycket högt upp i luften.",
+    "entusiast": "Solen lyser över Otago-regionen på Nya Zeeland i denna bild som togs den 7 september 2024 av instrumentet OLI, vilket står för Operational Land Imager, ombord på satelliten Landsat 8. Bilden är ett utsnitt från en större scen som samlats in i samarbete med U.S. Geological Survey. Fenomenet som syns är en så kallad linsmolnighet, lokalt känd som Taieri-djuret. Den bildas när starka och rådande vindar från nordväst blåser vinkelrätt mot den branta och platåliknande bergskedjan Rock and Pillar Range. När vinden tvingas upp och över denna topografiska barriär skapas en stående atmosfärisk våg. Vid vågens krön kyls luften av vilket får vattenångan att kondensera till moln, medan sjunkande luft på andra sidan leder till uppvärmning och avdunstning. Meteorologer använder dessa moln som indikatorer på starka vindar på högre höjder, vilka kan medföra risker för flygtrafik i form av svår turbulens och vertikala vindströmmar."
+  },
+  "terms": [
+    {
+      "term": "Lenticular cloud",
+      "explanation": "En typ av moln med slät yta som bildas när vinden tvingas upp över en bergskedja."
+    },
+    {
+      "term": "Operational Land Imager",
+      "explanation": "Det instrument ombord på satelliten Landsat 8 som har tagit bilden."
+    },
+    {
+      "term": "Topography",
+      "explanation": "Beskrivning av markens former och höjdskillnader i landskapet."
+    },
+    {
+      "term": "Atmosphere",
+      "explanation": "Det lager av gaser som omger jorden."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Look at the picture! Can you see the strange cloud that looks like a number? It is a long and smooth cloud hanging over the mountains in New Zealand. The cloud is called the Taieri Pet and it stays almost completely still even though the wind is blowing hard. It looks like a huge stack of pancakes or plates high up in the sky.",
+      "nyborjare": "The image shows a long and wavy cloud known locally as the Taieri Pet, which frequently forms over the Otago region in New Zealand. This type of cloud develops when strong prevailing winds encounter a steep and flat-topped mountain range. As the wind is forced up and over the mountains, it creates a wave in the atmosphere. The air cools at the crest of the wave, and water vapor condenses into clouds. Because the cloud forms precisely at the crest of this wave, it remains nearly stationary in the sky despite strong winds blowing through it. These clouds have smooth surfaces with well-defined edges and indicate strong winds high in the atmosphere.",
+      "entusiast": "The Operational Land Imager, or OLI, on Landsat 8 captured this image of a lenticular cloud phenomenon known as the Taieri Pet on September 7, 2024, using data from the U.S. Geological Survey. The cloud forms when prevailing winds from the northwest blow perpendicular to the steep-sided, flat-topped Rock and Pillar Range. When wind is forced to flow up and over this topographic barrier, it generates an atmospheric wave. Air cools at the wave crest, causing water vapor to condense into a cloud, while descending air leads to warming and evaporation. Meteorologists view the appearance of the Taieri Pet as a clear indicator of strong high-altitude winds, which can create aviation hazards such as severe turbulence and vertical currents."
+    },
+    "terms": [
+      {
+        "term": "Lenticular cloud",
+        "explanation": "A smooth, lens-shaped cloud that forms when prevailing winds encounter a topographic barrier like a mountain range."
+      },
+      {
+        "term": "Operational Land Imager",
+        "explanation": "The instrument on board the Landsat 8 satellite used to acquire this image."
+      },
+      {
+        "term": "Topography",
+        "explanation": "The arrangement of the natural physical features of an area of land."
+      },
+      {
+        "term": "Atmosphere",
+        "explanation": "The envelope of gases surrounding the Earth."
+      }
+    ],
+    "place": "South Island, New Zealand"
+  }
+}
