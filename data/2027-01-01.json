@@ -1,0 +1,135 @@
+{
+  "v": 4,
+  "model": "gemini-3.8-flash",
+  "date": "2027-01-01",
+  "title": "New Horizons Very Best View of Pluto",
+  "title_sv": "New Horizons skarpaste vy av Pluto",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA20202/PIA20202~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA20202/PIA20202~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA20202/PIA20202~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA20202",
+  "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+  "taken": "2015",
+  "src": "library",
+  "id": "PIA20202",
+  "px": [
+    1280,
+    720
+  ],
+  "w": 640,
+  "h": 360,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAASACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYDBQcE/8QALRAAAgEEAAMDDQAAAAAAAAAAAQIDAAQFEQYhMRKB0RMUMkFDUWFjcZGhscH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AEWxx097towEiB0ZH5KPGmOw4Xxsse7i/mZvlqqj87qls8gYSqnfZA0oHQUxYpYpCX2zHlskaH3rNrWCbgqzlU+ZZCRWHQTICD3jwpXymIvMTKEu4tK3oyKdo30P8rQBIFGhy76iluIb22e1ulEkTDTKf2PcfjSXUrOl6U24kkWsfP2a0UUq1YbOutcKk+Vbn66KKRH/2Q==",
+  "quiz": [
+    {
+      "q": "Vad klassificeras Pluto officiellt som idag?",
+      "options": [
+        "En dvärgplanet",
+        "En asteroid",
+        "En vanlig planet"
+      ],
+      "correct": 0,
+      "fact": "År 2006 omklassificerades Pluto till en dvärgplanet av Internationella astronomiska unionen eftersom den inte har rensat sin omloppsbana."
+    },
+    {
+      "q": "Vad består Plutos ljusa slätter främst av?",
+      "options": [
+        "Frusen koldioxid",
+        "Kväveis",
+        "Vattenis täckt av stoft"
+      ],
+      "correct": 1,
+      "fact": "Den enorma slätten Sputnik Planitia består till största delen av kväveis som långsamt rör sig och förnyar ytan."
+    },
+    {
+      "q": "Hur lång tid tar Plutos varv runt solen?",
+      "options": [
+        "Cirka 84 jordår",
+        "Cirka 165 jordår",
+        "Cirka 248 jordår"
+      ],
+      "correct": 2,
+      "fact": "Pluto kretsar i solsystemets utkanter på ett enormt avstånd, vilket gör att ett enda varv tar nästan 248 jordår."
+    }
+  ],
+  "levels": {
+    "barn": "Här ser du en närbild på dvärgplaneten Pluto. Det är iskallt där borta i solsystemets utkant, så kallt att vanlig kvävgas fryser till hård is.\n\nPå bilden syns höga berg och platta fält av is. Bergen är faktiskt gjorda av stenhård vattenis och är lika höga som Alperna på jorden. Isen på slätten är däremot mjukare och glider sakta framåt som en gigantisk glaciär. Pluto är en spännande liten värld full av överraskningar.",
+    "nyborjare": "År 2015 flög rymdsonden New Horizons förbi Pluto och tog de skarpaste bilderna någonsin av den avlägsna himlakroppen. Bilden visar en remsa av ytan med en otrolig detaljrikedom där bergstoppar möter den enorma isslätten Sputnik Planitia.\n\nForskarna blev förbluffade över hur geologiskt aktiv Pluto är. Bergen består av vattenis, som i den bistra kylan på över tvåhundra minusgrader fungerar som bergarter på jorden. De släta fälten består däremot av kväveis. Denna mjukare is rör sig genom konvektion, en process som ständigt förnyar landskapet och suddar ut gamla kratrar.",
+    "entusiast": "När rymdsonden New Horizons genomförde sin historiska förbiflygning i juli 2015 förändrades vår syn på Pluto i grunden. Mosaiken togs med teleskopkameran LORRI från cirka 17 000 kilometers avstånd, ungefär en kvart före närmaste passage. Upplösningen når imponerande 77 till 85 meter per bildpunkt.\n\nPanoramat sträcker sig från Al-Idrisi Montes till randen av Sputnik Planitia, en gigantisk glaciär i en uråldrig nedslagsbassäng. Vid Plutos yttemperatur på cirka 40 kelvin uppträder vattenis som hård berggrund som kan bära kilometerhöga bergskedjor, medan flyktigare substanser som kväve, metan och kolmonoxid rör sig ovanpå.\n\nI Sputnik Planitia drivs konvektionsceller av svag radiogen värme från Plutos inre. Det får kväveisen att stiga i mitten av gigantiska polygoner och sjunka vid kanterna. Denna dynamiska föryngring innebär att slätten är yngre än 100 miljoner år. Upptäckten bevisar att även mindre kroppar i Kuiperbältet kan upprätthålla pågående endogen geologi."
+  },
+  "terms": [
+    {
+      "term": "Sputnik Planitia",
+      "explanation": "En gigantisk slätt av kväveis på Pluto som utgör den västra halvan av dess ljusa, hjärtformade område."
+    },
+    {
+      "term": "kväveis",
+      "explanation": "Kväve i fast form som bildas vid extrem kyla och rör sig som glaciärer på Plutos yta."
+    },
+    {
+      "term": "konvektion",
+      "explanation": "Värmeöverföring i ett material där varmare delar stiger uppåt medan kallare sjunker ner."
+    },
+    {
+      "term": "Kuiperbältet",
+      "explanation": "En vidsträckt ring av isiga himlakroppar och dvärgplaneter bortom Neptunus bana i solsystemets utkant."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Here is an up-close look at the dwarf planet Pluto. It is freezing cold out at the edge of the solar system, cold enough that nitrogen gas freezes into solid ice.\n\nIn this picture, you can see tall mountains and flat fields of ice. The mountains are made of rock-hard water ice and are as high as mountains on Earth. The ice on the plains is softer and slowly creeps along like a giant glacier. Pluto is an exciting little world full of surprises.",
+      "nyborjare": "In 2015, NASA's New Horizons spacecraft flew past Pluto and captured the sharpest views ever seen of this distant world. The strip shows dramatic landscape features smaller than a city block, where jagged mountain ranges border the vast plain of Sputnik Planitia.\n\nScientists were amazed to discover that Pluto is geologically active. Its towering mountains are built of water ice, which behaves like solid rock in temperatures below minus two hundred degrees. In contrast, the smooth plains are made of nitrogen ice. This softer ice circulates via convection, constantly refreshing the ground and erasing old craters.",
+      "entusiast": "When the New Horizons spacecraft completed its historic flyby in July 2015, it fundamentally transformed planetary science. This mosaic was acquired with the telescopic LORRI imager from a distance of about 17,000 kilometers, roughly fifteen minutes before closest approach. The resolution reaches an exceptional 77 to 85 meters per pixel.\n\nThe view spans from al-Idrisi Montes across to the edge of Sputnik Planitia, a nitrogen glacier filling a massive impact basin. At Pluto's ambient temperature of 40 Kelvin, water ice serves as rigid bedrock capable of supporting steep mountains, while volatile compounds like nitrogen, methane, and carbon monoxide flow above it.\n\nWithin Sputnik Planitia, convection cells powered by internal radiogenic heat push nitrogen ice upward in the centers of polygonal cells and draw it downward along the margins. This ongoing overturn keeps the plain younger than 100 million years, proving that small worlds in the Kuiper belt can preserve long-lived internal heat and active geology."
+    },
+    "terms": [
+      {
+        "term": "Sputnik Planitia",
+        "explanation": "A massive plain of nitrogen ice forming the western lobe of Pluto's prominent heart-shaped region."
+      },
+      {
+        "term": "nitrogen ice",
+        "explanation": "Frozen solid nitrogen that behaves like flowing glacier ice under the extreme cold of deep space."
+      },
+      {
+        "term": "convection",
+        "explanation": "The movement of a fluid or plastic material caused by warmer sections rising while cooler sections sink."
+      },
+      {
+        "term": "Kuiper belt",
+        "explanation": "A vast region of icy bodies and dwarf planets extending beyond the orbit of Neptune."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is Pluto officially classified as today?",
+        "options": [
+          "A dwarf planet",
+          "An asteroid",
+          "A major planet"
+        ],
+        "correct": 0,
+        "fact": "In 2006, the International Astronomical Union reclassified Pluto as a dwarf planet because it has not cleared its orbital neighborhood."
+      },
+      {
+        "q": "What mainly makes up Pluto's bright ice plains?",
+        "options": [
+          "Frozen carbon dioxide",
+          "Nitrogen ice",
+          "Water ice covered in dust"
+        ],
+        "correct": 1,
+        "fact": "The vast plain Sputnik Planitia is predominantly made of soft nitrogen ice that slowly churns and renews the surface."
+      },
+      {
+        "q": "How long does Pluto take to orbit the Sun?",
+        "options": [
+          "About 84 Earth years",
+          "About 165 Earth years",
+          "About 248 Earth years"
+        ],
+        "correct": 2,
+        "fact": "Pluto orbits so far out in the solar system that a single complete trip around the Sun takes roughly 248 Earth years."
+      }
+    ]
+  }
+}
