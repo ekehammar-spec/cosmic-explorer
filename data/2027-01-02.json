@@ -1,0 +1,143 @@
+{
+  "v": 4,
+  "model": "gemini-3.5-flash-lite",
+  "date": "2027-01-02",
+  "title": "Titan T13 Viewed by Cassini Radar",
+  "title_sv": "Titans yta fotograferad av Cassini",
+  "media_type": "image",
+  "url": "https://images-assets.nasa.gov/image/PIA08099/PIA08099~orig.jpg",
+  "thumb": "https://images-assets.nasa.gov/image/PIA08099/PIA08099~small.jpg",
+  "hdurl": "https://images-assets.nasa.gov/image/PIA08099/PIA08099~orig.jpg",
+  "link": "https://images.nasa.gov/details/PIA08099",
+  "credit": "NASA/JPL-Caltech/ASI",
+  "taken": "2006",
+  "src": "library",
+  "id": "PIA08099",
+  "px": [
+    1051,
+    972
+  ],
+  "w": 640,
+  "h": 591,
+  "lqip": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAdACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABAUGBwL/xAAlEAACAQMDBAIDAAAAAAAAAAABAgMABBEFEiEGMVFhgaETMnH/xAAYAQADAQEAAAAAAAAAAAAAAAAAAgQBBf/EACIRAAEDAwMFAAAAAAAAAAAAAAMAAQIEERIhUbETIkFh4f/aAAwDAQACEQMRAD8AzqGJpn2r8nxTVNNWOLewDf0ZrnRLcTSovHLZNWB0wtCoZkb0OK7YBDCOMpRylJTkK0Xs72UW9vFIvCBT5XvQE0TRPtPwfNX9zYOlsfxsI/aYGKkNVjkRMS4LA5z5oqqeJBuSEWZ29/E4jQI3ai+ndbubBGto5ljiLFyCgOTjHfHqquPqAtt3TJycdlzWagkEEHBFMIL6Mrslt9z4/dH2/WDU9KanxwNHXe3KUos9VoEmuKI8CdFOe5C8fVSHUuuXF+otXlSSJX3ghAD2x3x7pVPfO54GCBgE80GSSSSck1lSanaLwE2u9uECB0/N1//Z",
+  "quiz": [
+    {
+      "q": "Vad består Titans sjöar och floder av?",
+      "options": [
+        "Flytande vatten",
+        "Flytande metan och etan",
+        "Flytande koldioxid"
+      ],
+      "correct": 1,
+      "fact": "Titan har en så låg yttemperatur att enkla kolväten som metan och etan existerar i vätskeform och bildar floder och sjöar."
+    },
+    {
+      "q": "Vilken planet kretsar månen Titan kring?",
+      "options": [
+        "Jupiter",
+        "Saturnus",
+        "Uranus"
+      ],
+      "correct": 1,
+      "fact": "Titan är Saturnus största måne och den näst största månen i hela solsystemet."
+    },
+    {
+      "q": "Varför behövs radar för att avbilda Titans yta?",
+      "options": [
+        "Den har en tjock kväveatmosfär",
+        "Dess yta är ständigt täckt av eld",
+        "Det är för mörkt i det yttre solsystemet"
+      ],
+      "correct": 0,
+      "fact": "Titan har en ogenomtränglig atmosfär av kväve och dispartiklar som döljer ytan för vanligt synligt ljus, vilket gör att radarer måste användas."
+    }
+  ],
+  "levels": {
+    "barn": "Tänk dig en måne som har en tjock, dimmig kappa runt sig. Den heter Titan och snurrar runt planeten Saturnus. Det här spännande fotot togs år 2006 av rymdsonden Cassini med en speciell radar som kan titta igenom dimman. Ytan är full av konstig sand, floder och nedslagskratrar. Det är faktiskt lite som en främmande version av jorden, fast gjord av is och flytande gas i stället för vatten!",
+    "nyborjare": "År 2006 skickade rymdsonden Cassini tillbaka data från Saturnus största måne Titan, där dess radar tog detaljerade bilder av ytan. Eftersom Titan har en tjock atmosfär av kväve och organiska ämnen kan vi inte se ytan med vanligt ljus. Genom att använda syntetisk aperturradar kunde forskarna kartlägga landskapet. Bilden visar en varierad terräng med nedslagskratrar som bildats av asteroider, spår efter vindar, flodkanaler och kryptvulkaner där flytande ämnen tränger upp ur det kalla inre.",
+    "entusiast": "Under flygningen T13 år 2006 använde rymdsonden Cassini sin radar i ett syntetiskt aperturläge för att kartlägga Saturnus största måne Titan. Radarinstrumentet arbetar i mikrovågsbandet vilket gör det möjligt att tränga igenom Titans optiskt ogenomskinliga dislager som till största delen består av kväve och fotoberövad metan. Resultatet är en detaljerad vy över en geologiskt aktiv yta. Bilden avslöjar slående landformer såsom nedslagskratrar, vindburna sanddyner, dräneringskanaler bildade av flytande kolväten samt kryptvulkaniska strukturer där is och ammoniak flyter upp i det extrema ytklimatet på minus 180 grader Celsius."
+  },
+  "terms": [
+    {
+      "term": "Titan",
+      "explanation": "Saturnus största måne som är känd för sin tjocka atmosfär och sina flytande kolväten."
+    },
+    {
+      "term": "Cassini",
+      "explanation": "En rymdsond som kretsade kring Saturnus för att studera planeten och dess månar."
+    },
+    {
+      "term": "radar",
+      "explanation": "En teknik som använder radiovågor för att skapa bilder av omgivningen genom hinder."
+    },
+    {
+      "term": "nedslagskratrar",
+      "explanation": "Cirkulära fördjupningar som bildas när asteroider eller kometer slår ner på en himlakropp."
+    },
+    {
+      "term": "kryptvulkaner",
+      "explanation": "Vulkaner på kalla månar som sprutar ut vatten, is och ammoniak i stället för het lava."
+    }
+  ],
+  "en": {
+    "levels": {
+      "barn": "Imagine a moon wearing a thick, foggy coat. It is called Titan and orbits the planet Saturn. This exciting photo was taken in 2006 by the Cassini spacecraft using a special radar that can peer right through the haze. The surface is full of strange sand, rivers, and impact craters. It is actually a bit like an alien version of Earth, made of ice and liquid gas instead of water!",
+      "nyborjare": "In 2006, the Cassini spacecraft sent back data from Saturn's largest moon Titan, where its radar mapped the surface in detail. Because Titan has a thick atmosphere of nitrogen and organic compounds, we cannot see the surface using ordinary light. By using synthetic aperture radar, scientists were able to chart the landscape. The image reveals a varied terrain with impact craters formed by asteroids, wind-blown deposits, river channels, and cryovolcanic features where liquid substances push up from the cold interior.",
+      "entusiast": "During the T13 flyby in 2006, the Cassini spacecraft utilized its radar in a synthetic aperture mode to map Saturn's largest moon Titan. The radar instrument operates in the microwave band, allowing it to penetrate Titan's optically opaque haze layers, which mostly consist of nitrogen and photolyzed methane. The result is a detailed view of a geologically active surface. The image reveals striking landforms such as impact craters, wind-blown dunes, drainage channels carved by liquid hydrocarbons, and cryovolcanic structures where ice and ammonia well up in the extreme surface climate of minus 180 degrees Celsius."
+    },
+    "terms": [
+      {
+        "term": "Titan",
+        "explanation": "Saturn's largest moon known for its thick atmosphere and liquid hydrocarbons."
+      },
+      {
+        "term": "Cassini",
+        "explanation": "A spacecraft that orbited Saturn to study the planet and its moons."
+      },
+      {
+        "term": "radar",
+        "explanation": "A technology that uses radio waves to map environments through obstacles."
+      },
+      {
+        "term": "impact craters",
+        "explanation": "Circular depressions formed when asteroids or comets collide with a celestial body."
+      },
+      {
+        "term": "cryovolcanic",
+        "explanation": "Volcanoes on cold worlds that erupt water, ice, and ammonia instead of hot lava."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What are Titan's lakes and rivers made of?",
+        "options": [
+          "Liquid water",
+          "Liquid methane and ethane",
+          "Liquid carbon dioxide"
+        ],
+        "correct": 1,
+        "fact": "Titan has a surface temperature so low that simple hydrocarbons like methane and ethane exist as liquids, forming rivers and lakes."
+      },
+      {
+        "q": "Which planet does the moon Titan orbit?",
+        "options": [
+          "Jupiter",
+          "Saturn",
+          "Uranus"
+        ],
+        "correct": 1,
+        "fact": "Titan is Saturn's largest moon and the second largest moon in the entire solar system."
+      },
+      {
+        "q": "Why is radar needed to image Titan's surface?",
+        "options": [
+          "It has a thick nitrogen atmosphere",
+          "Its surface is constantly covered in fire",
+          "It is too dark in the outer solar system"
+        ],
+        "correct": 0,
+        "fact": "Titan has an opaque atmosphere of nitrogen and haze particles that hides the surface from visible light, requiring radar systems to map it."
+      }
+    ]
+  }
+}
